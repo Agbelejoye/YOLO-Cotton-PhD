@@ -1,0 +1,1 @@
+{"data": "hand+extra", "imgsz": 512, "cut_white": 0.4, "cut_pink": 0.6, "old_tile_score": 0.848, "note": "Chosen on the OLD 40 tiles only (train one day, score the other), before the test images were used."}

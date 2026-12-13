@@ -1,0 +1,8 @@
+classifier,train_s,classify_s_per_image,cleanup_s_per_image,lookup_classify_s_per_image
+AdaBoost,0.092,136.2,11.8,0.9
+LR,0.010,9.4,9.3,0.1
+MLP,0.575,106.7,8.7,0.8
+NB,0.002,21.6,10.8,0.2
+QDA,0.002,31.8,11.6,0.3
+RF,0.274,230.8,8.7,1.8
+SVM-LinearFast,0.024,38.9,9.7,0.3

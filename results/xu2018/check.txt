@@ -1,0 +1,25 @@
+Xu 2018 rebuilt -- CHECK on the OLD 40 tiles only (train on one day, score on the other)
+
+=== published (L >= 0.75) ===
+8.22.25: 343 candidates in 20 tiles; a candidate within 30 px of 6/56 white marks and 0/27 pink marks
+8.25.25: 580 candidates in 20 tiles; a candidate within 30 px of 27/40 white marks and 6/26 pink marks
+train 8.22.25 (5 bloom / 338 non-bloom patches) -> score 8.25.25, seed 0: white real 40 found 62 correct 14  R 0.350 P 0.226 F1 0.275
+train 8.22.25 (5 bloom / 338 non-bloom patches) -> score 8.25.25, seed 1: white real 40 found 176 correct 12  R 0.300 P 0.068 F1 0.111
+train 8.22.25 (5 bloom / 338 non-bloom patches) -> score 8.25.25, seed 2: white real 40 found 333 correct 22  R 0.550 P 0.066 F1 0.118
+   mean F1 over 3 seeds 0.168 (spread 0.111-0.275)
+train 8.25.25 (24 bloom / 556 non-bloom patches) -> score 8.22.25, seed 0: white real 56 found 250 correct 5  R 0.089 P 0.020 F1 0.033
+train 8.25.25 (24 bloom / 556 non-bloom patches) -> score 8.22.25, seed 1: white real 56 found 144 correct 3  R 0.054 P 0.021 F1 0.030
+train 8.25.25 (24 bloom / 556 non-bloom patches) -> score 8.22.25, seed 2: white real 56 found 159 correct 3  R 0.054 P 0.019 F1 0.028
+   mean F1 over 3 seeds 0.030 (spread 0.028-0.033)
+
+=== adapted (L >= 0.90) ===
+8.22.25: 378 candidates in 20 tiles; a candidate within 30 px of 51/56 white marks and 9/27 pink marks
+8.25.25: 227 candidates in 20 tiles; a candidate within 30 px of 29/40 white marks and 1/26 pink marks
+train 8.22.25 (44 bloom / 334 non-bloom patches) -> score 8.25.25, seed 0: white real 40 found 51 correct 29  R 0.725 P 0.569 F1 0.637
+train 8.22.25 (44 bloom / 334 non-bloom patches) -> score 8.25.25, seed 1: white real 40 found 47 correct 29  R 0.725 P 0.617 F1 0.667
+train 8.22.25 (44 bloom / 334 non-bloom patches) -> score 8.25.25, seed 2: white real 40 found 35 correct 27  R 0.675 P 0.771 F1 0.720
+   mean F1 over 3 seeds 0.675 (spread 0.637-0.720)
+train 8.25.25 (29 bloom / 198 non-bloom patches) -> score 8.22.25, seed 0: white real 56 found 99 correct 28  R 0.500 P 0.283 F1 0.361
+train 8.25.25 (29 bloom / 198 non-bloom patches) -> score 8.22.25, seed 1: white real 56 found 123 correct 29  R 0.518 P 0.236 F1 0.324
+train 8.25.25 (29 bloom / 198 non-bloom patches) -> score 8.22.25, seed 2: white real 56 found 112 correct 29  R 0.518 P 0.259 F1 0.345
+   mean F1 over 3 seeds 0.344 (spread 0.324-0.361)

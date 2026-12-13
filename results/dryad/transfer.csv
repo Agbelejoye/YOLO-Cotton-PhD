@@ -1,0 +1,13 @@
+group,method,images,real_white,pred_white,hits,white_recall,white_precision,white_F1,pink_detections,pinks_per_image
+TEST 2018,LR current,336,440,86,72,0.164,0.837,0.274,829,2.47
+TEST 2018,LR + QDA pink,336,440,86,72,0.164,0.837,0.274,336,1.00
+TEST 2018,New rules (chosen),336,440,86,72,0.164,0.837,0.274,296,0.88
+TEST 2018,QDA alone,336,440,117,97,0.220,0.829,0.348,486,1.45
+VAL 2016,LR current,160,960,89,83,0.086,0.933,0.158,2188,13.68
+VAL 2016,LR + QDA pink,160,960,89,83,0.086,0.933,0.158,167,1.04
+VAL 2016,New rules (chosen),160,960,89,83,0.086,0.933,0.158,117,0.73
+VAL 2016,QDA alone,160,960,178,159,0.166,0.893,0.279,530,3.31
+VAL active_5,LR current,160,754,347,120,0.159,0.346,0.218,906,5.66
+VAL active_5,LR + QDA pink,160,754,345,119,0.158,0.345,0.217,286,1.79
+VAL active_5,New rules (chosen),160,754,347,120,0.159,0.346,0.218,291,1.82
+VAL active_5,QDA alone,160,754,696,249,0.330,0.358,0.343,456,2.85

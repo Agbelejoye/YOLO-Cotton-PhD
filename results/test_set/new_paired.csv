@@ -1,0 +1,41 @@
+reference,method,class,diff,lo,hi
+Ours (current) LR 0.6 full pipeline,Hybrid: ours + YOLO 512 C.25 M15,any,+0.061,+0.018,+0.109
+Ours (current) LR 0.6 full pipeline,Hybrid: ours + YOLO 512 C.25 M15,white,+0.103,+0.041,+0.170
+Ours (current) LR 0.6 full pipeline,YOLO their exact 1376/0.5,any,-0.191,-0.288,-0.089
+Ours (current) LR 0.6 full pipeline,YOLO their exact 1376/0.5,white,-0.023,-0.137,+0.082
+Ours (current) LR 0.6 full pipeline,YOLO 512/0.10 (Nov 1),any,-0.059,-0.164,+0.045
+Ours (current) LR 0.6 full pipeline,YOLO 512/0.10 (Nov 1),white,+0.121,+0.023,+0.220
+Ours (current) LR 0.6 full pipeline,LR 0.6 (same relation),any,-0.022,-0.087,+0.042
+Ours (current) LR 0.6 full pipeline,LR 0.6 (same relation),white,-0.068,-0.170,+0.039
+Ours (current) LR 0.6 full pipeline,MLP tuned,any,-0.025,-0.089,+0.041
+Ours (current) LR 0.6 full pipeline,MLP tuned,white,-0.079,-0.178,+0.031
+Ours (current) LR 0.6 full pipeline,RF tuned,any,+0.031,-0.038,+0.101
+Ours (current) LR 0.6 full pipeline,RF tuned,white,+0.013,-0.083,+0.112
+Ours (current) LR 0.6 full pipeline,SVM-LinearFast tuned,any,-0.111,-0.225,-0.009
+Ours (current) LR 0.6 full pipeline,SVM-LinearFast tuned,white,-0.265,-0.430,-0.112
+Ours (current) LR 0.6 full pipeline,NB tuned,any,-0.037,-0.116,+0.039
+Ours (current) LR 0.6 full pipeline,NB tuned,white,-0.141,-0.249,-0.025
+Ours (current) LR 0.6 full pipeline,QDA tuned,any,+0.001,-0.071,+0.070
+Ours (current) LR 0.6 full pipeline,QDA tuned,white,-0.074,-0.171,+0.033
+Ours (current) LR 0.6 full pipeline,AdaBoost tuned,any,-0.167,-0.242,-0.089
+Ours (current) LR 0.6 full pipeline,AdaBoost tuned,white,-0.237,-0.341,-0.135
+Hybrid: ours + YOLO 512 C.25 M15,Ours (current) LR 0.6 full pipeline,any,-0.061,-0.109,-0.018
+Hybrid: ours + YOLO 512 C.25 M15,Ours (current) LR 0.6 full pipeline,white,-0.103,-0.170,-0.041
+Hybrid: ours + YOLO 512 C.25 M15,YOLO their exact 1376/0.5,any,-0.251,-0.339,-0.159
+Hybrid: ours + YOLO 512 C.25 M15,YOLO their exact 1376/0.5,white,-0.126,-0.214,-0.034
+Hybrid: ours + YOLO 512 C.25 M15,YOLO 512/0.10 (Nov 1),any,-0.120,-0.208,-0.032
+Hybrid: ours + YOLO 512 C.25 M15,YOLO 512/0.10 (Nov 1),white,+0.018,-0.048,+0.101
+Hybrid: ours + YOLO 512 C.25 M15,LR 0.6 (same relation),any,-0.083,-0.160,-0.009
+Hybrid: ours + YOLO 512 C.25 M15,LR 0.6 (same relation),white,-0.171,-0.298,-0.040
+Hybrid: ours + YOLO 512 C.25 M15,MLP tuned,any,-0.085,-0.164,-0.010
+Hybrid: ours + YOLO 512 C.25 M15,MLP tuned,white,-0.182,-0.309,-0.050
+Hybrid: ours + YOLO 512 C.25 M15,RF tuned,any,-0.029,-0.111,+0.047
+Hybrid: ours + YOLO 512 C.25 M15,RF tuned,white,-0.091,-0.216,+0.031
+Hybrid: ours + YOLO 512 C.25 M15,SVM-LinearFast tuned,any,-0.171,-0.299,-0.057
+Hybrid: ours + YOLO 512 C.25 M15,SVM-LinearFast tuned,white,-0.368,-0.554,-0.183
+Hybrid: ours + YOLO 512 C.25 M15,NB tuned,any,-0.098,-0.188,-0.017
+Hybrid: ours + YOLO 512 C.25 M15,NB tuned,white,-0.244,-0.379,-0.108
+Hybrid: ours + YOLO 512 C.25 M15,QDA tuned,any,-0.059,-0.145,+0.020
+Hybrid: ours + YOLO 512 C.25 M15,QDA tuned,white,-0.178,-0.302,-0.048
+Hybrid: ours + YOLO 512 C.25 M15,AdaBoost tuned,any,-0.227,-0.311,-0.147
+Hybrid: ours + YOLO 512 C.25 M15,AdaBoost tuned,white,-0.340,-0.446,-0.235

@@ -1,0 +1,18 @@
+method,8.19.25,8.22.25,8.25.25,mean
+Ours (current) LR 0.6,45.7,38.9,30.1,38.3
+Hybrid: ours + YOLO 512,97.1,80.7,79.1,85.7
+YOLO 512/0.10,51.4,41.8,49.0,47.4
+YOLO their exact 1376/0.5,305.5,273.3,307.4,295.4
+MLP tuned,157.4,159.2,134.7,150.4
+RF tuned,116.4,115.7,98.5,110.2
+SVM-LinearFast tuned,61.3,62.4,51.2,58.3
+NB tuned,43.8,48.3,35.7,42.6
+QDA tuned,62.2,61.9,49.9,58.0
+AdaBoost tuned,896.4,841.8,719.5,819.3
+Hybrid + QDA pink (Tsum 0.7),156.5,131.2,131.4,139.7
+Ours + QDA pink (Tsum 0.7),105.1,89.4,82.4,92.3
+"Hybrid + NB pink (Tsum 0.8, secondary)",140.0,115.7,117.0,124.2
+"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",158.7,132.5,136.9,142.7
+"Hybrid + MLP pink (Tsum 0.8, secondary)",258.6,220.4,215.7,231.6
+"Hybrid + RF pink (Tsum 0.8, secondary)",202.7,171.4,172.0,182.1
+"Hybrid + LR pink (Tsum 0.8, secondary)",118.8,99.6,99.4,105.9

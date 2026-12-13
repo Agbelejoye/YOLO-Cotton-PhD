@@ -1,0 +1,10 @@
+version,day,image,candidates,blooms,seconds
+published,day_08-19,S1038807.JPG,1924,304,3.8
+published,day_08-22,S1039581.JPG,1751,944,3.6
+published,day_08-25,S1040917.JPG,2613,1326,4.8
+adapted,day_08-19,S1038807.JPG,466,96,1.6
+adapted,day_08-22,S1039581.JPG,1280,453,2.2
+adapted,day_08-25,S1040917.JPG,1081,189,2.2
+tuned,day_08-19,S1038807.JPG,124,69,1.3
+tuned,day_08-22,S1039581.JPG,421,234,1.5
+tuned,day_08-25,S1040917.JPG,198,119,1.2

@@ -1,0 +1,199 @@
+reference,method,class,diff,lo,hi
+LR untuned 0.6 (current)|fixed,LR|F1,any,-0.033,-0.053,-0.017
+LR untuned 0.6 (current)|fixed,LR|F1,white,-0.043,-0.064,-0.026
+LR untuned 0.6 (current)|fixed,LR|RecallFirst,any,-0.025,-0.065,+0.012
+LR untuned 0.6 (current)|fixed,LR|RecallFirst,white,-0.057,-0.103,-0.015
+LR untuned 0.6 (current)|fixed,LR|WhiteF1,any,-0.023,-0.049,-0.007
+LR untuned 0.6 (current)|fixed,LR|WhiteF1,white,-0.031,-0.059,-0.013
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|F1,any,-0.103,-0.167,-0.048
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|F1,white,-0.149,-0.235,-0.072
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|RecallFirst,any,-0.088,-0.154,-0.038
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|RecallFirst,white,-0.099,-0.192,-0.031
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|WhiteF1,any,-0.080,-0.143,-0.029
+LR untuned 0.6 (current)|fixed,SVM-LinearFast|WhiteF1,white,-0.092,-0.181,-0.028
+LR untuned 0.6 (current)|fixed,MLP|F1,any,-0.045,-0.095,-0.010
+LR untuned 0.6 (current)|fixed,MLP|F1,white,-0.063,-0.132,-0.010
+LR untuned 0.6 (current)|fixed,MLP|RecallFirst,any,-0.034,-0.066,-0.005
+LR untuned 0.6 (current)|fixed,MLP|RecallFirst,white,-0.039,-0.083,+0.003
+LR untuned 0.6 (current)|fixed,MLP|WhiteF1,any,-0.033,-0.079,+0.008
+LR untuned 0.6 (current)|fixed,MLP|WhiteF1,white,-0.016,-0.039,+0.009
+LR untuned 0.6 (current)|fixed,RF|F1,any,-0.053,-0.111,-0.006
+LR untuned 0.6 (current)|fixed,RF|F1,white,-0.069,-0.142,-0.003
+LR untuned 0.6 (current)|fixed,RF|RecallFirst,any,-0.054,-0.103,-0.013
+LR untuned 0.6 (current)|fixed,RF|RecallFirst,white,-0.063,-0.133,-0.001
+LR untuned 0.6 (current)|fixed,RF|WhiteF1,any,-0.059,-0.115,-0.015
+LR untuned 0.6 (current)|fixed,RF|WhiteF1,white,-0.081,-0.154,-0.018
+LR untuned 0.6 (current)|fixed,NB|F1,any,-0.087,-0.173,-0.015
+LR untuned 0.6 (current)|fixed,NB|F1,white,-0.200,-0.333,-0.088
+LR untuned 0.6 (current)|fixed,NB|RecallFirst,any,-0.101,-0.186,-0.030
+LR untuned 0.6 (current)|fixed,NB|RecallFirst,white,-0.200,-0.345,-0.084
+LR untuned 0.6 (current)|fixed,NB|WhiteF1,any,-0.106,-0.181,-0.034
+LR untuned 0.6 (current)|fixed,NB|WhiteF1,white,-0.203,-0.291,-0.114
+LR untuned 0.6 (current)|fixed,AdaBoost|F1,any,-0.192,-0.266,-0.121
+LR untuned 0.6 (current)|fixed,AdaBoost|F1,white,-0.194,-0.275,-0.108
+LR untuned 0.6 (current)|fixed,AdaBoost|RecallFirst,any,-0.325,-0.397,-0.249
+LR untuned 0.6 (current)|fixed,AdaBoost|RecallFirst,white,-0.377,-0.455,-0.291
+LR untuned 0.6 (current)|fixed,AdaBoost|WhiteF1,any,-0.192,-0.266,-0.121
+LR untuned 0.6 (current)|fixed,AdaBoost|WhiteF1,white,-0.194,-0.275,-0.108
+LR untuned 0.6 (current)|fixed,QDA|F1,any,-0.057,-0.143,+0.019
+LR untuned 0.6 (current)|fixed,QDA|F1,white,-0.133,-0.261,-0.023
+LR untuned 0.6 (current)|fixed,QDA|RecallFirst,any,-0.092,-0.188,-0.007
+LR untuned 0.6 (current)|fixed,QDA|RecallFirst,white,-0.157,-0.291,-0.029
+LR untuned 0.6 (current)|fixed,QDA|WhiteF1,any,-0.078,-0.169,+0.001
+LR untuned 0.6 (current)|fixed,QDA|WhiteF1,white,-0.157,-0.287,-0.042
+LR untuned 0.6 (current)|fixed,YOLO|WhiteF1,any,-0.166,-0.236,-0.095
+LR untuned 0.6 (current)|fixed,YOLO|WhiteF1,white,+0.014,-0.098,+0.124
+LR untuned 0.6 (current)|fixed,YOLO|RecallFirst,any,-0.181,-0.245,-0.109
+LR untuned 0.6 (current)|fixed,YOLO|RecallFirst,white,-0.024,-0.109,+0.074
+LR untuned 0.6 (current)|fixed,LR+YOLO|F1,any,+0.019,-0.022,+0.064
+LR untuned 0.6 (current)|fixed,LR+YOLO|F1,white,+0.038,-0.025,+0.116
+LR untuned 0.6 (current)|fixed,SVM-LinearFast+YOLO|F1,any,-0.020,-0.092,+0.054
+LR untuned 0.6 (current)|fixed,SVM-LinearFast+YOLO|F1,white,-0.012,-0.117,+0.098
+LR untuned 0.6 (current)|fixed,MLP+YOLO|F1,any,+0.010,-0.039,+0.058
+LR untuned 0.6 (current)|fixed,MLP+YOLO|F1,white,+0.025,-0.050,+0.108
+LR untuned 0.6 (current)|fixed,RF+YOLO|F1,any,+0.003,-0.053,+0.056
+LR untuned 0.6 (current)|fixed,RF+YOLO|F1,white,+0.020,-0.061,+0.111
+LR untuned 0.6 (current)|fixed,NB+YOLO|F1,any,+0.023,-0.039,+0.094
+LR untuned 0.6 (current)|fixed,NB+YOLO|F1,white,+0.003,-0.080,+0.107
+LR untuned 0.6 (current)|fixed,AdaBoost+YOLO|F1,any,-0.122,-0.210,-0.029
+LR untuned 0.6 (current)|fixed,AdaBoost+YOLO|F1,white,-0.096,-0.198,+0.024
+LR untuned 0.6 (current)|fixed,QDA+YOLO|F1,any,+0.022,-0.046,+0.091
+LR untuned 0.6 (current)|fixed,QDA+YOLO|F1,white,+0.014,-0.080,+0.116
+LR untuned 0.6 (current)|fixed,YOLO their exact 1376/0.5|fixed,any,-0.307,-0.386,-0.222
+LR untuned 0.6 (current)|fixed,YOLO their exact 1376/0.5|fixed,white,-0.137,-0.240,-0.035
+LR untuned 0.6 (current)|fixed,YOLO 512/0.10 (Nov 1)|fixed,any,-0.156,-0.226,-0.088
+LR untuned 0.6 (current)|fixed,YOLO 512/0.10 (Nov 1)|fixed,white,+0.057,-0.032,+0.146
+LR untuned 0.6 (current)|fixed,Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,any,+0.041,+0.012,+0.078
+LR untuned 0.6 (current)|fixed,Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,white,+0.069,+0.020,+0.132
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|F1,any,-0.074,-0.119,-0.039
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|F1,white,-0.113,-0.176,-0.063
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|RecallFirst,any,-0.067,-0.120,-0.019
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|RecallFirst,white,-0.126,-0.195,-0.062
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|WhiteF1,any,-0.065,-0.108,-0.032
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR|WhiteF1,white,-0.100,-0.167,-0.051
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|F1,any,-0.145,-0.218,-0.081
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|F1,white,-0.219,-0.314,-0.132
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|RecallFirst,any,-0.129,-0.201,-0.071
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|RecallFirst,white,-0.168,-0.268,-0.085
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|WhiteF1,any,-0.121,-0.193,-0.061
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast|WhiteF1,white,-0.162,-0.257,-0.083
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|F1,any,-0.086,-0.152,-0.038
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|F1,white,-0.133,-0.229,-0.059
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|RecallFirst,any,-0.076,-0.115,-0.040
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|RecallFirst,white,-0.109,-0.165,-0.055
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|WhiteF1,any,-0.074,-0.137,-0.023
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP|WhiteF1,white,-0.086,-0.143,-0.035
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|F1,any,-0.095,-0.166,-0.037
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|F1,white,-0.138,-0.222,-0.066
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|RecallFirst,any,-0.096,-0.160,-0.043
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|RecallFirst,white,-0.132,-0.214,-0.060
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|WhiteF1,any,-0.100,-0.168,-0.046
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF|WhiteF1,white,-0.150,-0.232,-0.080
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|F1,any,-0.129,-0.223,-0.050
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|F1,white,-0.269,-0.411,-0.155
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|RecallFirst,any,-0.142,-0.237,-0.064
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|RecallFirst,white,-0.269,-0.424,-0.147
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|WhiteF1,any,-0.147,-0.235,-0.071
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB|WhiteF1,white,-0.272,-0.371,-0.181
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|F1,any,-0.233,-0.307,-0.159
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|F1,white,-0.264,-0.340,-0.186
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|RecallFirst,any,-0.367,-0.445,-0.287
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|RecallFirst,white,-0.447,-0.521,-0.364
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|WhiteF1,any,-0.233,-0.307,-0.159
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost|WhiteF1,white,-0.264,-0.340,-0.186
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|F1,any,-0.099,-0.197,-0.020
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|F1,white,-0.202,-0.342,-0.089
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|RecallFirst,any,-0.133,-0.235,-0.048
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|RecallFirst,white,-0.227,-0.372,-0.093
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|WhiteF1,any,-0.119,-0.219,-0.036
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA|WhiteF1,white,-0.227,-0.366,-0.109
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO|WhiteF1,any,-0.207,-0.261,-0.157
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO|WhiteF1,white,-0.056,-0.142,+0.020
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO|RecallFirst,any,-0.223,-0.272,-0.172
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO|RecallFirst,white,-0.094,-0.159,-0.024
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR+YOLO|F1,any,-0.023,-0.048,+0.004
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR+YOLO|F1,white,-0.032,-0.066,+0.009
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast+YOLO|F1,any,-0.061,-0.125,-0.003
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,SVM-LinearFast+YOLO|F1,white,-0.082,-0.165,-0.009
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP+YOLO|F1,any,-0.032,-0.081,+0.005
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,MLP+YOLO|F1,white,-0.045,-0.115,+0.014
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF+YOLO|F1,any,-0.039,-0.086,+0.005
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,RF+YOLO|F1,white,-0.049,-0.107,+0.006
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB+YOLO|F1,any,-0.018,-0.075,+0.043
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,NB+YOLO|F1,white,-0.066,-0.126,+0.005
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost+YOLO|F1,any,-0.164,-0.245,-0.079
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,AdaBoost+YOLO|F1,white,-0.165,-0.254,-0.069
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA+YOLO|F1,any,-0.019,-0.082,+0.044
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,QDA+YOLO|F1,white,-0.055,-0.139,+0.021
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR untuned 0.6 (current)|fixed,any,-0.041,-0.078,-0.012
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,LR untuned 0.6 (current)|fixed,white,-0.069,-0.132,-0.020
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO their exact 1376/0.5|fixed,any,-0.348,-0.425,-0.277
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO their exact 1376/0.5|fixed,white,-0.207,-0.309,-0.115
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO 512/0.10 (Nov 1)|fixed,any,-0.197,-0.252,-0.147
+Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,YOLO 512/0.10 (Nov 1)|fixed,white,-0.012,-0.079,+0.052
+YOLO|WhiteF1,LR|F1,any,+0.133,+0.056,+0.204
+YOLO|WhiteF1,LR|F1,white,-0.057,-0.167,+0.056
+YOLO|WhiteF1,LR|RecallFirst,any,+0.141,+0.066,+0.217
+YOLO|WhiteF1,LR|RecallFirst,white,-0.071,-0.189,+0.052
+YOLO|WhiteF1,LR|WhiteF1,any,+0.143,+0.068,+0.214
+YOLO|WhiteF1,LR|WhiteF1,white,-0.044,-0.158,+0.066
+YOLO|WhiteF1,SVM-LinearFast|F1,any,+0.062,-0.022,+0.146
+YOLO|WhiteF1,SVM-LinearFast|F1,white,-0.163,-0.274,-0.056
+YOLO|WhiteF1,SVM-LinearFast|RecallFirst,any,+0.078,-0.011,+0.158
+YOLO|WhiteF1,SVM-LinearFast|RecallFirst,white,-0.112,-0.236,+0.011
+YOLO|WhiteF1,SVM-LinearFast|WhiteF1,any,+0.086,-0.001,+0.167
+YOLO|WhiteF1,SVM-LinearFast|WhiteF1,white,-0.106,-0.227,+0.015
+YOLO|WhiteF1,MLP|F1,any,+0.121,+0.032,+0.199
+YOLO|WhiteF1,MLP|F1,white,-0.077,-0.204,+0.042
+YOLO|WhiteF1,MLP|RecallFirst,any,+0.132,+0.060,+0.203
+YOLO|WhiteF1,MLP|RecallFirst,white,-0.053,-0.157,+0.063
+YOLO|WhiteF1,MLP|WhiteF1,any,+0.133,+0.051,+0.212
+YOLO|WhiteF1,MLP|WhiteF1,white,-0.030,-0.135,+0.079
+YOLO|WhiteF1,RF|F1,any,+0.113,+0.031,+0.190
+YOLO|WhiteF1,RF|F1,white,-0.082,-0.177,+0.001
+YOLO|WhiteF1,RF|RecallFirst,any,+0.111,+0.028,+0.188
+YOLO|WhiteF1,RF|RecallFirst,white,-0.076,-0.195,+0.034
+YOLO|WhiteF1,RF|WhiteF1,any,+0.107,+0.027,+0.182
+YOLO|WhiteF1,RF|WhiteF1,white,-0.094,-0.194,-0.002
+YOLO|WhiteF1,NB|F1,any,+0.079,-0.028,+0.174
+YOLO|WhiteF1,NB|F1,white,-0.213,-0.373,-0.069
+YOLO|WhiteF1,NB|RecallFirst,any,+0.065,-0.044,+0.156
+YOLO|WhiteF1,NB|RecallFirst,white,-0.214,-0.382,-0.069
+YOLO|WhiteF1,NB|WhiteF1,any,+0.060,-0.039,+0.156
+YOLO|WhiteF1,NB|WhiteF1,white,-0.216,-0.332,-0.081
+YOLO|WhiteF1,AdaBoost|F1,any,-0.026,-0.106,+0.062
+YOLO|WhiteF1,AdaBoost|F1,white,-0.208,-0.307,-0.097
+YOLO|WhiteF1,AdaBoost|RecallFirst,any,-0.159,-0.244,-0.071
+YOLO|WhiteF1,AdaBoost|RecallFirst,white,-0.391,-0.470,-0.306
+YOLO|WhiteF1,AdaBoost|WhiteF1,any,-0.026,-0.106,+0.062
+YOLO|WhiteF1,AdaBoost|WhiteF1,white,-0.208,-0.307,-0.097
+YOLO|WhiteF1,QDA|F1,any,+0.109,+0.003,+0.198
+YOLO|WhiteF1,QDA|F1,white,-0.146,-0.303,-0.012
+YOLO|WhiteF1,QDA|RecallFirst,any,+0.074,-0.039,+0.174
+YOLO|WhiteF1,QDA|RecallFirst,white,-0.171,-0.337,-0.016
+YOLO|WhiteF1,QDA|WhiteF1,any,+0.088,-0.018,+0.182
+YOLO|WhiteF1,QDA|WhiteF1,white,-0.171,-0.333,-0.026
+YOLO|WhiteF1,YOLO|RecallFirst,any,-0.015,-0.046,+0.018
+YOLO|WhiteF1,YOLO|RecallFirst,white,-0.038,-0.096,+0.020
+YOLO|WhiteF1,LR+YOLO|F1,any,+0.185,+0.139,+0.235
+YOLO|WhiteF1,LR+YOLO|F1,white,+0.024,-0.053,+0.115
+YOLO|WhiteF1,SVM-LinearFast+YOLO|F1,any,+0.146,+0.085,+0.208
+YOLO|WhiteF1,SVM-LinearFast+YOLO|F1,white,-0.026,-0.116,+0.057
+YOLO|WhiteF1,MLP+YOLO|F1,any,+0.175,+0.114,+0.231
+YOLO|WhiteF1,MLP+YOLO|F1,white,+0.011,-0.075,+0.100
+YOLO|WhiteF1,RF+YOLO|F1,any,+0.169,+0.122,+0.218
+YOLO|WhiteF1,RF+YOLO|F1,white,+0.006,-0.045,+0.060
+YOLO|WhiteF1,NB+YOLO|F1,any,+0.189,+0.129,+0.257
+YOLO|WhiteF1,NB+YOLO|F1,white,-0.010,-0.087,+0.074
+YOLO|WhiteF1,AdaBoost+YOLO|F1,any,+0.044,-0.033,+0.127
+YOLO|WhiteF1,AdaBoost+YOLO|F1,white,-0.109,-0.209,+0.004
+YOLO|WhiteF1,QDA+YOLO|F1,any,+0.188,+0.119,+0.255
+YOLO|WhiteF1,QDA+YOLO|F1,white,+0.000,-0.097,+0.089
+YOLO|WhiteF1,LR untuned 0.6 (current)|fixed,any,+0.166,+0.095,+0.236
+YOLO|WhiteF1,LR untuned 0.6 (current)|fixed,white,-0.014,-0.124,+0.098
+YOLO|WhiteF1,YOLO their exact 1376/0.5|fixed,any,-0.141,-0.194,-0.090
+YOLO|WhiteF1,YOLO their exact 1376/0.5|fixed,white,-0.151,-0.236,-0.077
+YOLO|WhiteF1,YOLO 512/0.10 (Nov 1)|fixed,any,+0.010,-0.009,+0.030
+YOLO|WhiteF1,YOLO 512/0.10 (Nov 1)|fixed,white,+0.043,-0.004,+0.106
+YOLO|WhiteF1,Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,any,+0.207,+0.157,+0.261
+YOLO|WhiteF1,Hybrid current: LR 0.6 + YOLO 512 C.25 M15|fixed,white,+0.056,-0.020,+0.142

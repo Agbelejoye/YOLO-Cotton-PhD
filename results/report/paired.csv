@@ -1,0 +1,433 @@
+tiles,group,method,class,diff_vs_current_hybrid,lo,hi
+test,25 Aug,Ours (current) LR 0.6,any,-0.062,-0.158,+0.000
+test,25 Aug,Ours (current) LR 0.6,white,-0.113,-0.250,+0.000
+test,25 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+test,25 Aug,"NEW rules, ours only",any,+0.023,-0.092,+0.118
+test,25 Aug,"NEW rules, ours only",white,-0.113,-0.250,+0.000
+test,25 Aug,"NEW rules, ours only",pink,+0.159,+0.061,+0.242
+test,25 Aug,NEW rules + YOLO (chosen),any,+0.075,+0.023,+0.134
+test,25 Aug,NEW rules + YOLO (chosen),white,-0.019,-0.070,+0.000
+test,25 Aug,NEW rules + YOLO (chosen),pink,+0.159,+0.061,+0.242
+test,25 Aug,YOLO 512/0.10,any,-0.126,-0.306,+0.079
+test,25 Aug,YOLO 512/0.10,white,-0.056,-0.137,+0.000
+test,25 Aug,YOLO 512/0.10,pink,-0.652,-0.846,-0.357
+test,25 Aug,YOLO their exact 1376/0.5,any,-0.275,-0.428,-0.088
+test,25 Aug,YOLO their exact 1376/0.5,white,-0.246,-0.372,-0.152
+test,25 Aug,YOLO their exact 1376/0.5,pink,-0.652,-0.846,-0.357
+test,25 Aug,MLP tuned,any,-0.068,-0.187,+0.000
+test,25 Aug,MLP tuned,white,-0.144,-0.315,-0.010
+test,25 Aug,MLP tuned,pink,+0.014,+0.000,+0.038
+test,25 Aug,RF tuned,any,-0.027,-0.163,+0.085
+test,25 Aug,RF tuned,white,-0.169,-0.324,-0.039
+test,25 Aug,RF tuned,pink,+0.117,-0.038,+0.253
+test,25 Aug,SVM-LinearFast tuned,any,-0.136,-0.306,-0.023
+test,25 Aug,SVM-LinearFast tuned,white,-0.489,-0.636,-0.346
+test,25 Aug,SVM-LinearFast tuned,pink,+0.223,+0.052,+0.365
+test,25 Aug,NB tuned,any,-0.135,-0.307,-0.029
+test,25 Aug,NB tuned,white,-0.384,-0.538,-0.259
+test,25 Aug,NB tuned,pink,+0.105,-0.075,+0.231
+test,25 Aug,QDA tuned,any,-0.088,-0.305,+0.022
+test,25 Aug,QDA tuned,white,-0.302,-0.515,-0.153
+test,25 Aug,QDA tuned,pink,+0.126,-0.075,+0.282
+test,25 Aug,AdaBoost tuned,any,-0.197,-0.310,-0.114
+test,25 Aug,AdaBoost tuned,white,-0.421,-0.523,-0.338
+test,25 Aug,AdaBoost tuned,pink,+0.085,-0.116,+0.219
+test,25 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.082,+0.011,+0.145
+test,25 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+test,25 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.148,-0.026,+0.271
+test,25 Aug,Ours + QDA pink (Tsum 0.7),any,+0.017,-0.144,+0.125
+test,25 Aug,Ours + QDA pink (Tsum 0.7),white,-0.113,-0.250,+0.000
+test,25 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.148,-0.026,+0.271
+test,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.103,+0.035,+0.154
+test,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.196,+0.018,+0.331
+test,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.115,+0.043,+0.185
+test,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+test,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.223,+0.052,+0.365
+test,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.085,+0.042,+0.148
+test,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.159,+0.078,+0.238
+test,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.064,-0.022,+0.138
+test,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.117,-0.038,+0.253
+test,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.085,+0.034,+0.141
+test,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.159,+0.061,+0.242
+test,22 Aug,Ours (current) LR 0.6,any,-0.018,-0.061,+0.016
+test,22 Aug,Ours (current) LR 0.6,white,-0.027,-0.119,+0.022
+test,22 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+test,22 Aug,"NEW rules, ours only",any,-0.002,-0.085,+0.056
+test,22 Aug,"NEW rules, ours only",white,-0.027,-0.119,+0.022
+test,22 Aug,"NEW rules, ours only",pink,+0.042,-0.115,+0.190
+test,22 Aug,NEW rules + YOLO (chosen),any,+0.016,-0.031,+0.055
+test,22 Aug,NEW rules + YOLO (chosen),white,+0.000,+0.000,+0.000
+test,22 Aug,NEW rules + YOLO (chosen),pink,+0.042,-0.115,+0.190
+test,22 Aug,YOLO 512/0.10,any,-0.172,-0.292,-0.057
+test,22 Aug,YOLO 512/0.10,white,-0.016,-0.104,+0.046
+test,22 Aug,YOLO 512/0.10,pink,-0.686,-0.800,-0.500
+test,22 Aug,YOLO their exact 1376/0.5,any,-0.380,-0.516,-0.252
+test,22 Aug,YOLO their exact 1376/0.5,white,-0.272,-0.468,-0.140
+test,22 Aug,YOLO their exact 1376/0.5,pink,-0.686,-0.800,-0.500
+test,22 Aug,MLP tuned,any,-0.028,-0.068,+0.029
+test,22 Aug,MLP tuned,white,-0.044,-0.119,+0.042
+test,22 Aug,MLP tuned,pink,+0.000,+0.000,+0.000
+test,22 Aug,RF tuned,any,+0.031,-0.060,+0.118
+test,22 Aug,RF tuned,white,+0.006,-0.155,+0.106
+test,22 Aug,RF tuned,pink,+0.079,-0.032,+0.217
+test,22 Aug,SVM-LinearFast tuned,any,+0.023,-0.074,+0.095
+test,22 Aug,SVM-LinearFast tuned,white,-0.022,-0.196,+0.073
+test,22 Aug,SVM-LinearFast tuned,pink,+0.102,+0.000,+0.220
+test,22 Aug,NB tuned,any,-0.008,-0.086,+0.054
+test,22 Aug,NB tuned,white,-0.053,-0.178,+0.032
+test,22 Aug,NB tuned,pink,+0.017,-0.064,+0.075
+test,22 Aug,QDA tuned,any,+0.014,-0.069,+0.076
+test,22 Aug,QDA tuned,white,-0.053,-0.178,+0.032
+test,22 Aug,QDA tuned,pink,+0.071,+0.000,+0.156
+test,22 Aug,AdaBoost tuned,any,-0.294,-0.377,-0.219
+test,22 Aug,AdaBoost tuned,white,-0.359,-0.511,-0.234
+test,22 Aug,AdaBoost tuned,pink,-0.126,-0.417,+0.136
+test,22 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.028,+0.000,+0.057
+test,22 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+test,22 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.200
+test,22 Aug,Ours + QDA pink (Tsum 0.7),any,+0.011,-0.042,+0.056
+test,22 Aug,Ours + QDA pink (Tsum 0.7),white,-0.027,-0.119,+0.022
+test,22 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.200
+test,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.037,+0.010,+0.066
+test,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.102,+0.025,+0.250
+test,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.037,+0.000,+0.073
+test,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+test,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.102,+0.000,+0.220
+test,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.008,-0.034,+0.049
+test,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.020,-0.129,+0.139
+test,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.028,-0.013,+0.071
+test,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.079,-0.032,+0.217
+test,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.016,-0.031,+0.055
+test,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.042,-0.115,+0.190
+test,22 + 25 Aug,Ours (current) LR 0.6,any,-0.039,-0.084,-0.001
+test,22 + 25 Aug,Ours (current) LR 0.6,white,-0.064,-0.143,+0.000
+test,22 + 25 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"NEW rules, ours only",any,+0.008,-0.053,+0.063
+test,22 + 25 Aug,"NEW rules, ours only",white,-0.064,-0.143,+0.000
+test,22 + 25 Aug,"NEW rules, ours only",pink,+0.105,+0.010,+0.195
+test,22 + 25 Aug,NEW rules + YOLO (chosen),any,+0.043,+0.005,+0.080
+test,22 + 25 Aug,NEW rules + YOLO (chosen),white,-0.008,-0.028,+0.000
+test,22 + 25 Aug,NEW rules + YOLO (chosen),pink,+0.105,+0.010,+0.195
+test,22 + 25 Aug,YOLO 512/0.10,any,-0.151,-0.257,-0.045
+test,22 + 25 Aug,YOLO 512/0.10,white,-0.029,-0.089,+0.018
+test,22 + 25 Aug,YOLO 512/0.10,pink,-0.667,-0.792,-0.500
+test,22 + 25 Aug,YOLO their exact 1376/0.5,any,-0.327,-0.435,-0.222
+test,22 + 25 Aug,YOLO their exact 1376/0.5,white,-0.248,-0.363,-0.171
+test,22 + 25 Aug,YOLO their exact 1376/0.5,pink,-0.667,-0.792,-0.500
+test,22 + 25 Aug,MLP tuned,any,-0.047,-0.098,-0.002
+test,22 + 25 Aug,MLP tuned,white,-0.087,-0.166,-0.014
+test,22 + 25 Aug,MLP tuned,pink,+0.008,+0.000,+0.023
+test,22 + 25 Aug,RF tuned,any,+0.004,-0.074,+0.077
+test,22 + 25 Aug,RF tuned,white,-0.069,-0.185,+0.035
+test,22 + 25 Aug,RF tuned,pink,+0.100,+0.000,+0.201
+test,22 + 25 Aug,SVM-LinearFast tuned,any,-0.046,-0.133,+0.036
+test,22 + 25 Aug,SVM-LinearFast tuned,white,-0.200,-0.370,-0.054
+test,22 + 25 Aug,SVM-LinearFast tuned,pink,+0.164,+0.063,+0.263
+test,22 + 25 Aug,NB tuned,any,-0.065,-0.146,-0.001
+test,22 + 25 Aug,NB tuned,white,-0.185,-0.311,-0.080
+test,22 + 25 Aug,NB tuned,pink,+0.063,-0.025,+0.135
+test,22 + 25 Aug,QDA tuned,any,-0.032,-0.118,+0.034
+test,22 + 25 Aug,QDA tuned,white,-0.155,-0.275,-0.057
+test,22 + 25 Aug,QDA tuned,pink,+0.100,+0.004,+0.191
+test,22 + 25 Aug,AdaBoost tuned,any,-0.250,-0.320,-0.185
+test,22 + 25 Aug,AdaBoost tuned,white,-0.387,-0.484,-0.301
+test,22 + 25 Aug,AdaBoost tuned,pink,+0.000,-0.175,+0.142
+test,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.052,+0.017,+0.090
+test,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.116,+0.033,+0.206
+test,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),any,+0.013,-0.055,+0.072
+test,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),white,-0.064,-0.143,+0.000
+test,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.116,+0.033,+0.206
+test,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.066,+0.029,+0.103
+test,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.152,+0.061,+0.252
+test,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.071,+0.030,+0.116
+test,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.164,+0.063,+0.263
+test,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.043,+0.007,+0.083
+test,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.094,+0.008,+0.182
+test,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.045,+0.000,+0.088
+test,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.100,+0.000,+0.201
+test,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.047,+0.010,+0.085
+test,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.105,+0.010,+0.195
+test,19 Aug,Ours (current) LR 0.6,any,-0.088,-0.166,-0.013
+test,19 Aug,Ours (current) LR 0.6,white,-0.147,-0.229,-0.053
+test,19 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+test,19 Aug,"NEW rules, ours only",any,-0.098,-0.190,-0.011
+test,19 Aug,"NEW rules, ours only",white,-0.147,-0.229,-0.053
+test,19 Aug,"NEW rules, ours only",pink,-0.012,-0.170,+0.070
+test,19 Aug,NEW rules + YOLO (chosen),any,+0.008,-0.020,+0.034
+test,19 Aug,NEW rules + YOLO (chosen),white,+0.004,-0.014,+0.032
+test,19 Aug,NEW rules + YOLO (chosen),pink,-0.012,-0.170,+0.070
+test,19 Aug,YOLO 512/0.10,any,-0.086,-0.223,+0.073
+test,19 Aug,YOLO 512/0.10,white,+0.057,-0.048,+0.193
+test,19 Aug,YOLO 512/0.10,pink,-0.870,-0.955,-0.706
+test,19 Aug,YOLO their exact 1376/0.5,any,-0.175,-0.312,-0.016
+test,19 Aug,YOLO their exact 1376/0.5,white,-0.022,-0.145,+0.124
+test,19 Aug,YOLO their exact 1376/0.5,pink,-0.870,-0.955,-0.706
+test,19 Aug,MLP tuned,any,-0.161,-0.322,-0.023
+test,19 Aug,MLP tuned,white,-0.396,-0.550,-0.209
+test,19 Aug,MLP tuned,pink,+0.005,-0.063,+0.080
+test,19 Aug,RF tuned,any,-0.086,-0.230,+0.040
+test,19 Aug,RF tuned,white,-0.147,-0.332,+0.059
+test,19 Aug,RF tuned,pink,-0.100,-0.237,+0.050
+test,19 Aug,SVM-LinearFast tuned,any,-0.406,-0.565,-0.225
+test,19 Aug,SVM-LinearFast tuned,white,-0.719,-0.835,-0.557
+test,19 Aug,SVM-LinearFast tuned,pink,-0.092,-0.280,+0.084
+test,19 Aug,NB tuned,any,-0.155,-0.345,-0.005
+test,19 Aug,NB tuned,white,-0.355,-0.553,-0.139
+test,19 Aug,NB tuned,pink,+0.014,-0.082,+0.115
+test,19 Aug,QDA tuned,any,-0.102,-0.259,+0.043
+test,19 Aug,QDA tuned,white,-0.225,-0.410,-0.006
+test,19 Aug,QDA tuned,pink,-0.012,-0.151,+0.091
+test,19 Aug,AdaBoost tuned,any,-0.201,-0.381,-0.035
+test,19 Aug,AdaBoost tuned,white,-0.331,-0.538,-0.105
+test,19 Aug,AdaBoost tuned,pink,-0.120,-0.238,+0.050
+test,19 Aug,Hybrid + QDA pink (Tsum 0.7),any,-0.010,-0.049,+0.022
+test,19 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+test,19 Aug,Hybrid + QDA pink (Tsum 0.7),pink,-0.020,-0.167,+0.083
+test,19 Aug,Ours + QDA pink (Tsum 0.7),any,-0.103,-0.196,-0.013
+test,19 Aug,Ours + QDA pink (Tsum 0.7),white,-0.147,-0.229,-0.053
+test,19 Aug,Ours + QDA pink (Tsum 0.7),pink,-0.020,-0.167,+0.083
+test,19 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,-0.010,-0.049,+0.022
+test,19 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,19 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,-0.020,-0.167,+0.083
+test,19 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,-0.029,-0.074,+0.017
+test,19 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+test,19 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,-0.092,-0.280,+0.084
+test,19 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.001,-0.022,+0.016
+test,19 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,19 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.014,-0.084,+0.081
+test,19 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,-0.030,-0.075,+0.016
+test,19 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,19 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,-0.100,-0.237,+0.050
+test,19 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.005,-0.018,+0.021
+test,19 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,19 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,-0.012,-0.170,+0.070
+test,All 3 days,Ours (current) LR 0.6,any,-0.061,-0.110,-0.020
+test,All 3 days,Ours (current) LR 0.6,white,-0.103,-0.168,-0.044
+test,All 3 days,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+test,All 3 days,"NEW rules, ours only",any,-0.041,-0.103,+0.012
+test,All 3 days,"NEW rules, ours only",white,-0.103,-0.168,-0.044
+test,All 3 days,"NEW rules, ours only",pink,+0.063,-0.008,+0.133
+test,All 3 days,NEW rules + YOLO (chosen),any,+0.025,+0.003,+0.049
+test,All 3 days,NEW rules + YOLO (chosen),white,-0.001,-0.014,+0.012
+test,All 3 days,NEW rules + YOLO (chosen),pink,+0.063,-0.008,+0.133
+test,All 3 days,YOLO 512/0.10,any,-0.120,-0.203,-0.026
+test,All 3 days,YOLO 512/0.10,white,+0.018,-0.044,+0.096
+test,All 3 days,YOLO 512/0.10,pink,-0.740,-0.834,-0.615
+test,All 3 days,YOLO their exact 1376/0.5,any,-0.251,-0.338,-0.153
+test,All 3 days,YOLO their exact 1376/0.5,white,-0.126,-0.215,-0.033
+test,All 3 days,YOLO their exact 1376/0.5,pink,-0.740,-0.834,-0.615
+test,All 3 days,MLP tuned,any,-0.085,-0.159,-0.014
+test,All 3 days,MLP tuned,white,-0.182,-0.311,-0.058
+test,All 3 days,MLP tuned,pink,+0.010,-0.014,+0.037
+test,All 3 days,RF tuned,any,-0.029,-0.109,+0.047
+test,All 3 days,RF tuned,white,-0.091,-0.210,+0.028
+test,All 3 days,RF tuned,pink,+0.028,-0.064,+0.123
+test,All 3 days,SVM-LinearFast tuned,any,-0.171,-0.287,-0.060
+test,All 3 days,SVM-LinearFast tuned,white,-0.368,-0.551,-0.184
+test,All 3 days,SVM-LinearFast tuned,pink,+0.072,-0.029,+0.168
+test,All 3 days,NB tuned,any,-0.098,-0.190,-0.020
+test,All 3 days,NB tuned,white,-0.244,-0.383,-0.106
+test,All 3 days,NB tuned,pink,+0.046,-0.020,+0.106
+test,All 3 days,QDA tuned,any,-0.059,-0.148,+0.019
+test,All 3 days,QDA tuned,white,-0.178,-0.304,-0.052
+test,All 3 days,QDA tuned,pink,+0.060,-0.012,+0.134
+test,All 3 days,AdaBoost tuned,any,-0.227,-0.307,-0.150
+test,All 3 days,AdaBoost tuned,white,-0.340,-0.445,-0.232
+test,All 3 days,AdaBoost tuned,pink,-0.041,-0.157,+0.067
+test,All 3 days,Hybrid + QDA pink (Tsum 0.7),any,+0.022,-0.007,+0.051
+test,All 3 days,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+test,All 3 days,Hybrid + QDA pink (Tsum 0.7),pink,+0.067,-0.006,+0.140
+test,All 3 days,Ours + QDA pink (Tsum 0.7),any,-0.040,-0.105,+0.017
+test,All 3 days,Ours + QDA pink (Tsum 0.7),white,-0.103,-0.168,-0.044
+test,All 3 days,Ours + QDA pink (Tsum 0.7),pink,+0.067,-0.006,+0.140
+test,All 3 days,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.028,-0.001,+0.057
+test,All 3 days,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,All 3 days,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.090,+0.013,+0.164
+test,All 3 days,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.022,-0.015,+0.057
+test,All 3 days,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+test,All 3 days,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.072,-0.029,+0.168
+test,All 3 days,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.022,+0.001,+0.043
+test,All 3 days,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,All 3 days,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.067,+0.003,+0.126
+test,All 3 days,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.009,-0.028,+0.045
+test,All 3 days,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,All 3 days,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.028,-0.064,+0.123
+test,All 3 days,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.026,+0.005,+0.048
+test,All 3 days,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+test,All 3 days,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.063,-0.008,+0.133
+dev,25 Aug,Ours (current) LR 0.6,any,-0.049,-0.114,-0.010
+dev,25 Aug,Ours (current) LR 0.6,white,-0.096,-0.213,-0.021
+dev,25 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+dev,25 Aug,"NEW rules, ours only",any,-0.011,-0.091,+0.044
+dev,25 Aug,"NEW rules, ours only",white,-0.096,-0.213,-0.021
+dev,25 Aug,"NEW rules, ours only",pink,+0.079,+0.030,+0.140
+dev,25 Aug,NEW rules + YOLO (chosen),any,+0.051,+0.007,+0.106
+dev,25 Aug,NEW rules + YOLO (chosen),white,+0.023,-0.027,+0.094
+dev,25 Aug,NEW rules + YOLO (chosen),pink,+0.079,+0.030,+0.140
+dev,25 Aug,YOLO 512/0.10,any,-0.171,-0.253,-0.087
+dev,25 Aug,YOLO 512/0.10,white,+0.032,-0.065,+0.146
+dev,25 Aug,YOLO 512/0.10,pink,-0.742,-0.846,-0.667
+dev,25 Aug,YOLO their exact 1376/0.5,any,-0.296,-0.384,-0.191
+dev,25 Aug,YOLO their exact 1376/0.5,white,-0.119,-0.198,-0.028
+dev,25 Aug,YOLO their exact 1376/0.5,pink,-0.742,-0.846,-0.667
+dev,25 Aug,MLP tuned,any,-0.061,-0.143,-0.007
+dev,25 Aug,MLP tuned,white,-0.096,-0.213,-0.021
+dev,25 Aug,MLP tuned,pink,-0.023,-0.080,+0.019
+dev,25 Aug,RF tuned,any,-0.026,-0.127,+0.043
+dev,25 Aug,RF tuned,white,-0.110,-0.259,-0.002
+dev,25 Aug,RF tuned,pink,+0.110,-0.012,+0.214
+dev,25 Aug,SVM-LinearFast tuned,any,-0.131,-0.260,-0.020
+dev,25 Aug,SVM-LinearFast tuned,white,-0.375,-0.532,-0.249
+dev,25 Aug,SVM-LinearFast tuned,pink,+0.156,+0.015,+0.263
+dev,25 Aug,NB tuned,any,-0.169,-0.318,-0.043
+dev,25 Aug,NB tuned,white,-0.439,-0.659,-0.196
+dev,25 Aug,NB tuned,pink,+0.073,-0.022,+0.148
+dev,25 Aug,QDA tuned,any,-0.106,-0.247,+0.005
+dev,25 Aug,QDA tuned,white,-0.239,-0.414,-0.078
+dev,25 Aug,QDA tuned,pink,+0.073,-0.047,+0.163
+dev,25 Aug,AdaBoost tuned,any,-0.207,-0.316,-0.121
+dev,25 Aug,AdaBoost tuned,white,-0.255,-0.357,-0.164
+dev,25 Aug,AdaBoost tuned,pink,-0.106,-0.298,+0.010
+dev,25 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.054,+0.023,+0.087
+dev,25 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+dev,25 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.156,+0.063,+0.230
+dev,25 Aug,Ours + QDA pink (Tsum 0.7),any,+0.002,-0.083,+0.061
+dev,25 Aug,Ours + QDA pink (Tsum 0.7),white,-0.096,-0.213,-0.021
+dev,25 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.156,+0.063,+0.230
+dev,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.027,-0.021,+0.070
+dev,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.091,-0.050,+0.222
+dev,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.054,-0.001,+0.114
+dev,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+dev,25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.156,+0.015,+0.263
+dev,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.055,+0.015,+0.104
+dev,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.079,+0.033,+0.116
+dev,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.052,-0.005,+0.108
+dev,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.110,-0.012,+0.214
+dev,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.039,+0.013,+0.067
+dev,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.079,+0.030,+0.140
+dev,22 Aug,Ours (current) LR 0.6,any,-0.036,-0.093,+0.001
+dev,22 Aug,Ours (current) LR 0.6,white,-0.054,-0.139,+0.000
+dev,22 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+dev,22 Aug,"NEW rules, ours only",any,-0.032,-0.112,+0.023
+dev,22 Aug,"NEW rules, ours only",white,-0.054,-0.139,+0.000
+dev,22 Aug,"NEW rules, ours only",pink,+0.016,-0.107,+0.113
+dev,22 Aug,NEW rules + YOLO (chosen),any,+0.005,-0.028,+0.034
+dev,22 Aug,NEW rules + YOLO (chosen),white,+0.000,+0.000,+0.000
+dev,22 Aug,NEW rules + YOLO (chosen),pink,+0.016,-0.107,+0.113
+dev,22 Aug,YOLO 512/0.10,any,-0.219,-0.293,-0.157
+dev,22 Aug,YOLO 512/0.10,white,-0.050,-0.148,+0.033
+dev,22 Aug,YOLO 512/0.10,pink,-0.792,-0.894,-0.667
+dev,22 Aug,YOLO their exact 1376/0.5,any,-0.394,-0.510,-0.293
+dev,22 Aug,YOLO their exact 1376/0.5,white,-0.283,-0.441,-0.136
+dev,22 Aug,YOLO their exact 1376/0.5,pink,-0.792,-0.894,-0.667
+dev,22 Aug,MLP tuned,any,-0.028,-0.090,+0.016
+dev,22 Aug,MLP tuned,white,-0.042,-0.133,+0.024
+dev,22 Aug,MLP tuned,pink,+0.000,-0.075,+0.067
+dev,22 Aug,RF tuned,any,-0.071,-0.184,+0.026
+dev,22 Aug,RF tuned,white,-0.108,-0.251,+0.005
+dev,22 Aug,RF tuned,pink,-0.001,-0.130,+0.101
+dev,22 Aug,SVM-LinearFast tuned,any,-0.081,-0.203,+0.026
+dev,22 Aug,SVM-LinearFast tuned,white,-0.123,-0.252,-0.001
+dev,22 Aug,SVM-LinearFast tuned,pink,-0.001,-0.173,+0.120
+dev,22 Aug,NB tuned,any,-0.062,-0.205,+0.038
+dev,22 Aug,NB tuned,white,-0.138,-0.341,+0.014
+dev,22 Aug,NB tuned,pink,+0.059,-0.043,+0.179
+dev,22 Aug,QDA tuned,any,-0.050,-0.206,+0.066
+dev,22 Aug,QDA tuned,white,-0.131,-0.332,+0.021
+dev,22 Aug,QDA tuned,pink,+0.088,-0.033,+0.195
+dev,22 Aug,AdaBoost tuned,any,-0.250,-0.351,-0.141
+dev,22 Aug,AdaBoost tuned,white,-0.267,-0.373,-0.160
+dev,22 Aug,AdaBoost tuned,pink,-0.192,-0.376,-0.026
+dev,22 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.017,-0.020,+0.050
+dev,22 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+dev,22 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.059,-0.080,+0.150
+dev,22 Aug,Ours + QDA pink (Tsum 0.7),any,-0.019,-0.094,+0.033
+dev,22 Aug,Ours + QDA pink (Tsum 0.7),white,-0.054,-0.139,+0.000
+dev,22 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.059,-0.080,+0.150
+dev,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.024,-0.018,+0.065
+dev,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.083,-0.068,+0.194
+dev,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,-0.000,-0.045,+0.040
+dev,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+dev,22 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,-0.001,-0.173,+0.120
+dev,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.012,-0.016,+0.038
+dev,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.041,-0.056,+0.125
+dev,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,-0.000,-0.034,+0.032
+dev,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,-0.001,-0.130,+0.101
+dev,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.005,-0.028,+0.034
+dev,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.016,-0.107,+0.113
+dev,22 + 25 Aug,Ours (current) LR 0.6,any,-0.041,-0.078,-0.013
+dev,22 + 25 Aug,Ours (current) LR 0.6,white,-0.069,-0.131,-0.022
+dev,22 + 25 Aug,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"NEW rules, ours only",any,-0.023,-0.069,+0.019
+dev,22 + 25 Aug,"NEW rules, ours only",white,-0.069,-0.131,-0.022
+dev,22 + 25 Aug,"NEW rules, ours only",pink,+0.050,-0.014,+0.103
+dev,22 + 25 Aug,NEW rules + YOLO (chosen),any,+0.025,-0.003,+0.053
+dev,22 + 25 Aug,NEW rules + YOLO (chosen),white,+0.009,-0.009,+0.032
+dev,22 + 25 Aug,NEW rules + YOLO (chosen),pink,+0.050,-0.014,+0.103
+dev,22 + 25 Aug,YOLO 512/0.10,any,-0.197,-0.250,-0.145
+dev,22 + 25 Aug,YOLO 512/0.10,white,-0.012,-0.079,+0.055
+dev,22 + 25 Aug,YOLO 512/0.10,pink,-0.765,-0.842,-0.694
+dev,22 + 25 Aug,YOLO their exact 1376/0.5,any,-0.348,-0.427,-0.273
+dev,22 + 25 Aug,YOLO their exact 1376/0.5,white,-0.207,-0.308,-0.112
+dev,22 + 25 Aug,YOLO their exact 1376/0.5,pink,-0.765,-0.842,-0.694
+dev,22 + 25 Aug,MLP tuned,any,-0.042,-0.088,-0.005
+dev,22 + 25 Aug,MLP tuned,white,-0.062,-0.126,-0.007
+dev,22 + 25 Aug,MLP tuned,pink,-0.013,-0.055,+0.026
+dev,22 + 25 Aug,RF tuned,any,-0.050,-0.118,+0.015
+dev,22 + 25 Aug,RF tuned,white,-0.108,-0.199,-0.022
+dev,22 + 25 Aug,RF tuned,pink,+0.058,-0.028,+0.135
+dev,22 + 25 Aug,SVM-LinearFast tuned,any,-0.102,-0.188,-0.021
+dev,22 + 25 Aug,SVM-LinearFast tuned,white,-0.212,-0.320,-0.108
+dev,22 + 25 Aug,SVM-LinearFast tuned,pink,+0.080,-0.029,+0.162
+dev,22 + 25 Aug,NB tuned,any,-0.107,-0.206,-0.023
+dev,22 + 25 Aug,NB tuned,white,-0.247,-0.412,-0.105
+dev,22 + 25 Aug,NB tuned,pink,+0.068,+0.003,+0.130
+dev,22 + 25 Aug,QDA tuned,any,-0.076,-0.173,+0.009
+dev,22 + 25 Aug,QDA tuned,white,-0.175,-0.305,-0.060
+dev,22 + 25 Aug,QDA tuned,pink,+0.081,+0.004,+0.147
+dev,22 + 25 Aug,AdaBoost tuned,any,-0.233,-0.308,-0.161
+dev,22 + 25 Aug,AdaBoost tuned,white,-0.264,-0.338,-0.187
+dev,22 + 25 Aug,AdaBoost tuned,pink,-0.146,-0.276,-0.040
+dev,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),any,+0.033,+0.006,+0.056
+dev,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,Hybrid + QDA pink (Tsum 0.7),pink,+0.110,+0.031,+0.172
+dev,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),any,-0.010,-0.058,+0.030
+dev,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),white,-0.069,-0.131,-0.022
+dev,22 + 25 Aug,Ours + QDA pink (Tsum 0.7),pink,+0.110,+0.031,+0.172
+dev,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.025,-0.005,+0.054
+dev,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.089,-0.007,+0.173
+dev,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.022,-0.013,+0.058
+dev,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.080,-0.029,+0.162
+dev,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.031,+0.006,+0.058
+dev,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.062,+0.011,+0.104
+dev,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.022,-0.009,+0.054
+dev,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.058,-0.028,+0.135
+dev,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.019,-0.004,+0.040
+dev,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.050,-0.014,+0.103

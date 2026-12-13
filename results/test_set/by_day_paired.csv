@@ -1,0 +1,385 @@
+day,reference,method,class,diff,lo,hi
+8.19.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,any,+0.088,+0.017,+0.171
+8.19.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,pink,+0.000,+0.000,+0.000
+8.19.25,Ours (current) LR 0.6,YOLO 512/0.10,any,+0.002,-0.159,+0.186
+8.19.25,Ours (current) LR 0.6,YOLO 512/0.10,white,+0.204,+0.053,+0.356
+8.19.25,Ours (current) LR 0.6,YOLO 512/0.10,pink,-0.870,-0.963,-0.710
+8.19.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,any,-0.086,-0.235,+0.080
+8.19.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,white,+0.126,-0.013,+0.263
+8.19.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,pink,-0.870,-0.963,-0.710
+8.19.25,Ours (current) LR 0.6,MLP tuned,any,-0.072,-0.210,+0.059
+8.19.25,Ours (current) LR 0.6,MLP tuned,white,-0.249,-0.388,-0.091
+8.19.25,Ours (current) LR 0.6,MLP tuned,pink,+0.005,-0.071,+0.083
+8.19.25,Ours (current) LR 0.6,RF tuned,any,+0.002,-0.128,+0.133
+8.19.25,Ours (current) LR 0.6,RF tuned,white,+0.000,-0.171,+0.169
+8.19.25,Ours (current) LR 0.6,RF tuned,pink,-0.100,-0.235,+0.048
+8.19.25,Ours (current) LR 0.6,SVM-LinearFast tuned,any,-0.318,-0.471,-0.154
+8.19.25,Ours (current) LR 0.6,SVM-LinearFast tuned,white,-0.571,-0.718,-0.410
+8.19.25,Ours (current) LR 0.6,SVM-LinearFast tuned,pink,-0.092,-0.285,+0.067
+8.19.25,Ours (current) LR 0.6,NB tuned,any,-0.067,-0.230,+0.092
+8.19.25,Ours (current) LR 0.6,NB tuned,white,-0.208,-0.382,-0.015
+8.19.25,Ours (current) LR 0.6,NB tuned,pink,+0.014,-0.081,+0.106
+8.19.25,Ours (current) LR 0.6,QDA tuned,any,-0.014,-0.148,+0.117
+8.19.25,Ours (current) LR 0.6,QDA tuned,white,-0.078,-0.237,+0.094
+8.19.25,Ours (current) LR 0.6,QDA tuned,pink,-0.012,-0.162,+0.080
+8.19.25,Ours (current) LR 0.6,AdaBoost tuned,any,-0.112,-0.260,+0.046
+8.19.25,Ours (current) LR 0.6,AdaBoost tuned,white,-0.183,-0.373,+0.012
+8.19.25,Ours (current) LR 0.6,AdaBoost tuned,pink,-0.120,-0.230,+0.054
+8.19.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),any,+0.079,+0.000,+0.166
+8.19.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),pink,-0.020,-0.184,+0.072
+8.19.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),any,-0.015,-0.053,+0.012
+8.19.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.19.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),pink,-0.020,-0.184,+0.072
+8.19.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.079,+0.000,+0.166
+8.19.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,-0.020,-0.184,+0.072
+8.19.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.059,-0.034,+0.162
+8.19.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,-0.092,-0.285,+0.067
+8.19.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.089,+0.019,+0.171
+8.19.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.014,-0.088,+0.085
+8.19.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.059,-0.038,+0.165
+8.19.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,-0.100,-0.235,+0.048
+8.19.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.094,+0.021,+0.175
+8.19.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.147,+0.057,+0.232
+8.19.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,-0.012,-0.169,+0.071
+8.19.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,any,-0.088,-0.171,-0.017
+8.19.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,white,-0.147,-0.232,-0.057
+8.19.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,any,-0.086,-0.219,+0.073
+8.19.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,white,+0.057,-0.045,+0.193
+8.19.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,pink,-0.870,-0.963,-0.710
+8.19.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,any,-0.175,-0.310,-0.006
+8.19.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,white,-0.022,-0.143,+0.121
+8.19.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,pink,-0.870,-0.963,-0.710
+8.19.25,Hybrid: ours + YOLO 512,MLP tuned,any,-0.161,-0.318,-0.025
+8.19.25,Hybrid: ours + YOLO 512,MLP tuned,white,-0.396,-0.553,-0.207
+8.19.25,Hybrid: ours + YOLO 512,MLP tuned,pink,+0.005,-0.071,+0.083
+8.19.25,Hybrid: ours + YOLO 512,RF tuned,any,-0.086,-0.230,+0.041
+8.19.25,Hybrid: ours + YOLO 512,RF tuned,white,-0.147,-0.329,+0.056
+8.19.25,Hybrid: ours + YOLO 512,RF tuned,pink,-0.100,-0.235,+0.048
+8.19.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,any,-0.406,-0.564,-0.247
+8.19.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,white,-0.719,-0.833,-0.563
+8.19.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,pink,-0.092,-0.285,+0.067
+8.19.25,Hybrid: ours + YOLO 512,NB tuned,any,-0.155,-0.338,-0.006
+8.19.25,Hybrid: ours + YOLO 512,NB tuned,white,-0.355,-0.547,-0.147
+8.19.25,Hybrid: ours + YOLO 512,NB tuned,pink,+0.014,-0.081,+0.106
+8.19.25,Hybrid: ours + YOLO 512,QDA tuned,any,-0.102,-0.252,+0.033
+8.19.25,Hybrid: ours + YOLO 512,QDA tuned,white,-0.225,-0.405,-0.022
+8.19.25,Hybrid: ours + YOLO 512,QDA tuned,pink,-0.012,-0.162,+0.080
+8.19.25,Hybrid: ours + YOLO 512,AdaBoost tuned,any,-0.201,-0.380,-0.040
+8.19.25,Hybrid: ours + YOLO 512,AdaBoost tuned,white,-0.331,-0.540,-0.110
+8.19.25,Hybrid: ours + YOLO 512,AdaBoost tuned,pink,-0.120,-0.230,+0.054
+8.19.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),any,-0.010,-0.053,+0.022
+8.19.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),pink,-0.020,-0.184,+0.072
+8.19.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),any,-0.103,-0.203,-0.017
+8.19.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),white,-0.147,-0.232,-0.057
+8.19.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),pink,-0.020,-0.184,+0.072
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",any,-0.010,-0.053,+0.022
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,-0.020,-0.184,+0.072
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,-0.029,-0.075,+0.016
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,-0.092,-0.285,+0.067
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.001,-0.022,+0.016
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.014,-0.088,+0.085
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",any,-0.030,-0.078,+0.016
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,-0.100,-0.235,+0.048
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.005,-0.018,+0.021
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.19.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,-0.012,-0.169,+0.071
+8.22.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,any,+0.018,-0.016,+0.059
+8.22.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,pink,+0.000,+0.000,+0.000
+8.22.25,Ours (current) LR 0.6,YOLO 512/0.10,any,-0.154,-0.244,-0.072
+8.22.25,Ours (current) LR 0.6,YOLO 512/0.10,white,+0.011,-0.060,+0.096
+8.22.25,Ours (current) LR 0.6,YOLO 512/0.10,pink,-0.686,-0.800,-0.500
+8.22.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,any,-0.362,-0.511,-0.234
+8.22.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,white,-0.245,-0.469,-0.056
+8.22.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,pink,-0.686,-0.800,-0.500
+8.22.25,Ours (current) LR 0.6,MLP tuned,any,-0.010,-0.051,+0.039
+8.22.25,Ours (current) LR 0.6,MLP tuned,white,-0.017,-0.070,+0.063
+8.22.25,Ours (current) LR 0.6,MLP tuned,pink,+0.000,+0.000,+0.000
+8.22.25,Ours (current) LR 0.6,RF tuned,any,+0.050,-0.024,+0.117
+8.22.25,Ours (current) LR 0.6,RF tuned,white,+0.033,-0.040,+0.092
+8.22.25,Ours (current) LR 0.6,RF tuned,pink,+0.079,-0.032,+0.214
+8.22.25,Ours (current) LR 0.6,SVM-LinearFast tuned,any,+0.041,-0.032,+0.098
+8.22.25,Ours (current) LR 0.6,SVM-LinearFast tuned,white,+0.005,-0.082,+0.056
+8.22.25,Ours (current) LR 0.6,SVM-LinearFast tuned,pink,+0.102,+0.000,+0.216
+8.22.25,Ours (current) LR 0.6,NB tuned,any,+0.010,-0.054,+0.061
+8.22.25,Ours (current) LR 0.6,NB tuned,white,-0.026,-0.103,+0.054
+8.22.25,Ours (current) LR 0.6,NB tuned,pink,+0.017,-0.063,+0.077
+8.22.25,Ours (current) LR 0.6,QDA tuned,any,+0.032,-0.033,+0.081
+8.22.25,Ours (current) LR 0.6,QDA tuned,white,-0.026,-0.103,+0.054
+8.22.25,Ours (current) LR 0.6,QDA tuned,pink,+0.071,+0.000,+0.158
+8.22.25,Ours (current) LR 0.6,AdaBoost tuned,any,-0.275,-0.356,-0.200
+8.22.25,Ours (current) LR 0.6,AdaBoost tuned,white,-0.332,-0.485,-0.185
+8.22.25,Ours (current) LR 0.6,AdaBoost tuned,pink,-0.126,-0.422,+0.158
+8.22.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),any,+0.047,+0.000,+0.096
+8.22.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.204
+8.22.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),any,+0.029,+0.000,+0.060
+8.22.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.22.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.204
+8.22.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.055,+0.012,+0.103
+8.22.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.102,+0.021,+0.252
+8.22.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.055,+0.000,+0.124
+8.22.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.102,+0.000,+0.216
+8.22.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.026,-0.015,+0.080
+8.22.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.020,-0.126,+0.142
+8.22.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.047,-0.011,+0.119
+8.22.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.079,-0.032,+0.214
+8.22.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.034,+0.000,+0.084
+8.22.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.027,-0.022,+0.114
+8.22.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.042,-0.112,+0.199
+8.22.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,any,-0.018,-0.059,+0.016
+8.22.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,white,-0.027,-0.114,+0.022
+8.22.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,any,-0.172,-0.291,-0.061
+8.22.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,white,-0.016,-0.104,+0.049
+8.22.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,pink,-0.686,-0.800,-0.500
+8.22.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,any,-0.380,-0.522,-0.248
+8.22.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,white,-0.272,-0.476,-0.132
+8.22.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,pink,-0.686,-0.800,-0.500
+8.22.25,Hybrid: ours + YOLO 512,MLP tuned,any,-0.028,-0.067,+0.027
+8.22.25,Hybrid: ours + YOLO 512,MLP tuned,white,-0.044,-0.117,+0.039
+8.22.25,Hybrid: ours + YOLO 512,MLP tuned,pink,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,RF tuned,any,+0.031,-0.062,+0.115
+8.22.25,Hybrid: ours + YOLO 512,RF tuned,white,+0.006,-0.142,+0.107
+8.22.25,Hybrid: ours + YOLO 512,RF tuned,pink,+0.079,-0.032,+0.214
+8.22.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,any,+0.023,-0.077,+0.095
+8.22.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,white,-0.022,-0.182,+0.073
+8.22.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,pink,+0.102,+0.000,+0.216
+8.22.25,Hybrid: ours + YOLO 512,NB tuned,any,-0.008,-0.091,+0.055
+8.22.25,Hybrid: ours + YOLO 512,NB tuned,white,-0.053,-0.175,+0.037
+8.22.25,Hybrid: ours + YOLO 512,NB tuned,pink,+0.017,-0.063,+0.077
+8.22.25,Hybrid: ours + YOLO 512,QDA tuned,any,+0.014,-0.069,+0.077
+8.22.25,Hybrid: ours + YOLO 512,QDA tuned,white,-0.053,-0.175,+0.037
+8.22.25,Hybrid: ours + YOLO 512,QDA tuned,pink,+0.071,+0.000,+0.158
+8.22.25,Hybrid: ours + YOLO 512,AdaBoost tuned,any,-0.294,-0.377,-0.218
+8.22.25,Hybrid: ours + YOLO 512,AdaBoost tuned,white,-0.359,-0.521,-0.230
+8.22.25,Hybrid: ours + YOLO 512,AdaBoost tuned,pink,-0.126,-0.422,+0.158
+8.22.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),any,+0.028,+0.000,+0.058
+8.22.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.204
+8.22.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),any,+0.011,-0.040,+0.058
+8.22.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),white,-0.027,-0.114,+0.022
+8.22.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),pink,+0.079,+0.000,+0.204
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.037,+0.009,+0.066
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.102,+0.021,+0.252
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.037,+0.000,+0.076
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.102,+0.000,+0.216
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.008,-0.035,+0.050
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.020,-0.126,+0.142
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.028,-0.015,+0.074
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.079,-0.032,+0.214
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.016,-0.032,+0.055
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.22.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.042,-0.112,+0.199
+8.25.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,any,+0.062,+0.000,+0.167
+8.25.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,pink,+0.000,+0.000,+0.000
+8.25.25,Ours (current) LR 0.6,YOLO 512/0.10,any,-0.065,-0.278,+0.190
+8.25.25,Ours (current) LR 0.6,YOLO 512/0.10,white,+0.057,-0.096,+0.223
+8.25.25,Ours (current) LR 0.6,YOLO 512/0.10,pink,-0.652,-0.842,-0.357
+8.25.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,any,-0.213,-0.404,+0.022
+8.25.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,white,-0.133,-0.330,+0.023
+8.25.25,Ours (current) LR 0.6,YOLO their exact 1376/0.5,pink,-0.652,-0.842,-0.357
+8.25.25,Ours (current) LR 0.6,MLP tuned,any,-0.007,-0.068,+0.018
+8.25.25,Ours (current) LR 0.6,MLP tuned,white,-0.031,-0.153,+0.000
+8.25.25,Ours (current) LR 0.6,MLP tuned,pink,+0.014,+0.000,+0.036
+8.25.25,Ours (current) LR 0.6,RF tuned,any,+0.035,-0.062,+0.112
+8.25.25,Ours (current) LR 0.6,RF tuned,white,-0.056,-0.169,+0.000
+8.25.25,Ours (current) LR 0.6,RF tuned,pink,+0.117,-0.036,+0.252
+8.25.25,Ours (current) LR 0.6,SVM-LinearFast tuned,any,-0.075,-0.172,+0.009
+8.25.25,Ours (current) LR 0.6,SVM-LinearFast tuned,white,-0.376,-0.549,-0.223
+8.25.25,Ours (current) LR 0.6,SVM-LinearFast tuned,pink,+0.223,+0.065,+0.369
+8.25.25,Ours (current) LR 0.6,NB tuned,any,-0.073,-0.173,-0.004
+8.25.25,Ours (current) LR 0.6,NB tuned,white,-0.271,-0.458,-0.171
+8.25.25,Ours (current) LR 0.6,NB tuned,pink,+0.105,-0.070,+0.240
+8.25.25,Ours (current) LR 0.6,QDA tuned,any,-0.026,-0.149,+0.042
+8.25.25,Ours (current) LR 0.6,QDA tuned,white,-0.189,-0.369,-0.104
+8.25.25,Ours (current) LR 0.6,QDA tuned,pink,+0.126,-0.063,+0.282
+8.25.25,Ours (current) LR 0.6,AdaBoost tuned,any,-0.135,-0.197,-0.083
+8.25.25,Ours (current) LR 0.6,AdaBoost tuned,white,-0.308,-0.473,-0.159
+8.25.25,Ours (current) LR 0.6,AdaBoost tuned,pink,+0.085,-0.143,+0.213
+8.25.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),any,+0.143,+0.063,+0.238
+8.25.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),pink,+0.148,-0.009,+0.274
+8.25.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),any,+0.079,+0.004,+0.144
+8.25.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.25.25,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),pink,+0.148,-0.009,+0.274
+8.25.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.165,+0.079,+0.268
+8.25.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.196,+0.021,+0.333
+8.25.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.177,+0.082,+0.298
+8.25.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.223,+0.065,+0.369
+8.25.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.147,+0.060,+0.276
+8.25.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.159,+0.076,+0.240
+8.25.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.126,+0.013,+0.239
+8.25.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.117,-0.036,+0.252
+8.25.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.147,+0.069,+0.259
+8.25.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.113,+0.000,+0.257
+8.25.25,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.159,+0.064,+0.243
+8.25.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,any,-0.062,-0.167,+0.000
+8.25.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,white,-0.113,-0.257,+0.000
+8.25.25,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,any,-0.126,-0.298,+0.074
+8.25.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,white,-0.056,-0.139,+0.000
+8.25.25,Hybrid: ours + YOLO 512,YOLO 512/0.10,pink,-0.652,-0.842,-0.357
+8.25.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,any,-0.275,-0.434,-0.088
+8.25.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,white,-0.246,-0.380,-0.157
+8.25.25,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,pink,-0.652,-0.842,-0.357
+8.25.25,Hybrid: ours + YOLO 512,MLP tuned,any,-0.068,-0.198,+0.000
+8.25.25,Hybrid: ours + YOLO 512,MLP tuned,white,-0.144,-0.325,-0.013
+8.25.25,Hybrid: ours + YOLO 512,MLP tuned,pink,+0.014,+0.000,+0.036
+8.25.25,Hybrid: ours + YOLO 512,RF tuned,any,-0.027,-0.170,+0.079
+8.25.25,Hybrid: ours + YOLO 512,RF tuned,white,-0.169,-0.333,-0.040
+8.25.25,Hybrid: ours + YOLO 512,RF tuned,pink,+0.117,-0.036,+0.252
+8.25.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,any,-0.136,-0.291,-0.024
+8.25.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,white,-0.489,-0.646,-0.350
+8.25.25,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,pink,+0.223,+0.065,+0.369
+8.25.25,Hybrid: ours + YOLO 512,NB tuned,any,-0.135,-0.302,-0.036
+8.25.25,Hybrid: ours + YOLO 512,NB tuned,white,-0.384,-0.548,-0.261
+8.25.25,Hybrid: ours + YOLO 512,NB tuned,pink,+0.105,-0.070,+0.240
+8.25.25,Hybrid: ours + YOLO 512,QDA tuned,any,-0.088,-0.292,+0.020
+8.25.25,Hybrid: ours + YOLO 512,QDA tuned,white,-0.302,-0.502,-0.160
+8.25.25,Hybrid: ours + YOLO 512,QDA tuned,pink,+0.126,-0.063,+0.282
+8.25.25,Hybrid: ours + YOLO 512,AdaBoost tuned,any,-0.197,-0.316,-0.114
+8.25.25,Hybrid: ours + YOLO 512,AdaBoost tuned,white,-0.421,-0.527,-0.336
+8.25.25,Hybrid: ours + YOLO 512,AdaBoost tuned,pink,+0.085,-0.143,+0.213
+8.25.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),any,+0.082,+0.012,+0.142
+8.25.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),pink,+0.148,-0.009,+0.274
+8.25.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),any,+0.017,-0.137,+0.123
+8.25.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),white,-0.113,-0.257,+0.000
+8.25.25,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),pink,+0.148,-0.009,+0.274
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.103,+0.036,+0.153
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.196,+0.021,+0.333
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.115,+0.044,+0.187
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.223,+0.065,+0.369
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.085,+0.041,+0.144
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.159,+0.076,+0.240
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.064,-0.021,+0.135
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.117,-0.036,+0.252
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.085,+0.035,+0.140
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+8.25.25,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.159,+0.064,+0.243
+all days,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,any,+0.061,+0.018,+0.110
+all days,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,Hybrid: ours + YOLO 512,pink,+0.000,+0.000,+0.000
+all days,Ours (current) LR 0.6,YOLO 512/0.10,any,-0.059,-0.150,+0.051
+all days,Ours (current) LR 0.6,YOLO 512/0.10,white,+0.121,+0.026,+0.225
+all days,Ours (current) LR 0.6,YOLO 512/0.10,pink,-0.740,-0.836,-0.621
+all days,Ours (current) LR 0.6,YOLO their exact 1376/0.5,any,-0.191,-0.282,-0.081
+all days,Ours (current) LR 0.6,YOLO their exact 1376/0.5,white,-0.023,-0.132,+0.089
+all days,Ours (current) LR 0.6,YOLO their exact 1376/0.5,pink,-0.740,-0.836,-0.621
+all days,Ours (current) LR 0.6,MLP tuned,any,-0.025,-0.089,+0.041
+all days,Ours (current) LR 0.6,MLP tuned,white,-0.079,-0.182,+0.025
+all days,Ours (current) LR 0.6,MLP tuned,pink,+0.010,-0.013,+0.036
+all days,Ours (current) LR 0.6,RF tuned,any,+0.031,-0.036,+0.097
+all days,Ours (current) LR 0.6,RF tuned,white,+0.013,-0.081,+0.110
+all days,Ours (current) LR 0.6,RF tuned,pink,+0.028,-0.065,+0.118
+all days,Ours (current) LR 0.6,SVM-LinearFast tuned,any,-0.111,-0.219,-0.008
+all days,Ours (current) LR 0.6,SVM-LinearFast tuned,white,-0.265,-0.427,-0.112
+all days,Ours (current) LR 0.6,SVM-LinearFast tuned,pink,+0.072,-0.031,+0.167
+all days,Ours (current) LR 0.6,NB tuned,any,-0.037,-0.115,+0.036
+all days,Ours (current) LR 0.6,NB tuned,white,-0.141,-0.254,-0.025
+all days,Ours (current) LR 0.6,NB tuned,pink,+0.046,-0.019,+0.103
+all days,Ours (current) LR 0.6,QDA tuned,any,+0.001,-0.068,+0.073
+all days,Ours (current) LR 0.6,QDA tuned,white,-0.074,-0.171,+0.034
+all days,Ours (current) LR 0.6,QDA tuned,pink,+0.060,-0.016,+0.133
+all days,Ours (current) LR 0.6,AdaBoost tuned,any,-0.167,-0.240,-0.087
+all days,Ours (current) LR 0.6,AdaBoost tuned,white,-0.237,-0.336,-0.129
+all days,Ours (current) LR 0.6,AdaBoost tuned,pink,-0.041,-0.160,+0.073
+all days,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),any,+0.082,+0.037,+0.132
+all days,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,Hybrid + QDA pink (Tsum 0.7),pink,+0.067,-0.007,+0.138
+all days,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),any,+0.020,-0.007,+0.049
+all days,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+all days,Ours (current) LR 0.6,Ours + QDA pink (Tsum 0.7),pink,+0.067,-0.007,+0.138
+all days,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.089,+0.041,+0.141
+all days,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.090,+0.012,+0.167
+all days,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.082,+0.027,+0.142
+all days,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.072,-0.031,+0.167
+all days,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.082,+0.038,+0.134
+all days,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.067,+0.003,+0.130
+all days,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.070,+0.013,+0.128
+all days,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.028,-0.065,+0.118
+all days,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.087,+0.043,+0.137
+all days,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.103,+0.042,+0.168
+all days,Ours (current) LR 0.6,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.063,-0.009,+0.134
+all days,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,any,-0.061,-0.110,-0.018
+all days,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,white,-0.103,-0.168,-0.042
+all days,Hybrid: ours + YOLO 512,Ours (current) LR 0.6,pink,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,YOLO 512/0.10,any,-0.120,-0.198,-0.027
+all days,Hybrid: ours + YOLO 512,YOLO 512/0.10,white,+0.018,-0.045,+0.097
+all days,Hybrid: ours + YOLO 512,YOLO 512/0.10,pink,-0.740,-0.836,-0.621
+all days,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,any,-0.251,-0.333,-0.151
+all days,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,white,-0.126,-0.209,-0.034
+all days,Hybrid: ours + YOLO 512,YOLO their exact 1376/0.5,pink,-0.740,-0.836,-0.621
+all days,Hybrid: ours + YOLO 512,MLP tuned,any,-0.085,-0.162,-0.013
+all days,Hybrid: ours + YOLO 512,MLP tuned,white,-0.182,-0.308,-0.061
+all days,Hybrid: ours + YOLO 512,MLP tuned,pink,+0.010,-0.013,+0.036
+all days,Hybrid: ours + YOLO 512,RF tuned,any,-0.029,-0.109,+0.044
+all days,Hybrid: ours + YOLO 512,RF tuned,white,-0.091,-0.206,+0.023
+all days,Hybrid: ours + YOLO 512,RF tuned,pink,+0.028,-0.065,+0.118
+all days,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,any,-0.171,-0.296,-0.063
+all days,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,white,-0.368,-0.551,-0.192
+all days,Hybrid: ours + YOLO 512,SVM-LinearFast tuned,pink,+0.072,-0.031,+0.167
+all days,Hybrid: ours + YOLO 512,NB tuned,any,-0.098,-0.191,-0.016
+all days,Hybrid: ours + YOLO 512,NB tuned,white,-0.244,-0.377,-0.107
+all days,Hybrid: ours + YOLO 512,NB tuned,pink,+0.046,-0.019,+0.103
+all days,Hybrid: ours + YOLO 512,QDA tuned,any,-0.059,-0.146,+0.018
+all days,Hybrid: ours + YOLO 512,QDA tuned,white,-0.178,-0.297,-0.052
+all days,Hybrid: ours + YOLO 512,QDA tuned,pink,+0.060,-0.016,+0.133
+all days,Hybrid: ours + YOLO 512,AdaBoost tuned,any,-0.227,-0.309,-0.144
+all days,Hybrid: ours + YOLO 512,AdaBoost tuned,white,-0.340,-0.440,-0.231
+all days,Hybrid: ours + YOLO 512,AdaBoost tuned,pink,-0.041,-0.160,+0.073
+all days,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),any,+0.022,-0.007,+0.050
+all days,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,Hybrid + QDA pink (Tsum 0.7),pink,+0.067,-0.007,+0.138
+all days,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),any,-0.040,-0.107,+0.019
+all days,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),white,-0.103,-0.168,-0.042
+all days,Hybrid: ours + YOLO 512,Ours + QDA pink (Tsum 0.7),pink,+0.067,-0.007,+0.138
+all days,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",any,+0.028,-0.003,+0.057
+all days,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,"Hybrid + NB pink (Tsum 0.8, secondary)",pink,+0.090,+0.012,+0.167
+all days,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",any,+0.022,-0.013,+0.057
+all days,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,"Hybrid + SVM-LinearFast pink (Tw 0.4/Tp 0.6, secondary)",pink,+0.072,-0.031,+0.167
+all days,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",any,+0.022,+0.001,+0.044
+all days,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,"Hybrid + MLP pink (Tsum 0.8, secondary)",pink,+0.067,+0.003,+0.130
+all days,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",any,+0.009,-0.025,+0.043
+all days,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,"Hybrid + RF pink (Tsum 0.8, secondary)",pink,+0.028,-0.065,+0.118
+all days,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",any,+0.026,+0.005,+0.048
+all days,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",white,+0.000,+0.000,+0.000
+all days,Hybrid: ours + YOLO 512,"Hybrid + LR pink (Tsum 0.8, secondary)",pink,+0.063,-0.009,+0.134

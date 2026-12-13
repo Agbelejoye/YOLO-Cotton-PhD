@@ -1,0 +1,42 @@
+tiles,date,class,stage,flowers,of_them_YOLO_finds
+new,8.19.25,pink,a classifier: not flower colour,1,0
+new,8.19.25,pink,d opening,1,0
+new,8.19.25,pink,found,20,0
+new,8.19.25,white,a classifier: not flower colour,10,6
+new,8.19.25,white,b confidence gate (0.6),8,6
+new,8.19.25,white,d opening,3,3
+new,8.19.25,white,found,30,28
+new,8.19.25,white,i merged / centre too far,1,1
+new,8.22.25,pink,d opening,2,0
+new,8.22.25,pink,f colour rule,4,0
+new,8.22.25,pink,found,12,0
+new,8.22.25,white,a classifier: not flower colour,1,0
+new,8.22.25,white,e size (< 30 px),4,1
+new,8.22.25,white,f colour rule,2,1
+new,8.22.25,white,found,23,18
+new,8.25.25,pink,found,15,0
+new,8.25.25,white,a classifier: not flower colour,1,1
+new,8.25.25,white,b confidence gate (0.6),1,0
+new,8.25.25,white,e size (< 30 px),2,2
+new,8.25.25,white,f colour rule,2,2
+new,8.25.25,white,found,16,14
+old,8.22.25,pink,a classifier: not flower colour,1,0
+old,8.22.25,pink,b confidence gate (0.6),1,0
+old,8.22.25,pink,d opening,1,0
+old,8.22.25,pink,e size (< 30 px),1,0
+old,8.22.25,pink,f colour rule,2,0
+old,8.22.25,pink,found,21,0
+old,8.22.25,white,e size (< 30 px),13,4
+old,8.22.25,white,f colour rule,4,2
+old,8.22.25,white,found,39,23
+old,8.25.25,pink,e size (< 30 px),1,0
+old,8.25.25,pink,found,23,0
+old,8.25.25,pink,h final soil check,2,0
+old,8.25.25,white,a classifier: not flower colour,2,0
+old,8.25.25,white,b confidence gate (0.6),1,0
+old,8.25.25,white,d opening,5,3
+old,8.25.25,white,e size (< 30 px),4,1
+old,8.25.25,white,f colour rule,3,1
+old,8.25.25,white,found,22,19
+old,8.25.25,white,h final soil check,1,0
+old,8.25.25,white,"j found, wrong colour",2,0

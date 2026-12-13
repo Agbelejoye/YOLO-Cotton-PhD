@@ -1,0 +1,10 @@
+Frozen by 30a_pink_choose.py on the OLD 40 tiles only, BEFORE scoring the new tiles.
+White: hybrid (ours + YOLO 512, conf >= 0.25, 15 px). Pink: QDA with {"reg": 0.5} settings, rule {"Tsum": 0.7}, combined by 'replace'.
+Old-tile F1: all 0.823, white 0.796, pink 0.875 (hybrid alone: 0.791, 0.796, 0.765)
+{"clf": "QDA", "rule": {"Tsum": 0.7}, "how": "replace"}
+Secondary (for information only, also written before the new tiles were scored): each classifier's best pink rule on the old tiles
+{"clf": "NB", "rule": {"Tsum": 0.8}, "how": "replace"}
+{"clf": "SVM-LinearFast", "rule": {"Tw": 0.4, "Tp": 0.6}, "how": "replace"}
+{"clf": "MLP", "rule": {"Tsum": 0.8}, "how": "replace"}
+{"clf": "RF", "rule": {"Tsum": 0.8}, "how": "replace"}
+{"clf": "LR", "rule": {"Tsum": 0.8}, "how": "replace"}

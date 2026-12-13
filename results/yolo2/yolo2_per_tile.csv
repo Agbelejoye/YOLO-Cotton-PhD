@@ -1,0 +1,1621 @@
+tiles,date,tile,method,class,real,counted,correct
+test,8.25.25,tile_01_S1041283,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,3,0
+test,8.25.25,tile_01_S1041283,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,2,0
+test,8.25.25,tile_01_S1041283,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,1,0
+test,8.25.25,tile_02_S1040506,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_02_S1040506,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_02_S1040506,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_03_S1040671,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,3,4,3
+test,8.25.25,tile_03_S1040671,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+test,8.25.25,tile_03_S1040671,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,2,1
+test,8.25.25,tile_04_S1040608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,9,12,9
+test,8.25.25,tile_04_S1040608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,6,5
+test,8.25.25,tile_04_S1040608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,6,4
+test,8.25.25,tile_05_S1040374,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_05_S1040374,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_05_S1040374,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_06_S1040563,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_06_S1040563,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_06_S1040563,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_07_S1040491,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_07_S1040491,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_07_S1040491,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_08_S1041166,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,7,7
+test,8.25.25,tile_08_S1041166,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,6,6,6
+test,8.25.25,tile_08_S1041166,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+test,8.25.25,tile_09_S1040539,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_09_S1040539,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_09_S1040539,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_10_S1040650,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,7,7
+test,8.25.25,tile_10_S1040650,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+test,8.25.25,tile_10_S1040650,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,5,5,5
+test,8.25.25,tile_11_S1041160,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,3,1
+test,8.25.25,tile_11_S1041160,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.25.25,tile_11_S1041160,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,2,0
+test,8.25.25,tile_12_S1040398,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_12_S1040398,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_12_S1040398,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_13_S1041277,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,3,2
+test,8.25.25,tile_13_S1041277,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.25.25,tile_13_S1041277,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,2,1
+test,8.25.25,tile_14_S1040422,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.25.25,tile_14_S1040422,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.25.25,tile_14_S1040422,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.25.25,tile_15_S1040827,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,8,7,7
+test,8.25.25,tile_15_S1040827,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,4,4
+test,8.25.25,tile_15_S1040827,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,3,3
+test,8.22.25,tile_01_S1039494,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,4,4
+test,8.22.25,tile_01_S1039494,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+test,8.22.25,tile_01_S1039494,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+test,8.22.25,tile_02_S1039734,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,12,6
+test,8.22.25,tile_02_S1039734,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,6,12,6
+test,8.22.25,tile_02_S1039734,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_03_S1039500,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,6,6
+test,8.22.25,tile_03_S1039500,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+test,8.22.25,tile_03_S1039500,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,5,4,4
+test,8.22.25,tile_04_S1039476,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,1,1
+test,8.22.25,tile_04_S1039476,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.22.25,tile_04_S1039476,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_05_S1039803,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,1,1
+test,8.22.25,tile_05_S1039803,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.22.25,tile_05_S1039803,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_06_S1039368,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,2,2
+test,8.22.25,tile_06_S1039368,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,2,2
+test,8.22.25,tile_06_S1039368,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,0,0
+test,8.22.25,tile_07_S1039851,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,7,4
+test,8.22.25,tile_07_S1039851,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,2,1
+test,8.22.25,tile_07_S1039851,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,5,3
+test,8.22.25,tile_08_S1039242,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.22.25,tile_08_S1039242,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.22.25,tile_08_S1039242,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_09_S1039473,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,2,2
+test,8.22.25,tile_09_S1039473,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.22.25,tile_09_S1039473,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+test,8.22.25,tile_10_S1039269,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.22.25,tile_10_S1039269,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.22.25,tile_10_S1039269,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_11_S1039557,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,3,3
+test,8.22.25,tile_11_S1039557,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,2,2
+test,8.22.25,tile_11_S1039557,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+test,8.22.25,tile_12_S1039839,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,1,1
+test,8.22.25,tile_12_S1039839,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,1,1
+test,8.22.25,tile_12_S1039839,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_13_S1039608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,6,5
+test,8.22.25,tile_13_S1039608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,4,4
+test,8.22.25,tile_13_S1039608,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,2,1
+test,8.22.25,tile_14_S1039182,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.22.25,tile_14_S1039182,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.22.25,tile_14_S1039182,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.22.25,tile_15_S1039338,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,3,2
+test,8.22.25,tile_15_S1039338,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,2
+test,8.22.25,tile_15_S1039338,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,0,0
+test,8.19.25,tile_01_S1038693,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,5,3
+test,8.19.25,tile_01_S1038693,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,5,3
+test,8.19.25,tile_01_S1038693,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,0,0
+test,8.19.25,tile_02_S1038939,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,12,12,12
+test,8.19.25,tile_02_S1038939,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,6,6,6
+test,8.19.25,tile_02_S1038939,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,6,6,6
+test,8.19.25,tile_03_S1038546,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,5,0
+test,8.19.25,tile_03_S1038546,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,5,0
+test,8.19.25,tile_03_S1038546,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_04_S1038894,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,1,1
+test,8.19.25,tile_04_S1038894,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+test,8.19.25,tile_04_S1038894,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_05_S1038960,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,3,4,3
+test,8.19.25,tile_05_S1038960,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,3
+test,8.19.25,tile_05_S1038960,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,1,0
+test,8.19.25,tile_06_S1038756,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,4,3
+test,8.19.25,tile_06_S1038756,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,4,3
+test,8.19.25,tile_06_S1038756,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_07_S1038969,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,9,8,5
+test,8.19.25,tile_07_S1038969,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,7,7,6
+test,8.19.25,tile_07_S1038969,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,1,1
+test,8.19.25,tile_08_S1038651,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,3,1
+test,8.19.25,tile_08_S1038651,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,2,0
+test,8.19.25,tile_08_S1038651,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+test,8.19.25,tile_09_S1038873,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,1,2,1
+test,8.19.25,tile_09_S1038873,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,2,1
+test,8.19.25,tile_09_S1038873,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_10_S1038519,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,7,0
+test,8.19.25,tile_10_S1038519,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,7,0
+test,8.19.25,tile_10_S1038519,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_11_S1038750,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,3,4,2
+test,8.19.25,tile_11_S1038750,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,4,2
+test,8.19.25,tile_11_S1038750,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_12_S1038744,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,2,2
+test,8.19.25,tile_12_S1038744,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,2,2
+test,8.19.25,tile_12_S1038744,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,0,0
+test,8.19.25,tile_13_S1038729,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,6,5
+test,8.19.25,tile_13_S1038729,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,5,4
+test,8.19.25,tile_13_S1038729,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+test,8.19.25,tile_14_S1038642,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,3,2
+test,8.19.25,tile_14_S1038642,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.19.25,tile_14_S1038642,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,3,2
+test,8.19.25,tile_15_S1038918,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,8,9,8
+test,8.19.25,tile_15_S1038918,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,5,4
+test,8.19.25,tile_15_S1038918,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,4,4
+test,8.19.25,tile_16_S1038726,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,8,7
+test,8.19.25,tile_16_S1038726,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,7,8,7
+test,8.19.25,tile_16_S1038726,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_17_S1038840,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,3,0
+test,8.19.25,tile_17_S1038840,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,3,0
+test,8.19.25,tile_17_S1038840,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_18_S1038930,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.19.25,tile_18_S1038930,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.19.25,tile_18_S1038930,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+test,8.19.25,tile_19_S1038924,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,8,10,7
+test,8.19.25,tile_19_S1038924,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,7,4
+test,8.19.25,tile_19_S1038924,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,3,3
+test,8.19.25,tile_20_S1039011,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+test,8.19.25,tile_20_S1039011,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+test,8.19.25,tile_20_S1039011,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_01_S1040587,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_01_S1040587,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_01_S1040587,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_02_S1040641,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,3,3
+old,8.25.25,tile_02_S1040641,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,1,1
+old,8.25.25,tile_02_S1040641,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,2,2
+old,8.25.25,tile_03_S1041067,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,4,4
+old,8.25.25,tile_03_S1041067,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,2,2
+old,8.25.25,tile_03_S1041067,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.25.25,tile_04_S1040482,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_04_S1040482,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_04_S1040482,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_05_S1040932,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,6,5
+old,8.25.25,tile_05_S1040932,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,3,3
+old,8.25.25,tile_05_S1040932,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,3,2
+old,8.25.25,tile_06_S1040590,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_06_S1040590,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_06_S1040590,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_07_S1040434,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_07_S1040434,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_07_S1040434,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_08_S1041301,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,5,5
+old,8.25.25,tile_08_S1041301,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,3
+old,8.25.25,tile_08_S1041301,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,2,2
+old,8.25.25,tile_09_S1040443,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_09_S1040443,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_09_S1040443,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_10_S1041106,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,7,4
+old,8.25.25,tile_10_S1041106,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,0,0
+old,8.25.25,tile_10_S1041106,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,7,4
+old,8.25.25,tile_11_S1040464,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_11_S1040464,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_11_S1040464,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_12_S1041145,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,4,4
+old,8.25.25,tile_12_S1041145,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+old,8.25.25,tile_12_S1041145,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.25.25,tile_13_S1040983,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,8,10,8
+old,8.25.25,tile_13_S1040983,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,3,3
+old,8.25.25,tile_13_S1040983,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,7,4
+old,8.25.25,tile_14_S1040365,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_14_S1040365,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_14_S1040365,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_15_S1040569,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.25.25,tile_15_S1040569,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.25.25,tile_15_S1040569,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_16_S1040920,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,2,2
+old,8.25.25,tile_16_S1040920,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,2,2
+old,8.25.25,tile_16_S1040920,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_17_S1040623,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,4,4
+old,8.25.25,tile_17_S1040623,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,3,3
+old,8.25.25,tile_17_S1040623,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,1,1
+old,8.25.25,tile_18_S1041250,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,8,7,7
+old,8.25.25,tile_18_S1041250,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,6,5,5
+old,8.25.25,tile_18_S1041250,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.25.25,tile_19_S1040893,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,2,2
+old,8.25.25,tile_19_S1040893,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,2,2
+old,8.25.25,tile_19_S1040893,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.25.25,tile_20_S1040677,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,3,3
+old,8.25.25,tile_20_S1040677,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,1,1
+old,8.25.25,tile_20_S1040677,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.22.25,tile_01_S1039809,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.22.25,tile_01_S1039809,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.22.25,tile_01_S1039809,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_02_S1039788,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,3,3,3
+old,8.22.25,tile_02_S1039788,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,1,1
+old,8.22.25,tile_02_S1039788,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.22.25,tile_03_S1039299,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,2,2
+old,8.22.25,tile_03_S1039299,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,2,2
+old,8.22.25,tile_03_S1039299,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,0,0
+old,8.22.25,tile_04_S1039782,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,2,1,1
+old,8.22.25,tile_04_S1039782,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,1,1
+old,8.22.25,tile_04_S1039782,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_05_S1039275,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.22.25,tile_05_S1039275,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.22.25,tile_05_S1039275,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_06_S1039752,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,4,4
+old,8.22.25,tile_06_S1039752,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,3
+old,8.22.25,tile_06_S1039752,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,1,1
+old,8.22.25,tile_07_S1039941,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,9,12,8
+old,8.22.25,tile_07_S1039941,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,7,10,6
+old,8.22.25,tile_07_S1039941,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+old,8.22.25,tile_08_S1039950,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,4,4,4
+old,8.22.25,tile_08_S1039950,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,3
+old,8.22.25,tile_08_S1039950,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+old,8.22.25,tile_09_S1039746,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,7,6
+old,8.22.25,tile_09_S1039746,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,4,4
+old,8.22.25,tile_09_S1039746,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,3,2
+old,8.22.25,tile_10_S1039446,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,7,4,4
+old,8.22.25,tile_10_S1039446,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,3,3,3
+old,8.22.25,tile_10_S1039446,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,1,1
+old,8.22.25,tile_11_S1039881,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,11,13,11
+old,8.22.25,tile_11_S1039881,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,7,9,7
+old,8.22.25,tile_11_S1039881,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,4,4,4
+old,8.22.25,tile_12_S1039188,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.22.25,tile_12_S1039188,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.22.25,tile_12_S1039188,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_13_S1039644,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,5,4
+old,8.22.25,tile_13_S1039644,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,4,3
+old,8.22.25,tile_13_S1039644,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,1,1
+old,8.22.25,tile_14_S1039350,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,3,3
+old,8.22.25,tile_14_S1039350,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,4,3,3
+old,8.22.25,tile_14_S1039350,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,0,0
+old,8.22.25,tile_15_S1039260,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.22.25,tile_15_S1039260,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.22.25,tile_15_S1039260,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_16_S1039419,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,0,0,0
+old,8.22.25,tile_16_S1039419,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,0,0,0
+old,8.22.25,tile_16_S1039419,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_17_S1039296,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,6,3,2
+old,8.22.25,tile_17_S1039296,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,3,2
+old,8.22.25,tile_17_S1039296,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,1,0,0
+old,8.22.25,tile_18_S1039614,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,6,5
+old,8.22.25,tile_18_S1039614,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,2,3,2
+old,8.22.25,tile_18_S1039614,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,3,3,3
+old,8.22.25,tile_19_S1039311,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,5,4,4
+old,8.22.25,tile_19_S1039311,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,5,4,4
+old,8.22.25,tile_19_S1039311,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,0,0,0
+old,8.22.25,tile_20_S1039875,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,any,3,7,3
+old,8.22.25,tile_20_S1039875,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,white,1,5,1
+old,8.22.25,tile_20_S1039875,RECOMMENDED: LR (pink gate 0.8) + YOLO-512 whites,pink,2,2,2
+test,8.25.25,tile_01_S1041283,YOLO2 alone (white + pink),any,0,3,0
+test,8.25.25,tile_01_S1041283,YOLO2 alone (white + pink),white,0,3,0
+test,8.25.25,tile_01_S1041283,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_03_S1040671,YOLO2 alone (white + pink),any,3,4,3
+test,8.25.25,tile_03_S1040671,YOLO2 alone (white + pink),white,2,3,2
+test,8.25.25,tile_03_S1040671,YOLO2 alone (white + pink),pink,1,1,1
+test,8.25.25,tile_04_S1040608,YOLO2 alone (white + pink),any,9,11,9
+test,8.25.25,tile_04_S1040608,YOLO2 alone (white + pink),white,5,5,5
+test,8.25.25,tile_04_S1040608,YOLO2 alone (white + pink),pink,4,6,4
+test,8.25.25,tile_05_S1040374,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_08_S1041166,YOLO2 alone (white + pink),any,7,7,5
+test,8.25.25,tile_08_S1041166,YOLO2 alone (white + pink),white,6,5,5
+test,8.25.25,tile_08_S1041166,YOLO2 alone (white + pink),pink,1,2,1
+test,8.25.25,tile_09_S1040539,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_10_S1040650,YOLO2 alone (white + pink),any,7,7,7
+test,8.25.25,tile_10_S1040650,YOLO2 alone (white + pink),white,2,2,2
+test,8.25.25,tile_10_S1040650,YOLO2 alone (white + pink),pink,5,5,5
+test,8.25.25,tile_11_S1041160,YOLO2 alone (white + pink),any,1,1,1
+test,8.25.25,tile_11_S1041160,YOLO2 alone (white + pink),white,1,1,1
+test,8.25.25,tile_11_S1041160,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_13_S1041277,YOLO2 alone (white + pink),any,2,3,2
+test,8.25.25,tile_13_S1041277,YOLO2 alone (white + pink),white,1,1,1
+test,8.25.25,tile_13_S1041277,YOLO2 alone (white + pink),pink,1,2,1
+test,8.25.25,tile_14_S1040422,YOLO2 alone (white + pink),any,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 alone (white + pink),white,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 alone (white + pink),pink,0,0,0
+test,8.25.25,tile_15_S1040827,YOLO2 alone (white + pink),any,8,6,6
+test,8.25.25,tile_15_S1040827,YOLO2 alone (white + pink),white,5,4,4
+test,8.25.25,tile_15_S1040827,YOLO2 alone (white + pink),pink,3,2,2
+test,8.22.25,tile_01_S1039494,YOLO2 alone (white + pink),any,4,4,3
+test,8.22.25,tile_01_S1039494,YOLO2 alone (white + pink),white,2,3,2
+test,8.22.25,tile_01_S1039494,YOLO2 alone (white + pink),pink,2,1,1
+test,8.22.25,tile_02_S1039734,YOLO2 alone (white + pink),any,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 alone (white + pink),white,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_03_S1039500,YOLO2 alone (white + pink),any,7,7,7
+test,8.22.25,tile_03_S1039500,YOLO2 alone (white + pink),white,2,2,2
+test,8.22.25,tile_03_S1039500,YOLO2 alone (white + pink),pink,5,5,5
+test,8.22.25,tile_04_S1039476,YOLO2 alone (white + pink),any,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 alone (white + pink),white,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_05_S1039803,YOLO2 alone (white + pink),any,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 alone (white + pink),white,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_06_S1039368,YOLO2 alone (white + pink),any,4,3,3
+test,8.22.25,tile_06_S1039368,YOLO2 alone (white + pink),white,3,2,2
+test,8.22.25,tile_06_S1039368,YOLO2 alone (white + pink),pink,1,1,1
+test,8.22.25,tile_07_S1039851,YOLO2 alone (white + pink),any,4,7,4
+test,8.22.25,tile_07_S1039851,YOLO2 alone (white + pink),white,1,2,1
+test,8.22.25,tile_07_S1039851,YOLO2 alone (white + pink),pink,3,5,3
+test,8.22.25,tile_08_S1039242,YOLO2 alone (white + pink),any,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 alone (white + pink),white,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_09_S1039473,YOLO2 alone (white + pink),any,2,2,2
+test,8.22.25,tile_09_S1039473,YOLO2 alone (white + pink),white,1,1,1
+test,8.22.25,tile_09_S1039473,YOLO2 alone (white + pink),pink,1,1,1
+test,8.22.25,tile_10_S1039269,YOLO2 alone (white + pink),any,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 alone (white + pink),white,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_11_S1039557,YOLO2 alone (white + pink),any,5,3,3
+test,8.22.25,tile_11_S1039557,YOLO2 alone (white + pink),white,4,2,2
+test,8.22.25,tile_11_S1039557,YOLO2 alone (white + pink),pink,1,1,1
+test,8.22.25,tile_12_S1039839,YOLO2 alone (white + pink),any,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 alone (white + pink),white,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_13_S1039608,YOLO2 alone (white + pink),any,5,5,5
+test,8.22.25,tile_13_S1039608,YOLO2 alone (white + pink),white,4,4,4
+test,8.22.25,tile_13_S1039608,YOLO2 alone (white + pink),pink,1,1,1
+test,8.22.25,tile_14_S1039182,YOLO2 alone (white + pink),any,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 alone (white + pink),white,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 alone (white + pink),pink,0,0,0
+test,8.22.25,tile_15_S1039338,YOLO2 alone (white + pink),any,7,4,4
+test,8.22.25,tile_15_S1039338,YOLO2 alone (white + pink),white,3,2,2
+test,8.22.25,tile_15_S1039338,YOLO2 alone (white + pink),pink,4,2,2
+test,8.19.25,tile_01_S1038693,YOLO2 alone (white + pink),any,5,4,3
+test,8.19.25,tile_01_S1038693,YOLO2 alone (white + pink),white,3,3,2
+test,8.19.25,tile_01_S1038693,YOLO2 alone (white + pink),pink,2,1,1
+test,8.19.25,tile_02_S1038939,YOLO2 alone (white + pink),any,12,12,12
+test,8.19.25,tile_02_S1038939,YOLO2 alone (white + pink),white,6,6,6
+test,8.19.25,tile_02_S1038939,YOLO2 alone (white + pink),pink,6,6,6
+test,8.19.25,tile_03_S1038546,YOLO2 alone (white + pink),any,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_04_S1038894,YOLO2 alone (white + pink),any,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 alone (white + pink),white,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_05_S1038960,YOLO2 alone (white + pink),any,3,2,2
+test,8.19.25,tile_05_S1038960,YOLO2 alone (white + pink),white,3,2,2
+test,8.19.25,tile_05_S1038960,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_06_S1038756,YOLO2 alone (white + pink),any,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 alone (white + pink),white,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_07_S1038969,YOLO2 alone (white + pink),any,9,9,7
+test,8.19.25,tile_07_S1038969,YOLO2 alone (white + pink),white,7,8,7
+test,8.19.25,tile_07_S1038969,YOLO2 alone (white + pink),pink,2,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 alone (white + pink),any,1,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_08_S1038651,YOLO2 alone (white + pink),pink,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 alone (white + pink),any,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 alone (white + pink),white,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 alone (white + pink),any,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_11_S1038750,YOLO2 alone (white + pink),any,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 alone (white + pink),white,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_12_S1038744,YOLO2 alone (white + pink),any,5,3,3
+test,8.19.25,tile_12_S1038744,YOLO2 alone (white + pink),white,4,2,2
+test,8.19.25,tile_12_S1038744,YOLO2 alone (white + pink),pink,1,1,1
+test,8.19.25,tile_13_S1038729,YOLO2 alone (white + pink),any,5,6,5
+test,8.19.25,tile_13_S1038729,YOLO2 alone (white + pink),white,4,5,4
+test,8.19.25,tile_13_S1038729,YOLO2 alone (white + pink),pink,1,1,1
+test,8.19.25,tile_14_S1038642,YOLO2 alone (white + pink),any,2,3,2
+test,8.19.25,tile_14_S1038642,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_14_S1038642,YOLO2 alone (white + pink),pink,2,3,2
+test,8.19.25,tile_15_S1038918,YOLO2 alone (white + pink),any,8,8,6
+test,8.19.25,tile_15_S1038918,YOLO2 alone (white + pink),white,4,4,3
+test,8.19.25,tile_15_S1038918,YOLO2 alone (white + pink),pink,4,4,4
+test,8.19.25,tile_16_S1038726,YOLO2 alone (white + pink),any,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 alone (white + pink),white,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 alone (white + pink),any,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 alone (white + pink),any,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 alone (white + pink),pink,0,0,0
+test,8.19.25,tile_19_S1038924,YOLO2 alone (white + pink),any,8,8,7
+test,8.19.25,tile_19_S1038924,YOLO2 alone (white + pink),white,5,5,4
+test,8.19.25,tile_19_S1038924,YOLO2 alone (white + pink),pink,3,3,3
+test,8.19.25,tile_20_S1039011,YOLO2 alone (white + pink),any,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 alone (white + pink),white,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_02_S1040641,YOLO2 alone (white + pink),any,7,3,3
+old,8.25.25,tile_02_S1040641,YOLO2 alone (white + pink),white,4,2,2
+old,8.25.25,tile_02_S1040641,YOLO2 alone (white + pink),pink,3,1,1
+old,8.25.25,tile_03_S1041067,YOLO2 alone (white + pink),any,5,3,3
+old,8.25.25,tile_03_S1041067,YOLO2 alone (white + pink),white,3,1,1
+old,8.25.25,tile_03_S1041067,YOLO2 alone (white + pink),pink,2,2,2
+old,8.25.25,tile_04_S1040482,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_05_S1040932,YOLO2 alone (white + pink),any,6,6,5
+old,8.25.25,tile_05_S1040932,YOLO2 alone (white + pink),white,4,4,3
+old,8.25.25,tile_05_S1040932,YOLO2 alone (white + pink),pink,2,2,2
+old,8.25.25,tile_06_S1040590,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_08_S1041301,YOLO2 alone (white + pink),any,6,6,6
+old,8.25.25,tile_08_S1041301,YOLO2 alone (white + pink),white,3,3,3
+old,8.25.25,tile_08_S1041301,YOLO2 alone (white + pink),pink,3,3,3
+old,8.25.25,tile_09_S1040443,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_10_S1041106,YOLO2 alone (white + pink),any,6,7,5
+old,8.25.25,tile_10_S1041106,YOLO2 alone (white + pink),white,2,3,2
+old,8.25.25,tile_10_S1041106,YOLO2 alone (white + pink),pink,4,4,3
+old,8.25.25,tile_11_S1040464,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_12_S1041145,YOLO2 alone (white + pink),any,4,4,4
+old,8.25.25,tile_12_S1041145,YOLO2 alone (white + pink),white,2,2,2
+old,8.25.25,tile_12_S1041145,YOLO2 alone (white + pink),pink,2,2,2
+old,8.25.25,tile_13_S1040983,YOLO2 alone (white + pink),any,8,8,8
+old,8.25.25,tile_13_S1040983,YOLO2 alone (white + pink),white,4,3,3
+old,8.25.25,tile_13_S1040983,YOLO2 alone (white + pink),pink,4,5,4
+old,8.25.25,tile_14_S1040365,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 alone (white + pink),any,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 alone (white + pink),white,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_16_S1040920,YOLO2 alone (white + pink),any,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 alone (white + pink),white,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_17_S1040623,YOLO2 alone (white + pink),any,6,5,5
+old,8.25.25,tile_17_S1040623,YOLO2 alone (white + pink),white,4,2,2
+old,8.25.25,tile_17_S1040623,YOLO2 alone (white + pink),pink,2,3,2
+old,8.25.25,tile_18_S1041250,YOLO2 alone (white + pink),any,8,8,8
+old,8.25.25,tile_18_S1041250,YOLO2 alone (white + pink),white,6,6,6
+old,8.25.25,tile_18_S1041250,YOLO2 alone (white + pink),pink,2,2,2
+old,8.25.25,tile_19_S1040893,YOLO2 alone (white + pink),any,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 alone (white + pink),white,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 alone (white + pink),pink,0,0,0
+old,8.25.25,tile_20_S1040677,YOLO2 alone (white + pink),any,4,3,3
+old,8.25.25,tile_20_S1040677,YOLO2 alone (white + pink),white,2,1,1
+old,8.25.25,tile_20_S1040677,YOLO2 alone (white + pink),pink,2,2,2
+old,8.22.25,tile_01_S1039809,YOLO2 alone (white + pink),any,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 alone (white + pink),white,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_02_S1039788,YOLO2 alone (white + pink),any,3,3,3
+old,8.22.25,tile_02_S1039788,YOLO2 alone (white + pink),white,1,1,1
+old,8.22.25,tile_02_S1039788,YOLO2 alone (white + pink),pink,2,2,2
+old,8.22.25,tile_03_S1039299,YOLO2 alone (white + pink),any,6,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 alone (white + pink),white,5,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 alone (white + pink),pink,1,0,0
+old,8.22.25,tile_04_S1039782,YOLO2 alone (white + pink),any,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 alone (white + pink),white,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 alone (white + pink),any,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 alone (white + pink),white,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_06_S1039752,YOLO2 alone (white + pink),any,5,4,4
+old,8.22.25,tile_06_S1039752,YOLO2 alone (white + pink),white,3,3,3
+old,8.22.25,tile_06_S1039752,YOLO2 alone (white + pink),pink,2,1,1
+old,8.22.25,tile_07_S1039941,YOLO2 alone (white + pink),any,9,8,7
+old,8.22.25,tile_07_S1039941,YOLO2 alone (white + pink),white,7,6,5
+old,8.22.25,tile_07_S1039941,YOLO2 alone (white + pink),pink,2,2,2
+old,8.22.25,tile_08_S1039950,YOLO2 alone (white + pink),any,4,4,4
+old,8.22.25,tile_08_S1039950,YOLO2 alone (white + pink),white,3,3,3
+old,8.22.25,tile_08_S1039950,YOLO2 alone (white + pink),pink,1,1,1
+old,8.22.25,tile_09_S1039746,YOLO2 alone (white + pink),any,6,7,6
+old,8.22.25,tile_09_S1039746,YOLO2 alone (white + pink),white,4,5,4
+old,8.22.25,tile_09_S1039746,YOLO2 alone (white + pink),pink,2,2,2
+old,8.22.25,tile_10_S1039446,YOLO2 alone (white + pink),any,7,7,6
+old,8.22.25,tile_10_S1039446,YOLO2 alone (white + pink),white,3,4,3
+old,8.22.25,tile_10_S1039446,YOLO2 alone (white + pink),pink,4,3,3
+old,8.22.25,tile_11_S1039881,YOLO2 alone (white + pink),any,11,11,11
+old,8.22.25,tile_11_S1039881,YOLO2 alone (white + pink),white,7,7,7
+old,8.22.25,tile_11_S1039881,YOLO2 alone (white + pink),pink,4,4,4
+old,8.22.25,tile_12_S1039188,YOLO2 alone (white + pink),any,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 alone (white + pink),white,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_13_S1039644,YOLO2 alone (white + pink),any,5,5,3
+old,8.22.25,tile_13_S1039644,YOLO2 alone (white + pink),white,4,5,3
+old,8.22.25,tile_13_S1039644,YOLO2 alone (white + pink),pink,1,0,0
+old,8.22.25,tile_14_S1039350,YOLO2 alone (white + pink),any,6,4,4
+old,8.22.25,tile_14_S1039350,YOLO2 alone (white + pink),white,4,3,3
+old,8.22.25,tile_14_S1039350,YOLO2 alone (white + pink),pink,2,1,1
+old,8.22.25,tile_15_S1039260,YOLO2 alone (white + pink),any,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 alone (white + pink),white,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 alone (white + pink),any,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 alone (white + pink),white,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_17_S1039296,YOLO2 alone (white + pink),any,6,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 alone (white + pink),white,5,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 alone (white + pink),pink,1,0,0
+old,8.22.25,tile_18_S1039614,YOLO2 alone (white + pink),any,5,8,5
+old,8.22.25,tile_18_S1039614,YOLO2 alone (white + pink),white,2,4,2
+old,8.22.25,tile_18_S1039614,YOLO2 alone (white + pink),pink,3,4,3
+old,8.22.25,tile_19_S1039311,YOLO2 alone (white + pink),any,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 alone (white + pink),white,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 alone (white + pink),pink,0,0,0
+old,8.22.25,tile_20_S1039875,YOLO2 alone (white + pink),any,3,3,3
+old,8.22.25,tile_20_S1039875,YOLO2 alone (white + pink),white,1,1,1
+old,8.22.25,tile_20_S1039875,YOLO2 alone (white + pink),pink,2,2,2
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 whites,any,0,4,0
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 whites,white,0,3,0
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 whites,pink,0,1,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 whites,any,3,5,3
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 whites,white,2,3,2
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 whites,pink,1,2,1
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 whites,any,9,11,9
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 whites,white,5,5,5
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 whites,pink,4,6,4
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 whites,any,7,6,6
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 whites,white,6,5,5
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 whites,any,7,7,7
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 whites,white,2,2,2
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 whites,pink,5,5,5
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 whites,any,1,3,1
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 whites,pink,0,2,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 whites,any,2,3,2
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 whites,pink,1,2,1
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 whites,any,8,7,7
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 whites,white,5,4,4
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 whites,pink,3,3,3
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 whites,any,4,5,4
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 whites,white,2,3,2
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 whites,any,6,12,6
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 whites,white,6,12,6
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 whites,any,7,6,6
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 whites,white,2,2,2
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 whites,pink,5,4,4
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 whites,any,1,2,1
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 whites,white,1,2,1
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 whites,any,1,1,1
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 whites,any,4,2,2
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 whites,white,3,2,2
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 whites,pink,1,0,0
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 whites,any,4,7,4
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 whites,white,1,2,1
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 whites,pink,3,5,3
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 whites,any,2,2,2
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 whites,any,5,4,4
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 whites,any,2,2,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 whites,white,2,2,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 whites,any,5,6,5
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 whites,white,4,4,4
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 whites,pink,1,2,1
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 whites,any,7,3,2
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 whites,white,3,3,2
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 whites,pink,4,0,0
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 whites,any,5,5,2
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 whites,white,3,5,2
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 whites,pink,2,0,0
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 whites,any,12,12,12
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 whites,white,6,6,6
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 whites,pink,6,6,6
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 whites,any,0,5,0
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 whites,white,0,5,0
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 whites,any,1,1,1
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 whites,any,3,4,3
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 whites,white,3,3,3
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 whites,pink,0,1,0
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 whites,any,4,3,3
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 whites,any,9,9,6
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 whites,white,7,8,7
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 whites,pink,2,1,1
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 whites,any,1,3,1
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 whites,white,0,2,0
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 whites,any,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 whites,any,0,7,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 whites,white,0,7,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 whites,any,3,3,2
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 whites,white,3,3,2
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 whites,any,5,2,2
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 whites,white,4,2,2
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 whites,pink,1,0,0
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 whites,any,5,6,5
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 whites,white,4,5,4
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 whites,any,2,3,2
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 whites,pink,2,3,2
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 whites,any,8,8,6
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 whites,white,4,4,3
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 whites,pink,4,4,4
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 whites,any,7,9,6
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 whites,white,7,9,6
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 whites,any,0,3,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 whites,white,0,3,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 whites,any,8,9,7
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 whites,white,5,6,4
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 whites,pink,3,3,3
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 whites,any,7,4,4
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 whites,white,4,2,2
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 whites,pink,3,2,2
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 whites,any,5,4,4
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 whites,white,3,2,2
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 whites,any,6,7,5
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 whites,white,4,4,3
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 whites,pink,2,3,2
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 whites,any,6,5,5
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 whites,white,3,3,3
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 whites,pink,3,2,2
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 whites,any,6,10,6
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 whites,white,2,3,2
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 whites,pink,4,7,4
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 whites,any,4,4,4
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 whites,white,2,2,2
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 whites,any,8,10,8
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 whites,pink,4,7,4
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 whites,any,4,3,3
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 whites,any,6,4,4
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 whites,pink,2,1,1
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 whites,any,8,8,8
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 whites,white,6,6,6
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 whites,any,2,1,1
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 whites,white,2,1,1
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 whites,any,4,3,3
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 whites,white,2,1,1
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 whites,any,3,3,3
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 whites,white,1,1,1
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 whites,any,6,3,3
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 whites,white,5,3,3
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 whites,pink,1,0,0
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 whites,any,2,1,1
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 whites,white,2,1,1
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 whites,any,5,4,4
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 whites,white,3,3,3
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 whites,pink,2,1,1
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 whites,any,9,13,9
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 whites,white,7,11,7
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 whites,any,4,4,4
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 whites,white,3,3,3
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 whites,any,6,8,6
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 whites,white,4,5,4
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 whites,pink,2,3,2
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 whites,any,7,5,4
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 whites,white,3,4,3
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 whites,pink,4,1,1
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 whites,any,11,13,11
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 whites,white,7,9,7
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 whites,pink,4,4,4
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 whites,any,5,7,4
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 whites,white,4,6,3
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 whites,pink,1,1,1
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 whites,any,6,3,3
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 whites,white,4,3,3
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 whites,pink,2,0,0
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 whites,any,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 whites,white,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 whites,any,6,2,2
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 whites,white,5,2,2
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 whites,pink,1,0,0
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 whites,any,5,7,5
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 whites,white,2,4,2
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 whites,pink,3,3,3
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 whites,any,5,5,5
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 whites,white,5,5,5
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 whites,pink,0,0,0
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 whites,any,3,7,3
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 whites,white,1,5,1
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 whites,pink,2,2,2
+test,8.25.25,tile_01_S1041283,YOLO2 whites + LR pinks,any,0,4,0
+test,8.25.25,tile_01_S1041283,YOLO2 whites + LR pinks,white,0,3,0
+test,8.25.25,tile_01_S1041283,YOLO2 whites + LR pinks,pink,0,1,0
+test,8.25.25,tile_02_S1040506,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_03_S1040671,YOLO2 whites + LR pinks,any,3,5,3
+test,8.25.25,tile_03_S1040671,YOLO2 whites + LR pinks,white,2,3,2
+test,8.25.25,tile_03_S1040671,YOLO2 whites + LR pinks,pink,1,2,1
+test,8.25.25,tile_04_S1040608,YOLO2 whites + LR pinks,any,9,11,9
+test,8.25.25,tile_04_S1040608,YOLO2 whites + LR pinks,white,5,5,5
+test,8.25.25,tile_04_S1040608,YOLO2 whites + LR pinks,pink,4,6,4
+test,8.25.25,tile_05_S1040374,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_08_S1041166,YOLO2 whites + LR pinks,any,7,6,6
+test,8.25.25,tile_08_S1041166,YOLO2 whites + LR pinks,white,6,5,5
+test,8.25.25,tile_08_S1041166,YOLO2 whites + LR pinks,pink,1,1,1
+test,8.25.25,tile_09_S1040539,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_10_S1040650,YOLO2 whites + LR pinks,any,7,7,7
+test,8.25.25,tile_10_S1040650,YOLO2 whites + LR pinks,white,2,2,2
+test,8.25.25,tile_10_S1040650,YOLO2 whites + LR pinks,pink,5,5,5
+test,8.25.25,tile_11_S1041160,YOLO2 whites + LR pinks,any,1,3,1
+test,8.25.25,tile_11_S1041160,YOLO2 whites + LR pinks,white,1,1,1
+test,8.25.25,tile_11_S1041160,YOLO2 whites + LR pinks,pink,0,2,0
+test,8.25.25,tile_12_S1040398,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_13_S1041277,YOLO2 whites + LR pinks,any,2,3,2
+test,8.25.25,tile_13_S1041277,YOLO2 whites + LR pinks,white,1,1,1
+test,8.25.25,tile_13_S1041277,YOLO2 whites + LR pinks,pink,1,2,1
+test,8.25.25,tile_14_S1040422,YOLO2 whites + LR pinks,any,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 whites + LR pinks,white,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.25.25,tile_15_S1040827,YOLO2 whites + LR pinks,any,8,7,7
+test,8.25.25,tile_15_S1040827,YOLO2 whites + LR pinks,white,5,4,4
+test,8.25.25,tile_15_S1040827,YOLO2 whites + LR pinks,pink,3,3,3
+test,8.22.25,tile_01_S1039494,YOLO2 whites + LR pinks,any,4,5,4
+test,8.22.25,tile_01_S1039494,YOLO2 whites + LR pinks,white,2,3,2
+test,8.22.25,tile_01_S1039494,YOLO2 whites + LR pinks,pink,2,2,2
+test,8.22.25,tile_02_S1039734,YOLO2 whites + LR pinks,any,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 whites + LR pinks,white,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_03_S1039500,YOLO2 whites + LR pinks,any,7,6,6
+test,8.22.25,tile_03_S1039500,YOLO2 whites + LR pinks,white,2,2,2
+test,8.22.25,tile_03_S1039500,YOLO2 whites + LR pinks,pink,5,4,4
+test,8.22.25,tile_04_S1039476,YOLO2 whites + LR pinks,any,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 whites + LR pinks,white,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_05_S1039803,YOLO2 whites + LR pinks,any,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 whites + LR pinks,white,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_06_S1039368,YOLO2 whites + LR pinks,any,4,2,2
+test,8.22.25,tile_06_S1039368,YOLO2 whites + LR pinks,white,3,2,2
+test,8.22.25,tile_06_S1039368,YOLO2 whites + LR pinks,pink,1,0,0
+test,8.22.25,tile_07_S1039851,YOLO2 whites + LR pinks,any,4,7,4
+test,8.22.25,tile_07_S1039851,YOLO2 whites + LR pinks,white,1,2,1
+test,8.22.25,tile_07_S1039851,YOLO2 whites + LR pinks,pink,3,5,3
+test,8.22.25,tile_08_S1039242,YOLO2 whites + LR pinks,any,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 whites + LR pinks,white,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_09_S1039473,YOLO2 whites + LR pinks,any,2,2,2
+test,8.22.25,tile_09_S1039473,YOLO2 whites + LR pinks,white,1,1,1
+test,8.22.25,tile_09_S1039473,YOLO2 whites + LR pinks,pink,1,1,1
+test,8.22.25,tile_10_S1039269,YOLO2 whites + LR pinks,any,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 whites + LR pinks,white,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_11_S1039557,YOLO2 whites + LR pinks,any,5,3,3
+test,8.22.25,tile_11_S1039557,YOLO2 whites + LR pinks,white,4,2,2
+test,8.22.25,tile_11_S1039557,YOLO2 whites + LR pinks,pink,1,1,1
+test,8.22.25,tile_12_S1039839,YOLO2 whites + LR pinks,any,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 whites + LR pinks,white,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_13_S1039608,YOLO2 whites + LR pinks,any,5,6,5
+test,8.22.25,tile_13_S1039608,YOLO2 whites + LR pinks,white,4,4,4
+test,8.22.25,tile_13_S1039608,YOLO2 whites + LR pinks,pink,1,2,1
+test,8.22.25,tile_14_S1039182,YOLO2 whites + LR pinks,any,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 whites + LR pinks,white,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.22.25,tile_15_S1039338,YOLO2 whites + LR pinks,any,7,2,2
+test,8.22.25,tile_15_S1039338,YOLO2 whites + LR pinks,white,3,2,2
+test,8.22.25,tile_15_S1039338,YOLO2 whites + LR pinks,pink,4,0,0
+test,8.19.25,tile_01_S1038693,YOLO2 whites + LR pinks,any,5,3,2
+test,8.19.25,tile_01_S1038693,YOLO2 whites + LR pinks,white,3,3,2
+test,8.19.25,tile_01_S1038693,YOLO2 whites + LR pinks,pink,2,0,0
+test,8.19.25,tile_02_S1038939,YOLO2 whites + LR pinks,any,12,12,12
+test,8.19.25,tile_02_S1038939,YOLO2 whites + LR pinks,white,6,6,6
+test,8.19.25,tile_02_S1038939,YOLO2 whites + LR pinks,pink,6,6,6
+test,8.19.25,tile_03_S1038546,YOLO2 whites + LR pinks,any,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_04_S1038894,YOLO2 whites + LR pinks,any,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 whites + LR pinks,white,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_05_S1038960,YOLO2 whites + LR pinks,any,3,3,2
+test,8.19.25,tile_05_S1038960,YOLO2 whites + LR pinks,white,3,2,2
+test,8.19.25,tile_05_S1038960,YOLO2 whites + LR pinks,pink,0,1,0
+test,8.19.25,tile_06_S1038756,YOLO2 whites + LR pinks,any,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 whites + LR pinks,white,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_07_S1038969,YOLO2 whites + LR pinks,any,9,9,7
+test,8.19.25,tile_07_S1038969,YOLO2 whites + LR pinks,white,7,8,7
+test,8.19.25,tile_07_S1038969,YOLO2 whites + LR pinks,pink,2,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 whites + LR pinks,any,1,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_08_S1038651,YOLO2 whites + LR pinks,pink,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 whites + LR pinks,any,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 whites + LR pinks,white,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 whites + LR pinks,any,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_11_S1038750,YOLO2 whites + LR pinks,any,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 whites + LR pinks,white,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_12_S1038744,YOLO2 whites + LR pinks,any,5,2,2
+test,8.19.25,tile_12_S1038744,YOLO2 whites + LR pinks,white,4,2,2
+test,8.19.25,tile_12_S1038744,YOLO2 whites + LR pinks,pink,1,0,0
+test,8.19.25,tile_13_S1038729,YOLO2 whites + LR pinks,any,5,6,5
+test,8.19.25,tile_13_S1038729,YOLO2 whites + LR pinks,white,4,5,4
+test,8.19.25,tile_13_S1038729,YOLO2 whites + LR pinks,pink,1,1,1
+test,8.19.25,tile_14_S1038642,YOLO2 whites + LR pinks,any,2,3,2
+test,8.19.25,tile_14_S1038642,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_14_S1038642,YOLO2 whites + LR pinks,pink,2,3,2
+test,8.19.25,tile_15_S1038918,YOLO2 whites + LR pinks,any,8,8,6
+test,8.19.25,tile_15_S1038918,YOLO2 whites + LR pinks,white,4,4,3
+test,8.19.25,tile_15_S1038918,YOLO2 whites + LR pinks,pink,4,4,4
+test,8.19.25,tile_16_S1038726,YOLO2 whites + LR pinks,any,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 whites + LR pinks,white,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 whites + LR pinks,any,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 whites + LR pinks,any,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 whites + LR pinks,pink,0,0,0
+test,8.19.25,tile_19_S1038924,YOLO2 whites + LR pinks,any,8,8,7
+test,8.19.25,tile_19_S1038924,YOLO2 whites + LR pinks,white,5,5,4
+test,8.19.25,tile_19_S1038924,YOLO2 whites + LR pinks,pink,3,3,3
+test,8.19.25,tile_20_S1039011,YOLO2 whites + LR pinks,any,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 whites + LR pinks,white,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_02_S1040641,YOLO2 whites + LR pinks,any,7,4,4
+old,8.25.25,tile_02_S1040641,YOLO2 whites + LR pinks,white,4,2,2
+old,8.25.25,tile_02_S1040641,YOLO2 whites + LR pinks,pink,3,2,2
+old,8.25.25,tile_03_S1041067,YOLO2 whites + LR pinks,any,5,3,3
+old,8.25.25,tile_03_S1041067,YOLO2 whites + LR pinks,white,3,1,1
+old,8.25.25,tile_03_S1041067,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.25.25,tile_04_S1040482,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_05_S1040932,YOLO2 whites + LR pinks,any,6,7,5
+old,8.25.25,tile_05_S1040932,YOLO2 whites + LR pinks,white,4,4,3
+old,8.25.25,tile_05_S1040932,YOLO2 whites + LR pinks,pink,2,3,2
+old,8.25.25,tile_06_S1040590,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_08_S1041301,YOLO2 whites + LR pinks,any,6,5,5
+old,8.25.25,tile_08_S1041301,YOLO2 whites + LR pinks,white,3,3,3
+old,8.25.25,tile_08_S1041301,YOLO2 whites + LR pinks,pink,3,2,2
+old,8.25.25,tile_09_S1040443,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_10_S1041106,YOLO2 whites + LR pinks,any,6,10,6
+old,8.25.25,tile_10_S1041106,YOLO2 whites + LR pinks,white,2,3,2
+old,8.25.25,tile_10_S1041106,YOLO2 whites + LR pinks,pink,4,7,4
+old,8.25.25,tile_11_S1040464,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_12_S1041145,YOLO2 whites + LR pinks,any,4,4,4
+old,8.25.25,tile_12_S1041145,YOLO2 whites + LR pinks,white,2,2,2
+old,8.25.25,tile_12_S1041145,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.25.25,tile_13_S1040983,YOLO2 whites + LR pinks,any,8,10,8
+old,8.25.25,tile_13_S1040983,YOLO2 whites + LR pinks,white,4,3,3
+old,8.25.25,tile_13_S1040983,YOLO2 whites + LR pinks,pink,4,7,4
+old,8.25.25,tile_14_S1040365,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 whites + LR pinks,any,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 whites + LR pinks,white,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_16_S1040920,YOLO2 whites + LR pinks,any,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 whites + LR pinks,white,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_17_S1040623,YOLO2 whites + LR pinks,any,6,3,3
+old,8.25.25,tile_17_S1040623,YOLO2 whites + LR pinks,white,4,2,2
+old,8.25.25,tile_17_S1040623,YOLO2 whites + LR pinks,pink,2,1,1
+old,8.25.25,tile_18_S1041250,YOLO2 whites + LR pinks,any,8,8,8
+old,8.25.25,tile_18_S1041250,YOLO2 whites + LR pinks,white,6,6,6
+old,8.25.25,tile_18_S1041250,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.25.25,tile_19_S1040893,YOLO2 whites + LR pinks,any,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 whites + LR pinks,white,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.25.25,tile_20_S1040677,YOLO2 whites + LR pinks,any,4,3,3
+old,8.25.25,tile_20_S1040677,YOLO2 whites + LR pinks,white,2,1,1
+old,8.25.25,tile_20_S1040677,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.22.25,tile_01_S1039809,YOLO2 whites + LR pinks,any,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 whites + LR pinks,white,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_02_S1039788,YOLO2 whites + LR pinks,any,3,3,3
+old,8.22.25,tile_02_S1039788,YOLO2 whites + LR pinks,white,1,1,1
+old,8.22.25,tile_02_S1039788,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.22.25,tile_03_S1039299,YOLO2 whites + LR pinks,any,6,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 whites + LR pinks,white,5,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 whites + LR pinks,pink,1,0,0
+old,8.22.25,tile_04_S1039782,YOLO2 whites + LR pinks,any,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 whites + LR pinks,white,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 whites + LR pinks,any,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 whites + LR pinks,white,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_06_S1039752,YOLO2 whites + LR pinks,any,5,4,4
+old,8.22.25,tile_06_S1039752,YOLO2 whites + LR pinks,white,3,3,3
+old,8.22.25,tile_06_S1039752,YOLO2 whites + LR pinks,pink,2,1,1
+old,8.22.25,tile_07_S1039941,YOLO2 whites + LR pinks,any,9,8,7
+old,8.22.25,tile_07_S1039941,YOLO2 whites + LR pinks,white,7,6,5
+old,8.22.25,tile_07_S1039941,YOLO2 whites + LR pinks,pink,2,2,2
+old,8.22.25,tile_08_S1039950,YOLO2 whites + LR pinks,any,4,4,4
+old,8.22.25,tile_08_S1039950,YOLO2 whites + LR pinks,white,3,3,3
+old,8.22.25,tile_08_S1039950,YOLO2 whites + LR pinks,pink,1,1,1
+old,8.22.25,tile_09_S1039746,YOLO2 whites + LR pinks,any,6,8,6
+old,8.22.25,tile_09_S1039746,YOLO2 whites + LR pinks,white,4,5,4
+old,8.22.25,tile_09_S1039746,YOLO2 whites + LR pinks,pink,2,3,2
+old,8.22.25,tile_10_S1039446,YOLO2 whites + LR pinks,any,7,5,4
+old,8.22.25,tile_10_S1039446,YOLO2 whites + LR pinks,white,3,4,3
+old,8.22.25,tile_10_S1039446,YOLO2 whites + LR pinks,pink,4,1,1
+old,8.22.25,tile_11_S1039881,YOLO2 whites + LR pinks,any,11,11,11
+old,8.22.25,tile_11_S1039881,YOLO2 whites + LR pinks,white,7,7,7
+old,8.22.25,tile_11_S1039881,YOLO2 whites + LR pinks,pink,4,4,4
+old,8.22.25,tile_12_S1039188,YOLO2 whites + LR pinks,any,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 whites + LR pinks,white,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_13_S1039644,YOLO2 whites + LR pinks,any,5,6,4
+old,8.22.25,tile_13_S1039644,YOLO2 whites + LR pinks,white,4,5,3
+old,8.22.25,tile_13_S1039644,YOLO2 whites + LR pinks,pink,1,1,1
+old,8.22.25,tile_14_S1039350,YOLO2 whites + LR pinks,any,6,3,3
+old,8.22.25,tile_14_S1039350,YOLO2 whites + LR pinks,white,4,3,3
+old,8.22.25,tile_14_S1039350,YOLO2 whites + LR pinks,pink,2,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 whites + LR pinks,any,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 whites + LR pinks,white,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 whites + LR pinks,any,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 whites + LR pinks,white,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_17_S1039296,YOLO2 whites + LR pinks,any,6,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 whites + LR pinks,white,5,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 whites + LR pinks,pink,1,0,0
+old,8.22.25,tile_18_S1039614,YOLO2 whites + LR pinks,any,5,7,5
+old,8.22.25,tile_18_S1039614,YOLO2 whites + LR pinks,white,2,4,2
+old,8.22.25,tile_18_S1039614,YOLO2 whites + LR pinks,pink,3,3,3
+old,8.22.25,tile_19_S1039311,YOLO2 whites + LR pinks,any,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 whites + LR pinks,white,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 whites + LR pinks,pink,0,0,0
+old,8.22.25,tile_20_S1039875,YOLO2 whites + LR pinks,any,3,3,3
+old,8.22.25,tile_20_S1039875,YOLO2 whites + LR pinks,white,1,1,1
+old,8.22.25,tile_20_S1039875,YOLO2 whites + LR pinks,pink,2,2,2
+test,8.25.25,tile_01_S1041283,YOLO2 + extra LR pinks,any,0,4,0
+test,8.25.25,tile_01_S1041283,YOLO2 + extra LR pinks,white,0,3,0
+test,8.25.25,tile_01_S1041283,YOLO2 + extra LR pinks,pink,0,1,0
+test,8.25.25,tile_02_S1040506,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_02_S1040506,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_03_S1040671,YOLO2 + extra LR pinks,any,3,5,3
+test,8.25.25,tile_03_S1040671,YOLO2 + extra LR pinks,white,2,3,2
+test,8.25.25,tile_03_S1040671,YOLO2 + extra LR pinks,pink,1,2,1
+test,8.25.25,tile_04_S1040608,YOLO2 + extra LR pinks,any,9,12,9
+test,8.25.25,tile_04_S1040608,YOLO2 + extra LR pinks,white,5,5,5
+test,8.25.25,tile_04_S1040608,YOLO2 + extra LR pinks,pink,4,7,4
+test,8.25.25,tile_05_S1040374,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_05_S1040374,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_06_S1040563,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_07_S1040491,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_08_S1041166,YOLO2 + extra LR pinks,any,7,7,5
+test,8.25.25,tile_08_S1041166,YOLO2 + extra LR pinks,white,6,5,5
+test,8.25.25,tile_08_S1041166,YOLO2 + extra LR pinks,pink,1,2,1
+test,8.25.25,tile_09_S1040539,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_09_S1040539,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_10_S1040650,YOLO2 + extra LR pinks,any,7,7,7
+test,8.25.25,tile_10_S1040650,YOLO2 + extra LR pinks,white,2,2,2
+test,8.25.25,tile_10_S1040650,YOLO2 + extra LR pinks,pink,5,5,5
+test,8.25.25,tile_11_S1041160,YOLO2 + extra LR pinks,any,1,3,1
+test,8.25.25,tile_11_S1041160,YOLO2 + extra LR pinks,white,1,1,1
+test,8.25.25,tile_11_S1041160,YOLO2 + extra LR pinks,pink,0,2,0
+test,8.25.25,tile_12_S1040398,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_12_S1040398,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_13_S1041277,YOLO2 + extra LR pinks,any,2,3,2
+test,8.25.25,tile_13_S1041277,YOLO2 + extra LR pinks,white,1,1,1
+test,8.25.25,tile_13_S1041277,YOLO2 + extra LR pinks,pink,1,2,1
+test,8.25.25,tile_14_S1040422,YOLO2 + extra LR pinks,any,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 + extra LR pinks,white,0,0,0
+test,8.25.25,tile_14_S1040422,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.25.25,tile_15_S1040827,YOLO2 + extra LR pinks,any,8,7,7
+test,8.25.25,tile_15_S1040827,YOLO2 + extra LR pinks,white,5,4,4
+test,8.25.25,tile_15_S1040827,YOLO2 + extra LR pinks,pink,3,3,3
+test,8.22.25,tile_01_S1039494,YOLO2 + extra LR pinks,any,4,5,4
+test,8.22.25,tile_01_S1039494,YOLO2 + extra LR pinks,white,2,3,2
+test,8.22.25,tile_01_S1039494,YOLO2 + extra LR pinks,pink,2,2,2
+test,8.22.25,tile_02_S1039734,YOLO2 + extra LR pinks,any,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 + extra LR pinks,white,6,8,6
+test,8.22.25,tile_02_S1039734,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_03_S1039500,YOLO2 + extra LR pinks,any,7,7,7
+test,8.22.25,tile_03_S1039500,YOLO2 + extra LR pinks,white,2,2,2
+test,8.22.25,tile_03_S1039500,YOLO2 + extra LR pinks,pink,5,5,5
+test,8.22.25,tile_04_S1039476,YOLO2 + extra LR pinks,any,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 + extra LR pinks,white,1,2,1
+test,8.22.25,tile_04_S1039476,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_05_S1039803,YOLO2 + extra LR pinks,any,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 + extra LR pinks,white,1,1,1
+test,8.22.25,tile_05_S1039803,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_06_S1039368,YOLO2 + extra LR pinks,any,4,3,3
+test,8.22.25,tile_06_S1039368,YOLO2 + extra LR pinks,white,3,2,2
+test,8.22.25,tile_06_S1039368,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.22.25,tile_07_S1039851,YOLO2 + extra LR pinks,any,4,7,4
+test,8.22.25,tile_07_S1039851,YOLO2 + extra LR pinks,white,1,2,1
+test,8.22.25,tile_07_S1039851,YOLO2 + extra LR pinks,pink,3,5,3
+test,8.22.25,tile_08_S1039242,YOLO2 + extra LR pinks,any,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 + extra LR pinks,white,0,0,0
+test,8.22.25,tile_08_S1039242,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_09_S1039473,YOLO2 + extra LR pinks,any,2,2,2
+test,8.22.25,tile_09_S1039473,YOLO2 + extra LR pinks,white,1,1,1
+test,8.22.25,tile_09_S1039473,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.22.25,tile_10_S1039269,YOLO2 + extra LR pinks,any,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 + extra LR pinks,white,0,0,0
+test,8.22.25,tile_10_S1039269,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_11_S1039557,YOLO2 + extra LR pinks,any,5,3,3
+test,8.22.25,tile_11_S1039557,YOLO2 + extra LR pinks,white,4,2,2
+test,8.22.25,tile_11_S1039557,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.22.25,tile_12_S1039839,YOLO2 + extra LR pinks,any,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 + extra LR pinks,white,2,2,1
+test,8.22.25,tile_12_S1039839,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_13_S1039608,YOLO2 + extra LR pinks,any,5,6,5
+test,8.22.25,tile_13_S1039608,YOLO2 + extra LR pinks,white,4,4,4
+test,8.22.25,tile_13_S1039608,YOLO2 + extra LR pinks,pink,1,2,1
+test,8.22.25,tile_14_S1039182,YOLO2 + extra LR pinks,any,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 + extra LR pinks,white,0,0,0
+test,8.22.25,tile_14_S1039182,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.22.25,tile_15_S1039338,YOLO2 + extra LR pinks,any,7,4,4
+test,8.22.25,tile_15_S1039338,YOLO2 + extra LR pinks,white,3,2,2
+test,8.22.25,tile_15_S1039338,YOLO2 + extra LR pinks,pink,4,2,2
+test,8.19.25,tile_01_S1038693,YOLO2 + extra LR pinks,any,5,4,3
+test,8.19.25,tile_01_S1038693,YOLO2 + extra LR pinks,white,3,3,2
+test,8.19.25,tile_01_S1038693,YOLO2 + extra LR pinks,pink,2,1,1
+test,8.19.25,tile_02_S1038939,YOLO2 + extra LR pinks,any,12,12,12
+test,8.19.25,tile_02_S1038939,YOLO2 + extra LR pinks,white,6,6,6
+test,8.19.25,tile_02_S1038939,YOLO2 + extra LR pinks,pink,6,6,6
+test,8.19.25,tile_03_S1038546,YOLO2 + extra LR pinks,any,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_03_S1038546,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_04_S1038894,YOLO2 + extra LR pinks,any,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 + extra LR pinks,white,1,1,1
+test,8.19.25,tile_04_S1038894,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_05_S1038960,YOLO2 + extra LR pinks,any,3,3,2
+test,8.19.25,tile_05_S1038960,YOLO2 + extra LR pinks,white,3,2,2
+test,8.19.25,tile_05_S1038960,YOLO2 + extra LR pinks,pink,0,1,0
+test,8.19.25,tile_06_S1038756,YOLO2 + extra LR pinks,any,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 + extra LR pinks,white,4,2,2
+test,8.19.25,tile_06_S1038756,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_07_S1038969,YOLO2 + extra LR pinks,any,9,9,7
+test,8.19.25,tile_07_S1038969,YOLO2 + extra LR pinks,white,7,8,7
+test,8.19.25,tile_07_S1038969,YOLO2 + extra LR pinks,pink,2,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 + extra LR pinks,any,1,1,1
+test,8.19.25,tile_08_S1038651,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_08_S1038651,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 + extra LR pinks,any,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 + extra LR pinks,white,1,1,1
+test,8.19.25,tile_09_S1038873,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 + extra LR pinks,any,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_10_S1038519,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_11_S1038750,YOLO2 + extra LR pinks,any,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 + extra LR pinks,white,3,2,2
+test,8.19.25,tile_11_S1038750,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_12_S1038744,YOLO2 + extra LR pinks,any,5,3,3
+test,8.19.25,tile_12_S1038744,YOLO2 + extra LR pinks,white,4,2,2
+test,8.19.25,tile_12_S1038744,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.19.25,tile_13_S1038729,YOLO2 + extra LR pinks,any,5,6,5
+test,8.19.25,tile_13_S1038729,YOLO2 + extra LR pinks,white,4,5,4
+test,8.19.25,tile_13_S1038729,YOLO2 + extra LR pinks,pink,1,1,1
+test,8.19.25,tile_14_S1038642,YOLO2 + extra LR pinks,any,2,3,2
+test,8.19.25,tile_14_S1038642,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_14_S1038642,YOLO2 + extra LR pinks,pink,2,3,2
+test,8.19.25,tile_15_S1038918,YOLO2 + extra LR pinks,any,8,8,6
+test,8.19.25,tile_15_S1038918,YOLO2 + extra LR pinks,white,4,4,3
+test,8.19.25,tile_15_S1038918,YOLO2 + extra LR pinks,pink,4,4,4
+test,8.19.25,tile_16_S1038726,YOLO2 + extra LR pinks,any,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 + extra LR pinks,white,7,7,5
+test,8.19.25,tile_16_S1038726,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 + extra LR pinks,any,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_17_S1038840,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 + extra LR pinks,any,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_18_S1038930,YOLO2 + extra LR pinks,pink,0,0,0
+test,8.19.25,tile_19_S1038924,YOLO2 + extra LR pinks,any,8,8,7
+test,8.19.25,tile_19_S1038924,YOLO2 + extra LR pinks,white,5,5,4
+test,8.19.25,tile_19_S1038924,YOLO2 + extra LR pinks,pink,3,3,3
+test,8.19.25,tile_20_S1039011,YOLO2 + extra LR pinks,any,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 + extra LR pinks,white,0,0,0
+test,8.19.25,tile_20_S1039011,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_01_S1040587,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_02_S1040641,YOLO2 + extra LR pinks,any,7,4,4
+old,8.25.25,tile_02_S1040641,YOLO2 + extra LR pinks,white,4,2,2
+old,8.25.25,tile_02_S1040641,YOLO2 + extra LR pinks,pink,3,2,2
+old,8.25.25,tile_03_S1041067,YOLO2 + extra LR pinks,any,5,3,3
+old,8.25.25,tile_03_S1041067,YOLO2 + extra LR pinks,white,3,1,1
+old,8.25.25,tile_03_S1041067,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.25.25,tile_04_S1040482,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_04_S1040482,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_05_S1040932,YOLO2 + extra LR pinks,any,6,7,5
+old,8.25.25,tile_05_S1040932,YOLO2 + extra LR pinks,white,4,4,3
+old,8.25.25,tile_05_S1040932,YOLO2 + extra LR pinks,pink,2,3,2
+old,8.25.25,tile_06_S1040590,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_06_S1040590,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_07_S1040434,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_08_S1041301,YOLO2 + extra LR pinks,any,6,6,6
+old,8.25.25,tile_08_S1041301,YOLO2 + extra LR pinks,white,3,3,3
+old,8.25.25,tile_08_S1041301,YOLO2 + extra LR pinks,pink,3,3,3
+old,8.25.25,tile_09_S1040443,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_09_S1040443,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_10_S1041106,YOLO2 + extra LR pinks,any,6,9,6
+old,8.25.25,tile_10_S1041106,YOLO2 + extra LR pinks,white,2,3,2
+old,8.25.25,tile_10_S1041106,YOLO2 + extra LR pinks,pink,4,6,4
+old,8.25.25,tile_11_S1040464,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_11_S1040464,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_12_S1041145,YOLO2 + extra LR pinks,any,4,4,4
+old,8.25.25,tile_12_S1041145,YOLO2 + extra LR pinks,white,2,2,2
+old,8.25.25,tile_12_S1041145,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.25.25,tile_13_S1040983,YOLO2 + extra LR pinks,any,8,10,8
+old,8.25.25,tile_13_S1040983,YOLO2 + extra LR pinks,white,4,3,3
+old,8.25.25,tile_13_S1040983,YOLO2 + extra LR pinks,pink,4,7,4
+old,8.25.25,tile_14_S1040365,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_14_S1040365,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 + extra LR pinks,any,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 + extra LR pinks,white,0,0,0
+old,8.25.25,tile_15_S1040569,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_16_S1040920,YOLO2 + extra LR pinks,any,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 + extra LR pinks,white,4,3,3
+old,8.25.25,tile_16_S1040920,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_17_S1040623,YOLO2 + extra LR pinks,any,6,5,5
+old,8.25.25,tile_17_S1040623,YOLO2 + extra LR pinks,white,4,2,2
+old,8.25.25,tile_17_S1040623,YOLO2 + extra LR pinks,pink,2,3,2
+old,8.25.25,tile_18_S1041250,YOLO2 + extra LR pinks,any,8,8,8
+old,8.25.25,tile_18_S1041250,YOLO2 + extra LR pinks,white,6,6,6
+old,8.25.25,tile_18_S1041250,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.25.25,tile_19_S1040893,YOLO2 + extra LR pinks,any,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 + extra LR pinks,white,2,1,1
+old,8.25.25,tile_19_S1040893,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.25.25,tile_20_S1040677,YOLO2 + extra LR pinks,any,4,3,3
+old,8.25.25,tile_20_S1040677,YOLO2 + extra LR pinks,white,2,1,1
+old,8.25.25,tile_20_S1040677,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.22.25,tile_01_S1039809,YOLO2 + extra LR pinks,any,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 + extra LR pinks,white,0,0,0
+old,8.22.25,tile_01_S1039809,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_02_S1039788,YOLO2 + extra LR pinks,any,3,3,3
+old,8.22.25,tile_02_S1039788,YOLO2 + extra LR pinks,white,1,1,1
+old,8.22.25,tile_02_S1039788,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.22.25,tile_03_S1039299,YOLO2 + extra LR pinks,any,6,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 + extra LR pinks,white,5,3,3
+old,8.22.25,tile_03_S1039299,YOLO2 + extra LR pinks,pink,1,0,0
+old,8.22.25,tile_04_S1039782,YOLO2 + extra LR pinks,any,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 + extra LR pinks,white,2,1,1
+old,8.22.25,tile_04_S1039782,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 + extra LR pinks,any,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 + extra LR pinks,white,0,0,0
+old,8.22.25,tile_05_S1039275,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_06_S1039752,YOLO2 + extra LR pinks,any,5,4,4
+old,8.22.25,tile_06_S1039752,YOLO2 + extra LR pinks,white,3,3,3
+old,8.22.25,tile_06_S1039752,YOLO2 + extra LR pinks,pink,2,1,1
+old,8.22.25,tile_07_S1039941,YOLO2 + extra LR pinks,any,9,8,7
+old,8.22.25,tile_07_S1039941,YOLO2 + extra LR pinks,white,7,6,5
+old,8.22.25,tile_07_S1039941,YOLO2 + extra LR pinks,pink,2,2,2
+old,8.22.25,tile_08_S1039950,YOLO2 + extra LR pinks,any,4,4,4
+old,8.22.25,tile_08_S1039950,YOLO2 + extra LR pinks,white,3,3,3
+old,8.22.25,tile_08_S1039950,YOLO2 + extra LR pinks,pink,1,1,1
+old,8.22.25,tile_09_S1039746,YOLO2 + extra LR pinks,any,6,8,6
+old,8.22.25,tile_09_S1039746,YOLO2 + extra LR pinks,white,4,5,4
+old,8.22.25,tile_09_S1039746,YOLO2 + extra LR pinks,pink,2,3,2
+old,8.22.25,tile_10_S1039446,YOLO2 + extra LR pinks,any,7,7,6
+old,8.22.25,tile_10_S1039446,YOLO2 + extra LR pinks,white,3,4,3
+old,8.22.25,tile_10_S1039446,YOLO2 + extra LR pinks,pink,4,3,3
+old,8.22.25,tile_11_S1039881,YOLO2 + extra LR pinks,any,11,11,11
+old,8.22.25,tile_11_S1039881,YOLO2 + extra LR pinks,white,7,7,7
+old,8.22.25,tile_11_S1039881,YOLO2 + extra LR pinks,pink,4,4,4
+old,8.22.25,tile_12_S1039188,YOLO2 + extra LR pinks,any,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 + extra LR pinks,white,0,0,0
+old,8.22.25,tile_12_S1039188,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_13_S1039644,YOLO2 + extra LR pinks,any,5,6,4
+old,8.22.25,tile_13_S1039644,YOLO2 + extra LR pinks,white,4,5,3
+old,8.22.25,tile_13_S1039644,YOLO2 + extra LR pinks,pink,1,1,1
+old,8.22.25,tile_14_S1039350,YOLO2 + extra LR pinks,any,6,4,4
+old,8.22.25,tile_14_S1039350,YOLO2 + extra LR pinks,white,4,3,3
+old,8.22.25,tile_14_S1039350,YOLO2 + extra LR pinks,pink,2,1,1
+old,8.22.25,tile_15_S1039260,YOLO2 + extra LR pinks,any,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 + extra LR pinks,white,0,0,0
+old,8.22.25,tile_15_S1039260,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 + extra LR pinks,any,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 + extra LR pinks,white,0,0,0
+old,8.22.25,tile_16_S1039419,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_17_S1039296,YOLO2 + extra LR pinks,any,6,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 + extra LR pinks,white,5,2,2
+old,8.22.25,tile_17_S1039296,YOLO2 + extra LR pinks,pink,1,0,0
+old,8.22.25,tile_18_S1039614,YOLO2 + extra LR pinks,any,5,8,5
+old,8.22.25,tile_18_S1039614,YOLO2 + extra LR pinks,white,2,4,2
+old,8.22.25,tile_18_S1039614,YOLO2 + extra LR pinks,pink,3,4,3
+old,8.22.25,tile_19_S1039311,YOLO2 + extra LR pinks,any,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 + extra LR pinks,white,5,4,4
+old,8.22.25,tile_19_S1039311,YOLO2 + extra LR pinks,pink,0,0,0
+old,8.22.25,tile_20_S1039875,YOLO2 + extra LR pinks,any,3,3,3
+old,8.22.25,tile_20_S1039875,YOLO2 + extra LR pinks,white,1,1,1
+old,8.22.25,tile_20_S1039875,YOLO2 + extra LR pinks,pink,2,2,2
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 all,any,0,4,0
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 all,white,0,3,0
+test,8.25.25,tile_01_S1041283,LR (pink gate 0.8) + YOLO2 all,pink,0,1,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_02_S1040506,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 all,any,3,5,3
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 all,white,2,3,2
+test,8.25.25,tile_03_S1040671,LR (pink gate 0.8) + YOLO2 all,pink,1,2,1
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 all,any,9,12,9
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 all,white,5,5,5
+test,8.25.25,tile_04_S1040608,LR (pink gate 0.8) + YOLO2 all,pink,4,7,4
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_05_S1040374,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_06_S1040563,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_07_S1040491,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 all,any,7,7,5
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 all,white,6,5,5
+test,8.25.25,tile_08_S1041166,LR (pink gate 0.8) + YOLO2 all,pink,1,2,1
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_09_S1040539,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 all,any,7,7,7
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 all,white,2,2,2
+test,8.25.25,tile_10_S1040650,LR (pink gate 0.8) + YOLO2 all,pink,5,5,5
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 all,any,1,3,1
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.25.25,tile_11_S1041160,LR (pink gate 0.8) + YOLO2 all,pink,0,2,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_12_S1040398,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 all,any,2,3,2
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.25.25,tile_13_S1041277,LR (pink gate 0.8) + YOLO2 all,pink,1,2,1
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.25.25,tile_14_S1040422,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 all,any,8,7,7
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 all,white,5,4,4
+test,8.25.25,tile_15_S1040827,LR (pink gate 0.8) + YOLO2 all,pink,3,3,3
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 all,any,4,5,4
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 all,white,2,3,2
+test,8.22.25,tile_01_S1039494,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 all,any,6,12,6
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 all,white,6,12,6
+test,8.22.25,tile_02_S1039734,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 all,any,7,7,7
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 all,white,2,2,2
+test,8.22.25,tile_03_S1039500,LR (pink gate 0.8) + YOLO2 all,pink,5,5,5
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 all,any,1,2,1
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 all,white,1,2,1
+test,8.22.25,tile_04_S1039476,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 all,any,1,1,1
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.22.25,tile_05_S1039803,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 all,any,4,3,3
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 all,white,3,2,2
+test,8.22.25,tile_06_S1039368,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 all,any,4,7,4
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 all,white,1,2,1
+test,8.22.25,tile_07_S1039851,LR (pink gate 0.8) + YOLO2 all,pink,3,5,3
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.22.25,tile_08_S1039242,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 all,any,2,2,2
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.22.25,tile_09_S1039473,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.22.25,tile_10_S1039269,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 all,any,5,4,4
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+test,8.22.25,tile_11_S1039557,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 all,any,2,2,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 all,white,2,2,1
+test,8.22.25,tile_12_S1039839,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 all,any,5,6,5
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 all,white,4,4,4
+test,8.22.25,tile_13_S1039608,LR (pink gate 0.8) + YOLO2 all,pink,1,2,1
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.22.25,tile_14_S1039182,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 all,any,7,5,4
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 all,white,3,3,2
+test,8.22.25,tile_15_S1039338,LR (pink gate 0.8) + YOLO2 all,pink,4,2,2
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 all,any,5,6,2
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 all,white,3,5,2
+test,8.19.25,tile_01_S1038693,LR (pink gate 0.8) + YOLO2 all,pink,2,1,1
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 all,any,12,12,12
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 all,white,6,6,6
+test,8.19.25,tile_02_S1038939,LR (pink gate 0.8) + YOLO2 all,pink,6,6,6
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 all,any,0,5,0
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 all,white,0,5,0
+test,8.19.25,tile_03_S1038546,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 all,any,1,1,1
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.19.25,tile_04_S1038894,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 all,any,3,4,3
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 all,white,3,3,3
+test,8.19.25,tile_05_S1038960,LR (pink gate 0.8) + YOLO2 all,pink,0,1,0
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 all,any,4,3,3
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+test,8.19.25,tile_06_S1038756,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 all,any,9,9,6
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 all,white,7,8,7
+test,8.19.25,tile_07_S1038969,LR (pink gate 0.8) + YOLO2 all,pink,2,1,1
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 all,any,1,3,1
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 all,white,0,2,0
+test,8.19.25,tile_08_S1038651,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 all,any,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+test,8.19.25,tile_09_S1038873,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 all,any,0,7,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 all,white,0,7,0
+test,8.19.25,tile_10_S1038519,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 all,any,3,3,2
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 all,white,3,3,2
+test,8.19.25,tile_11_S1038750,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 all,any,5,3,3
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 all,white,4,2,2
+test,8.19.25,tile_12_S1038744,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 all,any,5,6,5
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 all,white,4,5,4
+test,8.19.25,tile_13_S1038729,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 all,any,2,3,2
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.19.25,tile_14_S1038642,LR (pink gate 0.8) + YOLO2 all,pink,2,3,2
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 all,any,8,8,6
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 all,white,4,4,3
+test,8.19.25,tile_15_S1038918,LR (pink gate 0.8) + YOLO2 all,pink,4,4,4
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 all,any,7,9,6
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 all,white,7,9,6
+test,8.19.25,tile_16_S1038726,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 all,any,0,3,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 all,white,0,3,0
+test,8.19.25,tile_17_S1038840,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.19.25,tile_18_S1038930,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 all,any,8,9,7
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 all,white,5,6,4
+test,8.19.25,tile_19_S1038924,LR (pink gate 0.8) + YOLO2 all,pink,3,3,3
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+test,8.19.25,tile_20_S1039011,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_01_S1040587,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 all,any,7,4,4
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 all,white,4,2,2
+old,8.25.25,tile_02_S1040641,LR (pink gate 0.8) + YOLO2 all,pink,3,2,2
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 all,any,5,4,4
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 all,white,3,2,2
+old,8.25.25,tile_03_S1041067,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_04_S1040482,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 all,any,6,7,5
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 all,white,4,4,3
+old,8.25.25,tile_05_S1040932,LR (pink gate 0.8) + YOLO2 all,pink,2,3,2
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_06_S1040590,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_07_S1040434,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 all,any,6,6,6
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 all,white,3,3,3
+old,8.25.25,tile_08_S1041301,LR (pink gate 0.8) + YOLO2 all,pink,3,3,3
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_09_S1040443,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 all,any,6,10,6
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 all,white,2,3,2
+old,8.25.25,tile_10_S1041106,LR (pink gate 0.8) + YOLO2 all,pink,4,7,4
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_11_S1040464,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 all,any,4,4,4
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 all,white,2,2,2
+old,8.25.25,tile_12_S1041145,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 all,any,8,10,8
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+old,8.25.25,tile_13_S1040983,LR (pink gate 0.8) + YOLO2 all,pink,4,7,4
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_14_S1040365,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.25.25,tile_15_S1040569,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 all,any,4,3,3
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+old,8.25.25,tile_16_S1040920,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 all,any,6,6,6
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+old,8.25.25,tile_17_S1040623,LR (pink gate 0.8) + YOLO2 all,pink,2,3,2
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 all,any,8,8,8
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 all,white,6,6,6
+old,8.25.25,tile_18_S1041250,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 all,any,2,1,1
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 all,white,2,1,1
+old,8.25.25,tile_19_S1040893,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 all,any,4,3,3
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 all,white,2,1,1
+old,8.25.25,tile_20_S1040677,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.22.25,tile_01_S1039809,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 all,any,3,3,3
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 all,white,1,1,1
+old,8.22.25,tile_02_S1039788,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 all,any,6,3,3
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 all,white,5,3,3
+old,8.22.25,tile_03_S1039299,LR (pink gate 0.8) + YOLO2 all,pink,1,0,0
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 all,any,2,1,1
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 all,white,2,1,1
+old,8.22.25,tile_04_S1039782,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.22.25,tile_05_S1039275,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 all,any,5,4,4
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 all,white,3,3,3
+old,8.22.25,tile_06_S1039752,LR (pink gate 0.8) + YOLO2 all,pink,2,1,1
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 all,any,9,13,9
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 all,white,7,11,7
+old,8.22.25,tile_07_S1039941,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 all,any,4,4,4
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 all,white,3,3,3
+old,8.22.25,tile_08_S1039950,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 all,any,6,8,6
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 all,white,4,5,4
+old,8.22.25,tile_09_S1039746,LR (pink gate 0.8) + YOLO2 all,pink,2,3,2
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 all,any,7,7,6
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 all,white,3,4,3
+old,8.22.25,tile_10_S1039446,LR (pink gate 0.8) + YOLO2 all,pink,4,3,3
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 all,any,11,13,11
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 all,white,7,9,7
+old,8.22.25,tile_11_S1039881,LR (pink gate 0.8) + YOLO2 all,pink,4,4,4
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.22.25,tile_12_S1039188,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 all,any,5,7,4
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 all,white,4,6,3
+old,8.22.25,tile_13_S1039644,LR (pink gate 0.8) + YOLO2 all,pink,1,1,1
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 all,any,6,4,4
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 all,white,4,3,3
+old,8.22.25,tile_14_S1039350,LR (pink gate 0.8) + YOLO2 all,pink,2,1,1
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.22.25,tile_15_S1039260,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 all,any,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 all,white,0,0,0
+old,8.22.25,tile_16_S1039419,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 all,any,6,2,2
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 all,white,5,2,2
+old,8.22.25,tile_17_S1039296,LR (pink gate 0.8) + YOLO2 all,pink,1,0,0
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 all,any,5,8,5
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 all,white,2,4,2
+old,8.22.25,tile_18_S1039614,LR (pink gate 0.8) + YOLO2 all,pink,3,4,3
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 all,any,5,5,5
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 all,white,5,5,5
+old,8.22.25,tile_19_S1039311,LR (pink gate 0.8) + YOLO2 all,pink,0,0,0
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 all,any,3,7,3
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 all,white,1,5,1
+old,8.22.25,tile_20_S1039875,LR (pink gate 0.8) + YOLO2 all,pink,2,2,2

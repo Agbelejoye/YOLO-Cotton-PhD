@@ -1,0 +1,117 @@
+method,tune,test,hp,Tsum,Tw,Tp,open,min_area,white_min,tuneF1,tuneR,tuneP,tuneWhiteF1
+AdaBoost|F1|std,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,60,0.584,0.500,0.702,0.551
+AdaBoost|F1|flex,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,90,0.600,0.500,0.750,0.576
+AdaBoost|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,60,0.584,0.500,0.702,0.551
+AdaBoost|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,90,0.600,0.500,0.750,0.576
+AdaBoost|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,60,0.584,0.500,0.702,0.551
+AdaBoost|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""n"": 200, ""lr"": 0.1}",0.4,,,3,30,90,0.600,0.500,0.750,0.576
+LR|F1|std,tune 8.25.25,test 8.22.25,"{""C"": 0.1, ""cw"": null}",0.5,,,3,30,60,0.760,0.697,0.836,0.689
+LR|F1|flex,tune 8.25.25,test 8.22.25,"{""C"": 0.1, ""cw"": null}",0.5,,,5,15,30,0.783,0.682,0.918,0.716
+LR|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""C"": 10, ""cw"": null}",0.6,,,3,30,60,0.746,0.712,0.783,0.708
+LR|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""C"": 0.1, ""cw"": null}",0.5,,,3,15,30,0.731,0.742,0.721,0.703
+LR|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""C"": 100, ""cw"": ""balanced""}",0.7,,,3,30,60,0.748,0.697,0.807,0.710
+LR|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""C"": 0.1, ""cw"": null}",0.5,,,1,30,60,0.752,0.712,0.797,0.730
+MLP|F1|std,tune 8.25.25,test 8.22.25,"{""hidden"": [50, 50], ""act"": ""logistic"", ""alpha"": 0.01}",0.9,,,3,30,60,0.740,0.712,0.770,0.687
+MLP|F1|flex,tune 8.25.25,test 8.22.25,"{""hidden"": [50, 50], ""act"": ""logistic"", ""alpha"": 0.01}",0.9,,,5,15,60,0.764,0.636,0.955,0.677
+MLP|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""hidden"": [50, 50], ""act"": ""logistic"", ""alpha"": 0.01}",0.9,,,3,30,60,0.740,0.712,0.770,0.687
+MLP|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""hidden"": [50, 50], ""act"": ""logistic"", ""alpha"": 0.01}",0.9,,,3,30,60,0.740,0.712,0.770,0.687
+MLP|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.6,3,30,60,0.730,0.697,0.767,0.710
+MLP|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.6,3,30,60,0.730,0.697,0.767,0.710
+NB|F1|std,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": true}",,0.8,0.6,3,30,60,0.739,0.667,0.830,0.646
+NB|F1|flex,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": true}",,0.8,0.6,3,30,60,0.739,0.667,0.830,0.646
+NB|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": false}",,0.7,0.6,3,30,60,0.734,0.712,0.758,0.649
+NB|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": true}",,0.8,0.6,1,30,60,0.722,0.727,0.716,0.649
+NB|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": false}",0.7,,,3,30,60,0.698,0.667,0.733,0.658
+NB|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""vs"": 0.5, ""uniform"": true}",,0.8,0.6,5,15,30,0.724,0.636,0.840,0.685
+QDA|F1|std,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",0.7,,,3,30,60,0.732,0.621,0.891,0.656
+QDA|F1|flex,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",0.7,,,1,15,60,0.773,0.697,0.868,0.696
+QDA|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",,0.7,0.4,3,30,60,0.732,0.682,0.789,0.656
+QDA|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",0.7,,,1,15,30,0.735,0.758,0.714,0.674
+QDA|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",0.7,,,3,30,60,0.732,0.621,0.891,0.656
+QDA|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""reg"": 0.8}",0.7,,,3,15,30,0.760,0.742,0.778,0.716
+RF|F1|std,tune 8.25.25,test 8.22.25,"{""n"": 200, ""depth"": 10, ""mf"": ""sqrt"", ""leaf"": 3}",0.8,,,3,30,60,0.765,0.667,0.898,0.698
+RF|F1|flex,tune 8.25.25,test 8.22.25,"{""n"": 200, ""depth"": 10, ""mf"": ""sqrt"", ""leaf"": 3}",0.8,,,3,30,60,0.765,0.667,0.898,0.698
+RF|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""n"": 50, ""depth"": null, ""mf"": ""sqrt"", ""leaf"": 1}",,0.8,0.6,3,30,60,0.748,0.742,0.754,0.706
+RF|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""n"": 50, ""depth"": null, ""mf"": ""sqrt"", ""leaf"": 1}",,0.8,0.6,3,30,60,0.748,0.742,0.754,0.706
+RF|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""n"": 50, ""depth"": null, ""mf"": ""sqrt"", ""leaf"": 1}",0.9,,,3,30,60,0.759,0.621,0.976,0.710
+RF|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""n"": 50, ""depth"": null, ""mf"": ""sqrt"", ""leaf"": 1}",0.9,,,3,30,60,0.759,0.621,0.976,0.710
+SVM-LinearFast|F1|std,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": null}",,0.6,0.6,3,30,60,0.660,0.500,0.971,0.431
+SVM-LinearFast|F1|flex,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": null}",,0.6,0.6,1,15,30,0.709,0.682,0.738,0.571
+SVM-LinearFast|RecallFirst|std,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": ""balanced""}",,0.6,0.3,3,30,60,0.625,0.530,0.761,0.431
+SVM-LinearFast|RecallFirst|flex,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": null}",,0.6,0.6,1,15,30,0.709,0.682,0.738,0.571
+SVM-LinearFast|WhiteF1|std,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": null}",,0.6,0.6,3,30,60,0.660,0.500,0.971,0.431
+SVM-LinearFast|WhiteF1|flex,tune 8.25.25,test 8.22.25,"{""C"": 1, ""cw"": null}",,0.6,0.6,1,15,30,0.709,0.682,0.738,0.571
+AdaBoost|F1|std,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,3,30,60,0.672,0.554,0.852,0.681
+AdaBoost|F1|flex,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,1,15,30,0.702,0.711,0.694,0.720
+AdaBoost|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,3,30,60,0.672,0.554,0.852,0.681
+AdaBoost|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,3,15,30,0.687,0.675,0.700,0.700
+AdaBoost|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,3,30,60,0.672,0.554,0.852,0.681
+AdaBoost|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""n"": 50, ""lr"": 0.5}",0.4,,,1,15,30,0.702,0.711,0.694,0.720
+LR|F1|std,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,3,30,60,0.776,0.771,0.780,0.750
+LR|F1|flex,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,1,30,60,0.781,0.795,0.767,0.769
+LR|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,3,30,60,0.776,0.771,0.780,0.750
+LR|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,1,30,60,0.781,0.795,0.767,0.769
+LR|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,3,30,60,0.776,0.771,0.780,0.750
+LR|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""C"": 10, ""cw"": ""balanced""}",0.4,,,1,30,60,0.781,0.795,0.767,0.769
+MLP|F1|std,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.2,3,30,60,0.768,0.699,0.853,0.755
+MLP|F1|flex,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.2,3,30,60,0.768,0.699,0.853,0.755
+MLP|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.5,0.6,3,30,60,0.736,0.771,0.703,0.711
+MLP|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.5,0.6,3,30,60,0.736,0.771,0.703,0.711
+MLP|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.2,3,30,60,0.768,0.699,0.853,0.755
+MLP|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""hidden"": [100], ""act"": ""logistic"", ""alpha"": 0.5}",,0.6,0.2,3,30,60,0.768,0.699,0.853,0.755
+NB|F1|std,tune 8.22.25,test 8.25.25,"{""vs"": 0.01, ""uniform"": true}",,0.9,0.2,3,30,60,0.734,0.831,0.657,0.672
+NB|F1|flex,tune 8.22.25,test 8.25.25,"{""vs"": 0.01, ""uniform"": true}",,0.9,0.2,3,15,90,0.747,0.711,0.787,0.673
+NB|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""vs"": 0.5, ""uniform"": false}",0.9,,,3,30,60,0.676,0.566,0.839,0.653
+NB|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""vs"": 0.01, ""uniform"": true}",,0.9,0.2,5,30,60,0.714,0.723,0.706,0.655
+NB|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""vs"": 1e-09, ""uniform"": true}",,0.9,0.2,3,30,60,0.731,0.819,0.660,0.672
+NB|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""vs"": 0.01, ""uniform"": true}",,0.9,0.2,3,15,90,0.747,0.711,0.787,0.673
+QDA|F1|std,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.7,0.2,3,30,60,0.779,0.807,0.753,0.752
+QDA|F1|flex,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.7,0.2,3,15,90,0.782,0.735,0.836,0.752
+QDA|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.7,0.2,3,30,60,0.779,0.807,0.753,0.752
+QDA|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.7,0.2,1,15,60,0.773,0.819,0.731,0.754
+QDA|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.7,0.2,3,30,60,0.779,0.807,0.753,0.752
+QDA|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""reg"": 0.01}",,0.8,0.2,1,15,60,0.774,0.783,0.765,0.761
+RF|F1|std,tune 8.22.25,test 8.25.25,"{""n"": 200, ""depth"": 5, ""mf"": 1, ""leaf"": 3}",,0.6,0.6,3,30,60,0.752,0.675,0.848,0.707
+RF|F1|flex,tune 8.22.25,test 8.25.25,"{""n"": 200, ""depth"": 5, ""mf"": 1, ""leaf"": 3}",,0.6,0.6,3,30,60,0.752,0.675,0.848,0.707
+RF|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""n"": 50, ""depth"": 10, ""mf"": 1, ""leaf"": 3}",,0.6,0.6,3,30,60,0.739,0.699,0.784,0.698
+RF|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""n"": 200, ""depth"": 5, ""mf"": 1, ""leaf"": 3}",,0.7,0.6,3,30,30,0.743,0.747,0.738,0.701
+RF|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""n"": 200, ""depth"": 5, ""mf"": ""sqrt"", ""leaf"": 3}",,0.6,0.6,3,30,60,0.740,0.651,0.857,0.729
+RF|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""n"": 200, ""depth"": 5, ""mf"": ""sqrt"", ""leaf"": 3}",,0.6,0.6,3,30,60,0.740,0.651,0.857,0.729
+SVM-LinearFast|F1|std,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",,0.5,0.6,3,30,60,0.733,0.711,0.756,0.708
+SVM-LinearFast|F1|flex,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",,0.6,0.6,1,15,60,0.753,0.663,0.873,0.735
+SVM-LinearFast|RecallFirst|std,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",,0.5,0.4,3,30,60,0.732,0.723,0.741,0.708
+SVM-LinearFast|RecallFirst|flex,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",,0.5,0.6,1,15,60,0.734,0.747,0.721,0.711
+SVM-LinearFast|WhiteF1|std,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",0.6,,,3,30,60,0.704,0.602,0.847,0.735
+SVM-LinearFast|WhiteF1|flex,tune 8.22.25,test 8.25.25,"{""C"": 0.1, ""cw"": null}",,0.6,0.6,1,15,60,0.753,0.663,0.873,0.735
+YOLO|WhiteF1|tuned,tune 8.25.25,test 8.22.25,size 448,conf 0.20,tune white F1 0.873
+YOLO|RecallFirst|tuned,tune 8.25.25,test 8.22.25,size 512,conf 0.07,tune white F1 0.872
+AdaBoost+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.719
+AdaBoost+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.736
+LR+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.842
+LR+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.857
+MLP+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.820
+MLP+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.871
+NB+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.833
+NB+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.833
+QDA+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.841
+QDA+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.846
+RF+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.859
+RF+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.859
+SVM-LinearFast+YOLO|F1|std,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.878
+SVM-LinearFast+YOLO|F1|flex,tune 8.25.25,test 8.22.25,YOLO size 448,C 0.10 M 15,tune all F1 0.783
+YOLO|WhiteF1|tuned,tune 8.22.25,test 8.25.25,size 736,conf 0.02,tune white F1 0.778
+YOLO|RecallFirst|tuned,tune 8.22.25,test 8.25.25,size 736,conf 0.01,tune white F1 0.735
+AdaBoost+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.25 M 15,tune all F1 0.738
+AdaBoost+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.35 M 25,tune all F1 0.721
+LR+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.809
+LR+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.800
+MLP+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.805
+MLP+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.805
+NB+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.743
+NB+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.793
+QDA+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.798
+QDA+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.25 M 15,tune all F1 0.805
+RF+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.800
+RF+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.800
+SVM-LinearFast+YOLO|F1|std,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.769
+SVM-LinearFast+YOLO|F1|flex,tune 8.22.25,test 8.25.25,YOLO size 736,C 0.10 M 15,tune all F1 0.795

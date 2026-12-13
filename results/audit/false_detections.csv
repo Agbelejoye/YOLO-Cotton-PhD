@@ -1,0 +1,87 @@
+tiles,date,tile,said,x,y,what,R,G,B
+old,8.22.25,tile_07_S1039941,white,216,35,not a flower,252,253,215
+old,8.22.25,tile_07_S1039941,white,282,384,not a flower,236,242,187
+old,8.22.25,tile_07_S1039941,white,298,409,second piece of a real flower,227,221,177
+old,8.22.25,tile_07_S1039941,white,342,478,second piece of a real flower,231,226,159
+old,8.22.25,tile_09_S1039746,pink,174,134,not a flower,122,87,62
+old,8.22.25,tile_11_S1039881,white,682,37,not a flower,231,232,193
+old,8.22.25,tile_11_S1039881,white,465,474,wrong colour of a real flower,244,245,171
+old,8.22.25,tile_11_S1039881,pink,62,510,not a flower,158,130,117
+old,8.22.25,tile_13_S1039644,white,163,221,not a flower,240,239,176
+old,8.22.25,tile_18_S1039614,pink,656,199,not a flower,153,120,109
+old,8.22.25,tile_20_S1039875,pink,660,108,not a flower,127,100,86
+old,8.22.25,tile_20_S1039875,white,698,168,not a flower,244,247,199
+old,8.22.25,tile_20_S1039875,pink,188,201,not a flower,132,107,74
+old,8.22.25,tile_20_S1039875,white,449,310,not a flower,231,228,183
+old,8.22.25,tile_20_S1039875,white,463,327,not a flower,236,237,193
+old,8.22.25,tile_20_S1039875,white,387,364,not a flower,233,232,172
+old,8.25.25,tile_02_S1040641,pink,869,443,not a flower,91,65,45
+old,8.25.25,tile_03_S1041067,pink,868,307,not a flower,137,116,98
+old,8.25.25,tile_03_S1041067,pink,563,519,not a flower,95,71,51
+old,8.25.25,tile_05_S1040932,pink,877,178,not a flower,101,73,57
+old,8.25.25,tile_10_S1041106,pink,492,334,not a flower,145,120,108
+old,8.25.25,tile_10_S1041106,pink,781,481,not a flower,98,72,55
+old,8.25.25,tile_10_S1041106,pink,204,505,not a flower,105,67,63
+old,8.25.25,tile_10_S1041106,pink,629,569,not a flower,124,98,82
+old,8.25.25,tile_13_S1040983,pink,470,145,second piece of a real flower,147,117,83
+old,8.25.25,tile_13_S1040983,pink,604,232,not a flower,99,72,48
+old,8.25.25,tile_13_S1040983,pink,653,273,not a flower,133,104,79
+old,8.25.25,tile_13_S1040983,pink,32,286,wrong colour of a real flower,156,128,115
+old,8.25.25,tile_17_S1040623,pink,430,126,not a flower,88,59,42
+new,8.19.25,tile_01_S1038693,white,171,133,not a flower,204,211,182
+new,8.19.25,tile_01_S1038693,white,251,552,not a flower,186,195,168
+new,8.19.25,tile_03_S1038546,white,362,145,not a flower,168,179,137
+new,8.19.25,tile_03_S1038546,white,408,198,not a flower,164,171,125
+new,8.19.25,tile_03_S1038546,white,305,404,not a flower,173,172,124
+new,8.19.25,tile_03_S1038546,white,708,460,not a flower,169,177,114
+new,8.19.25,tile_03_S1038546,white,585,506,not a flower,189,193,135
+new,8.19.25,tile_05_S1038960,pink,633,367,not a flower,131,102,94
+new,8.19.25,tile_07_S1038969,pink,315,194,not a flower,126,105,92
+new,8.19.25,tile_08_S1038651,white,14,236,not a flower,197,205,159
+new,8.19.25,tile_08_S1038651,white,854,599,not a flower,163,171,150
+new,8.19.25,tile_10_S1038519,white,446,183,not a flower,176,179,114
+new,8.19.25,tile_10_S1038519,white,739,300,not a flower,155,157,114
+new,8.19.25,tile_10_S1038519,white,224,369,not a flower,206,216,114
+new,8.19.25,tile_10_S1038519,white,740,445,not a flower,179,189,126
+new,8.19.25,tile_10_S1038519,white,539,492,not a flower,150,153,107
+new,8.19.25,tile_10_S1038519,white,178,509,not a flower,179,186,113
+new,8.19.25,tile_10_S1038519,white,420,518,not a flower,172,172,118
+new,8.19.25,tile_11_S1038750,white,648,513,not a flower,205,211,192
+new,8.19.25,tile_14_S1038642,pink,894,284,not a flower,157,126,118
+new,8.19.25,tile_15_S1038918,white,356,152,not a flower,187,191,129
+new,8.19.25,tile_16_S1038726,white,563,595,not a flower,197,208,193
+new,8.19.25,tile_17_S1038840,white,489,15,not a flower,158,163,126
+new,8.19.25,tile_17_S1038840,white,335,195,not a flower,173,178,111
+new,8.19.25,tile_17_S1038840,white,329,300,not a flower,176,178,129
+new,8.19.25,tile_19_S1038924,white,303,7,not a flower,187,201,180
+new,8.19.25,tile_19_S1038924,pink,253,156,not a flower,185,151,151
+new,8.22.25,tile_02_S1039734,pink,309,22,not a flower,191,155,147
+new,8.22.25,tile_02_S1039734,white,92,30,second piece of a real flower,247,246,198
+new,8.22.25,tile_02_S1039734,white,671,91,not a flower,248,249,219
+new,8.22.25,tile_02_S1039734,white,206,365,second piece of a real flower,245,244,221
+new,8.22.25,tile_02_S1039734,white,384,370,not a flower,244,243,189
+new,8.22.25,tile_02_S1039734,white,230,502,not a flower,225,222,174
+new,8.22.25,tile_03_S1039500,pink,356,218,not a flower,153,126,98
+new,8.22.25,tile_07_S1039851,pink,782,66,not a flower,199,138,134
+new,8.22.25,tile_07_S1039851,pink,146,146,not a flower,149,117,97
+new,8.22.25,tile_07_S1039851,white,732,596,not a flower,252,252,236
+new,8.22.25,tile_13_S1039608,pink,590,33,not a flower,182,154,130
+new,8.22.25,tile_15_S1039338,white,290,6,not a flower,247,244,174
+new,8.25.25,tile_01_S1041283,white,642,189,not a flower,198,205,181
+new,8.25.25,tile_01_S1041283,pink,786,229,not a flower,131,100,92
+new,8.25.25,tile_01_S1041283,white,691,266,not a flower,253,253,226
+new,8.25.25,tile_01_S1041283,pink,690,333,not a flower,155,125,119
+new,8.25.25,tile_03_S1040671,pink,529,554,not a flower,97,74,41
+new,8.25.25,tile_04_S1040608,pink,624,51,not a flower,63,34,37
+new,8.25.25,tile_04_S1040608,pink,805,196,not a flower,84,57,38
+new,8.25.25,tile_04_S1040608,pink,308,484,not a flower,181,155,153
+new,8.25.25,tile_04_S1040608,pink,439,517,not a flower,56,36,24
+new,8.25.25,tile_08_S1041166,pink,434,527,not a flower,167,133,140
+new,8.25.25,tile_11_S1041160,pink,406,89,not a flower,139,116,86
+new,8.25.25,tile_11_S1041160,pink,756,101,not a flower,118,96,70
+new,8.25.25,tile_11_S1041160,pink,764,125,not a flower,137,107,95
+new,8.25.25,tile_11_S1041160,pink,195,292,not a flower,114,74,53
+new,8.25.25,tile_11_S1041160,pink,122,299,not a flower,127,94,86
+new,8.25.25,tile_13_S1041277,pink,666,110,not a flower,91,43,49
+new,8.25.25,tile_15_S1040827,pink,368,350,not a flower,102,74,48
+new,8.25.25,tile_15_S1040827,pink,671,404,not a flower,115,91,83

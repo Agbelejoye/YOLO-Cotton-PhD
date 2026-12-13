@@ -1,0 +1,30 @@
+# --- never commit: environment, big data, model weights, images ---
+.venv/
+baselines/
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+*.pt
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.zip
+*.tar
+*.npy
+*.npz
+*.log
+
+# --- results: keep only the small summary files one folder down (results/<topic>/*.csv|txt|json|md) ---
+results/**
+!results/*/
+!results/*/*.csv
+!results/*/*.txt
+!results/*/*.json
+!results/*/*.md
+# Colab outputs of the 2-class YOLO (small, needed to re-score)
+!results/yolo2/colab/
+!results/yolo2/colab/*.csv
+!results/yolo2/colab/*.json

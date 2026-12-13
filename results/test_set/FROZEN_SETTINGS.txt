@@ -1,0 +1,15 @@
+Frozen 2026-11-11, BEFORE the new tiles (new_8.19.25, new_8.22.25, new_8.25.25) were marked.
+Every method is scored ONCE on the new tiles with exactly these settings. No changes after seeing results.
+
+1. Ours (current): logistic regression C=1, class pink/white AND P(pink)+P(white) >= 0.6, cleanup as in USER_PARS.py
+2. Hybrid: ours + YOLOv8m boxes at imgsz 512, conf >= 0.25, not within 15 px of one of ours
+3. YOLOv8m, their exact settings: imgsz 1377 (1376), conf 0.5
+4. YOLOv8m, Nov 1 setting: imgsz 512, conf 0.10
+5. Tuned classifiers: the setting each one chose most often in 26b_tile_cv.py (results/tuning/cv_settings.csv, aim F1)
+     MLP   hidden [100], logistic, alpha 0.5; P(white)>=0.6 or P(pink)>=0.6
+     RF    50 trees, no depth limit, max_features sqrt, leaf 1; P(pink)+P(white) >= 0.8
+     SVM-LinearFast  C=1; P(white)>=0.6 or P(pink)>=0.6
+     NB    var_smoothing 0.5, equal priors; P(white)>=0.9 or P(pink)>=0.6
+     QDA   reg 0.5; P(white)>=0.9 or P(pink)>=0.6
+     AdaBoost  200 rounds, learning rate 0.1; P(pink)+P(white) >= 0.4
+Scoring: one-to-one matching within 30 px, as in 08_evaluate.py.

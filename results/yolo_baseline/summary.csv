@@ -1,0 +1,7 @@
+day,image,yolo_whole_conf50,yolo_whole_conf25,yolo_windows_conf50,yolo_windows_conf25,manual_white,manual_pink,ours_white,ours_pink
+day_08-22,S1039581,115,136,5,5,5,4,5,4
+day_08-22,S1039863,125,150,11,14,16,14,14,14
+day_08-22,S1039716,127,158,7,8,11,7,8,7
+day_08-25,S1040917,105,132,8,9,9,6,9,6
+day_08-25,S1041154,76,99,9,10,11,2,11,1
+day_08-25,S1041097,98,129,11,12,15,7,13,7

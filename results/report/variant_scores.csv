@@ -1,0 +1,25 @@
+tiles,group,method,class,real,predicted,TP,FP,FN,recall,precision,F1,F1_lo,F1_hi,s_per_full_image
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,37,46,36,10,1,0.973,0.783,0.867,0.711,0.947,79.1
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,22,24,21,3,1,0.955,0.875,0.913,0.769,1.000,79.1
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,15,22,15,7,0,1.000,0.682,0.811,0.545,0.941,79.1
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,48,48,37,11,11,0.771,0.771,0.771,0.661,0.882,80.7
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,30,33,25,8,5,0.833,0.758,0.794,0.711,0.917,80.7
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,18,15,12,3,6,0.667,0.800,0.727,0.429,0.905,80.7
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,85,94,73,21,12,0.859,0.777,0.816,0.721,0.894,79.9
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,52,57,46,11,6,0.885,0.807,0.844,0.759,0.932,79.9
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,33,37,27,10,6,0.818,0.730,0.771,0.597,0.885,79.9
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,74,96,62,34,12,0.838,0.646,0.729,0.584,0.839,97.1
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,52,76,46,30,6,0.885,0.605,0.719,0.557,0.835,97.1
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,22,20,18,2,4,0.818,0.900,0.857,0.615,0.963,97.1
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),any,159,190,135,55,24,0.849,0.711,0.774,0.686,0.842,85.6
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),white,104,133,92,41,12,0.885,0.692,0.776,0.687,0.852,85.6
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),pink,55,57,45,12,10,0.818,0.789,0.804,0.672,0.891,85.6
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,66,57,51,6,15,0.773,0.895,0.829,0.748,0.902,79.1
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,40,27,27,0,13,0.675,1.000,0.806,0.678,0.897,79.1
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,26,30,23,7,3,0.885,0.767,0.821,0.759,0.919,79.1
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,83,78,64,14,19,0.771,0.821,0.795,0.713,0.867,80.7
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,56,58,45,13,11,0.804,0.776,0.789,0.696,0.881,80.7
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,27,20,19,1,8,0.704,0.950,0.809,0.615,0.944,80.7
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,149,135,115,20,34,0.772,0.852,0.810,0.748,0.860,79.9
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,96,85,72,13,24,0.750,0.847,0.796,0.722,0.859,79.9
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,53,50,42,8,11,0.792,0.840,0.816,0.729,0.897,79.9

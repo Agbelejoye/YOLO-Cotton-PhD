@@ -1,0 +1,8 @@
+Frozen by 32_rule_search.py on the OLD 40 tiles only, BEFORE 33 scores the new tiles.
+Rule: no old day / class may be worse than the current hybrid; then best all-flower F1.
+CHOSEN: {"clf": "LR", "Tp": 0.8, "Tw": 0.6, "small_pink_area": 8, "pink_maxp": 0.0, "min_area": 30, "white_min": 60, "C": 0.15}
+   old-tile F1 all 0.815 | 22 Aug white 0.789 pink 0.809 | 25 Aug white 0.829 pink 0.821
+BEST WITH PLAIN LR: {"clf": "LR", "Tp": 0.8, "Tw": 0.6, "small_pink_area": 8, "pink_maxp": 0.0, "min_area": 30, "white_min": 60, "C": 0.15}
+   old-tile F1 all 0.815 | 22 Aug white 0.789 pink 0.809 | 25 Aug white 0.829 pink 0.821
+current hybrid old-tile F1 all 0.791 | 22 Aug white 0.789 pink 0.792 | 25 Aug white 0.806 pink 0.742
+Note (before scoring new tiles): min_area 20 and 30 gave identical old-tile results; the current 30 is kept (fewest changes).

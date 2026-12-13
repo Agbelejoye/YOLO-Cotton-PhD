@@ -1,0 +1,7 @@
+Chosen on the OLD tiles (YOLO2 out-of-fold predictions) before scoring the test tiles.
+YOLO2 alone (white + pink)               old-tile score 0.848
+LR (pink gate 0.8) + YOLO2 whites        old-tile score 0.818
+YOLO2 whites + LR pinks                  old-tile score 0.820
+YOLO2 + extra LR pinks                   old-tile score 0.844
+LR (pink gate 0.8) + YOLO2 all           old-tile score 0.838
+CHOSEN: YOLO2 alone (white + pink)

@@ -1,0 +1,25 @@
+tiles,group,method,class,diff_vs_current_hybrid,lo,hi
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.085,+0.034,+0.141
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+test,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.159,+0.061,+0.242
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.016,-0.031,+0.055
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+test,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.042,-0.115,+0.190
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.047,+0.010,+0.085
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+test,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.105,+0.010,+0.195
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.005,-0.018,+0.021
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+test,19 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,-0.012,-0.170,+0.070
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.026,+0.005,+0.048
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+test,All 3 days,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.063,-0.008,+0.133
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.039,+0.013,+0.067
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+dev,25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.079,+0.030,+0.140
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.005,-0.028,+0.034
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+dev,22 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.016,-0.107,+0.113
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),any,+0.019,-0.004,+0.040
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),white,+0.000,+0.000,+0.000
+dev,22 + 25 Aug,Pink gate 0.8 + YOLO 0.25 (variant),pink,+0.050,-0.014,+0.103

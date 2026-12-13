@@ -1,0 +1,6 @@
+classifier,white_found,pink_found,train_s,classify_s_per_Mpx,pipeline_s_per_tile
+MLP-0.6,23,38,0.8381,3.303,1.880
+RF-0.6,103,36,0.0723,2.538,1.462
+KNN-0.6,175,37,0.0038,43.514,23.603
+NB-0.6,246,29,0.0020,0.897,0.607
+SVC-Linear-0.6,29,37,0.0110,7.956,4.385
