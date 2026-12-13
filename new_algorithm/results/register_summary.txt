@@ -1,0 +1,10 @@
+03_register_views.py, 13 Dec 2026 (89 marked tiles, 1321 tile x other-photo pairs tried)
+tile set      tiles | registered other photos per tile (median, min-max) | tiles with >=2 | held-out error | canopy shift left after ground alignment (median, 90%)
+8.25.25        20   | 10.5 (2-26)  | 20 | 2.7 px | 4 px, 29 px
+new_8.25.25    15   | 11.0 (2-16)  | 15 | 2.6 px | 3 px, 23 px
+8.22.25        20   |  5.0 (0-11)  | 17 | 1.8 px | 6 px, 23 px
+new_8.22.25    15   |  2.0 (0-11)  |  8 | 1.8 px | 9 px, 52 px
+new_8.19.25    19   |  5.0 (0-13)  | 17 | 2.8 px | 8 px, 30 px
+=> 77 of 89 tiles have at least 2 registered repeat views. Ground alignment is accurate (~2-3 px); the canopy (flowers)
+   is usually within ~10 px but 1 view in 10 is 23-52 px off (parallax) -> flower matching must search along the parallax direction.
+   22 Aug (hazy) registers worst.

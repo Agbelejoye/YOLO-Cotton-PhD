@@ -84,7 +84,7 @@ def register(S_full, S_small, tile, N_path):
     pA, pB = match(S_small, N_small)
     if pA is None: return None
     Hc, inl = cv2.findHomography(pA, pB, cv2.RANSAC, 3.0)
-    if Hc is None or inl.sum() < 20: return None
+    if Hc is None or inl is None or inl.sum() < 20: return None
     sc = np.diag([8.0, 8.0, 1.0]); Hc = sc @ Hc @ np.linalg.inv(sc)          # coarse homography at full size
     ax0, ay0 = max(0, x0 - MARGIN), max(0, y0 - MARGIN)
     A = S_full[ay0:y0 + h + MARGIN, ax0:x0 + w + MARGIN]
@@ -99,7 +99,7 @@ def register(S_full, S_small, tile, N_path):
                           np.float32([ax0, ay0]), np.float32([bx0, by0]), Hc)   # full-photo coordinates
     if pA is None: return None
     H, inl = cv2.findHomography(pA, pB, cv2.RANSAC, 5.0)
-    if H is None: return None
+    if H is None or inl is None or inl.sum() < 4: return None
     inl = inl.ravel().astype(bool)
     err = np.linalg.norm(cv2.perspectiveTransform(pA[inl][None], H)[0] - pB[inl], axis=1)
     T = np.array([[1, 0, x0], [0, 1, y0], [0, 0, 1.0]]); Ht = H @ T          # tile pixel -> photo N pixel
@@ -129,7 +129,11 @@ def register(S_full, S_small, tile, N_path):
                 heldout_err=heldout_error(pA, pB, 5.0), inside=float((inside > 0).mean()))
 
 only = sys.argv[1:]
-rows = []
+rows, done = [], set()
+VCSV = os.path.join(OUT, "views.csv")
+if not only and os.path.exists(VCSV):                    # resume: keep tiles already finished
+    for l in open(VCSV).read().splitlines()[1:]:
+        x = l.split(","); rows.append(x); done.add((x[0], x[1]))
 for date, ts in TILESETS:
     if only and only[0] != date: continue
     src = os.path.join(FIELD, date, "raw", "rgb")
@@ -143,7 +147,7 @@ for date, ts in TILESETS:
     for r in csv.DictReader(open(os.path.join(WORK, "results", "test_set", ts, "tiles.csv"))):
         if only and len(only) > 1 and r["tile"] != only[1]: continue
         S = r["image"]
-        if S not in E: continue
+        if S not in E or (ts, r["tile"]) in done: continue
         tile = (int(r["x0"]), int(r["y0"]), int(r["width"]), int(r["height"]))
         e, n, _, t0 = E[S]
         nb = [f for f in E if f != S and np.hypot(E[f][0] - e, E[f][1] - n) < 0.864 * E[f][2]]
