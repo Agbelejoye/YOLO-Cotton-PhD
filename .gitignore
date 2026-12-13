@@ -28,3 +28,7 @@ results/**
 !results/yolo2/colab/
 !results/yolo2/colab/*.csv
 !results/yolo2/colab/*.json
+
+# papers are downloaded copies (copyright) - links are in new_algorithm/papers/DOWNLOAD_LINKS.md
+*.pdf
+*.bak
