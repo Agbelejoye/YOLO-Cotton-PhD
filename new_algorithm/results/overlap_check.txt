@@ -1,0 +1,13 @@
+7.29.25    1338 photos, median altitude   9.2 m | other photos showing each photo centre: sure median 20 (min 3), probably median 35
+7.31.25    1439 photos, median altitude   9.5 m | other photos showing each photo centre: sure median 49 (min 12), probably median 85
+8.11.25    1078 photos, median altitude   9.6 m | other photos showing each photo centre: sure median 41 (min 10), probably median 67
+8.14.2025  1019 photos, median altitude   9.1 m | other photos showing each photo centre: sure median 38 (min 13), probably median 64
+8.19.25     233 photos, median altitude   9.4 m | other photos showing each photo centre: sure median 7 (min 3), probably median 11
+8.22.25     280 photos, median altitude   9.3 m | other photos showing each photo centre: sure median 7 (min 3), probably median 12
+8.25.25     324 photos, median altitude  10.1 m | other photos showing each photo centre: sure median 14 (min 3), probably median 22
+8.6.25      828 photos, median altitude  10.0 m | other photos showing each photo centre: sure median 43 (min 14), probably median 70
+8.8.25      241 photos, median altitude  10.4 m | other photos showing each photo centre: sure median 10 (min 3), probably median 17
+9.17.25     658 photos, median altitude  16.8 m | other photos showing each photo centre: sure median 4 (min 1), probably median 8
+
+MARKED TILES: 89 tiles. Other photos that surely show the same spot: median 9, min 4, max 21; tiles with >=2 others: 89
+                 probably show it: median 12, min 7, max 32
