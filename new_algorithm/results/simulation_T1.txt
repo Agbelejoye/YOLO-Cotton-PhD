@@ -1,0 +1,22 @@
+PART 1. Theorem T1: one photo cannot tell the count; several photos can
+  world A: lam 6, p 0.80, lam*p 4.8 | one-photo count mean 5.32 var 5.55 | 3 photos: N per tile estimated 5.98 (true 5.98)
+  world B: lam 8, p 0.60, lam*p 4.8 | one-photo count mean 5.32 var 5.18 | 3 photos: N per tile estimated 8.08 (true 8.06)
+  one-photo counts A vs B: KS test p-value 0.61  (same distribution -> cannot be told apart)
+
+PART 2. Field like ours: N = 158, p = logistic(0.98 -0.69*baseline + u), real photo patterns, 500 repeats
+  flower-to-flower spread sigma_u = 0.0
+    1 YOLO2 one photo (true+false)   mean  142.0  bias  -10.1%  RMSE  17.6
+    2 seen in >=1 photo (Xu)         mean  147.0  bias   -7.0%  RMSE  11.4
+    3 capture-recapture (ours)       mean  158.2  bias   +0.1%  RMSE   4.2
+    95% interval of ours contains the truth in 92% of repeats
+  flower-to-flower spread sigma_u = 1.0  (some flowers hard to see from every angle)
+    1 YOLO2 one photo (true+false)   mean  136.6  bias  -13.5%  RMSE  22.8
+    2 seen in >=1 photo (Xu)         mean  140.3  bias  -11.2%  RMSE  18.2
+    3 capture-recapture (ours)       mean  150.5  bias   -4.8%  RMSE   9.1
+    95% interval of ours contains the truth in 46% of repeats
+
+Reading: with equal flowers, ours is unbiased with honest intervals. With hidden-from-everywhere flowers (sigma_u 1),
+ours is still far better than 1 and 2 but slightly low and the interval too narrow -> the u_x term and theorem T5 are needed.
+Coverage 92% (not 95%) at sigma_u 0: the interval leaves out the uncertainty in a, b (delta method still to add).
+Caution: logistic(0.98) = 0.73 for the own photo, but YOLO2 really finds 85% there, so estimator 1 is more
+pessimistic here than in reality (on the test tiles its 27 misses and 27 false boxes happened to cancel).
