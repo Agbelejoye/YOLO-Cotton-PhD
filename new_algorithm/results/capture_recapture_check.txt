@@ -1,0 +1,11 @@
+Capture-recapture check on the NEW (unseen) tiles  (06_capture_recapture_check.py)
+group                   truth  YOLO2 own tile seen in >=1 photo  capture-recapture (95% range)
+new_8.25.25                37              34               36           36.1  (35 - 37)   a=1.54 b=-0.58
+new_8.22.25                48              40               43           48.2  (43 - 53)   a=1.40 b=-1.14
+new_8.19.25                73              60               68           71.5  (68 - 75)   a=1.46 b=-1.38
+all new                   158             134              147          159.2  (151 - 167)   a=0.98 b=-0.69
+all new, white            104              86               97          105.7  (99 - 112)   a=1.01 b=-0.70
+all new, pink              54              48               50           53.4  (49 - 58)   a=0.91 b=-0.69
+
+b < 0 on every day: the chance of finding a flower falls as the other camera is further away (view angle).
+LIMITS: association known from the marks (no false detections yet); truth = flowers visible in the tile's own photo.
