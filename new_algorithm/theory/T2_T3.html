@@ -1,0 +1,108 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Theorems T2 and T3</title>
+<script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']]},svg:{fontCache:'global'}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+@page{size:A4;margin:22mm 20mm}
+body{font-family:"Times New Roman",Times,serif;font-size:12pt;line-height:1.45;max-width:170mm;margin:auto;color:#111}
+h1{font-size:17pt;text-align:center;margin-bottom:2pt} .sub{text-align:center;color:#444;margin-bottom:18pt}
+h2{font-size:13pt;margin-top:16pt;border-bottom:1px solid #999}
+.thm{break-inside:avoid;border-left:3px solid #333;padding:4pt 10pt;margin:10pt 0;background:#f6f6f6}
+.proof{margin:8pt 0 8pt 0} .qed{float:right}
+table{border-collapse:collapse;margin:8pt auto;font-size:11pt} td,th{border:1px solid #888;padding:3pt 8pt;text-align:center}
+.small{font-size:10pt;color:#333}
+</style></head><body>
+<h1>Several images identify the count: identifiability (T2) and association error (T3)</h1>
+<div class="sub">Multi-view capture&ndash;recapture for detector counts<br>Ahmed Agbelejoye &middot; draft, 14 December 2026</div>
+
+<h2>1. Set-up</h2>
+<p>As in Theorem T1, objects form a Poisson process with mean number $\Lambda$ in the region $A$. Now $K$ photographs cover $A$.</p>
+<ul>
+<li><b>(A1) Detection.</b> Object $i$ is detected in photograph $k$ independently with probability $p_k\in(0,1)$, the same for all objects. Its <i>capture history</i> is $h_i\in\{0,1\}^K$, with probability $\pi(h)=\prod_k p_k^{h_k}(1-p_k)^{1-h_k}$.</li>
+<li><b>(A2) False boxes.</b> In photograph $k$, false boxes form an independent Poisson process with mean number $M_k$. Each false box forms its own singleton candidate: it is not merged with another box. Theorem T3 bounds the probability that this fails.</li>
+<li><b>(A3) Association.</b> The boxes of one object in different photographs are grouped correctly. Theorem T3 bounds the probability that this fails.</li>
+<li><b>Data.</b> $n_h$, the number of candidates with history $h\neq0$, and optionally the marks (scores) of their boxes. Write $e_k$ for the history detected only in photograph $k$.</li>
+</ul>
+<div class="thm"><b>Lemma.</b> The counts $\{n_h\}_{h\neq 0}$ are independent Poisson variables with means
+$$m_h=\Lambda\,\pi(h)\quad(|h|\ge2),\qquad m_{e_k}=\Lambda\,\pi(e_k)+M_k .$$</div>
+<div class="proof"><b>Proof.</b> Assigning each object its history independently is a colouring of a Poisson process into $2^K$ colours. By the colouring theorem (Kingman, 1993) the coloured processes are independent Poisson with means $\Lambda\pi(h)$. Under (A2) the false boxes of photograph $k$ add an independent Poisson($M_k$) count to the singleton class $e_k$ only. Sums of independent Poisson variables are Poisson. <span class="qed">$\square$</span></div>
+
+<h2>2. Theorem T2 (identifiability)</h2>
+<div class="thm"><b>Theorem T2.</b> Under (A1)&ndash;(A3):<br>
+<b>(a) Two photographs, no scores: not identifiable.</b> If $K=2$ and $M_1,M_2>0$, then $(\Lambda,p_1,p_2,M_1,M_2)$ is not identifiable. There is a continuum of parameter values, with different $\Lambda$, that give the same law of the data.<br>
+<b>(b) Three or more photographs: identifiable without scores.</b> If $K\ge3$, then $(\Lambda,p_1,\dots,p_K,M_1,\dots,M_K)$ is identifiable. Moreover $\Lambda$ and all $p_k$ are determined by the histories with at least two detections alone, where false boxes do not enter.<br>
+<b>(c) Two photographs with scores: identifiable under an anchor condition.</b> Let $K=2$, and let each box carry a mark with density $f_1$ (real) or $f_0$ (false), independently. Suppose $f_0$ is <i>irreducible</i> with respect to $f_1$: $\operatorname{ess\,inf}_s f_0(s)/f_1(s)=0$, that is, there are score values that real boxes produce but false boxes almost never do. Then $(\Lambda,p_1,p_2,M_1,M_2,f_0,f_1)$ is identifiable.</div>
+
+<div class="proof"><b>Proof of (a).</b> By the Lemma the data law is determined by $m_{12}=\Lambda p_1p_2$, $m_{e_1}=\Lambda p_1(1-p_2)+M_1$ and $m_{e_2}=\Lambda p_2(1-p_1)+M_2$. That is three numbers for five parameters. Take $c$ close to $1$ and set $\Lambda'=c\Lambda$, $p_1'=p_1/\sqrt c$, $p_2'=p_2/\sqrt c$, so that $\Lambda'p_1'p_2'=m_{12}$. Then define $M_k'=m_{e_k}-\Lambda'p_k'(1-p_j')$ for $j\ne k$. By continuity, $M_k'>0$ and $p_k'\in(0,1)$ for $c$ close enough to $1$. The two parameter values give the same $m$'s, hence the same law, but $\Lambda'\ne\Lambda$. <span class="qed">$\square$</span></div>
+
+<div class="proof"><b>Proof of (b).</b> Fix $k$ and choose two other photographs $j,l$. Let $h=e_j+e_l$ and $h'=h+e_k$, so $|h|=2$ and $|h'|=3$. Both classes contain no false boxes, so
+$$\frac{m_{h'}}{m_h}=\frac{p_k}{1-p_k}\quad\Longrightarrow\quad p_k=\frac{m_{h'}}{m_h+m_{h'}} .$$
+Doing this for every $k$ identifies all $p_k$. Then $\Lambda=m_h/\pi(h)$ for any $|h|\ge2$, and finally $M_k=m_{e_k}-\Lambda\pi(e_k)$. The means $m_h$ are identified because they are Poisson means. <span class="qed">$\square$</span></div>
+
+<div class="proof"><b>Proof of (c).</b>
+<ol>
+<li>Every candidate seen in both photographs is real, so the marks of the class $h=(1,1)$ have law $f_1\otimes f_1$. This identifies $f_1$.</li>
+<li>The singletons of photograph $k$ form a Poisson process of marks with intensity $R_kf_1(s)+M_kf_0(s)$, where $R_k=\Lambda p_k(1-p_j)$. Its total $T_k=R_k+M_k$ and its normalised mark density $g_k=(R_kf_1+M_kf_0)/T_k$ are identified.</li>
+<li>Then $\operatorname{ess\,inf}_s g_k/f_1=R_k/T_k+(M_k/T_k)\operatorname{ess\,inf}_s f_0/f_1=R_k/T_k$, so $R_k$ and $M_k=T_k-R_k$ are identified. So is $f_0=(T_kg_k-R_kf_1)/M_k$ when $M_k>0$.</li>
+<li>Finally $R_1/m_{12}=(1-p_2)/p_2$ and $R_2/m_{12}=(1-p_1)/p_1$ give $p_1$ and $p_2$, and $\Lambda=m_{12}/(p_1p_2)$. <span class="qed">$\square$</span></li>
+</ol></div>
+
+<p><b>Remarks.</b></p>
+<ol>
+<li>Part (a) is the image version of the warning by Royle &amp; Link (2006) that false positives can make occupancy-type likelihoods non-identifiable.</li>
+<li>Part (b) explains why acoustic capture&ndash;recapture can remove false positives by discarding detections made by a single sensor (Petersma et al., 2024). Here it appears as a theorem: singletons carry the false boxes, and histories with two or more detections carry $\Lambda$ and $p$.</li>
+<li>The irreducibility in (c) is the condition used for mixture proportions by Blanchard, Lee &amp; Scott (2010).</li>
+<li><b>Limits.</b> If $p$ varies from object to object in an unrestricted way, $N$ is not identifiable even without false boxes (Link, 2003). We see this in our data: a model with an extra "hard-to-see real" group cannot be told apart from false boxes, and gave estimates of thousands. That is why we keep $p$ structured, $p_k(x)=\mathrm{logistic}(a+b\cdot\mathrm{baseline}_k)$, and why a small hand-checked sample is used as the anchor. With view-dependent $p_k$, part (b) applies to any three photographs that cover the same objects.</li>
+</ol>
+
+<h2>3. Theorem T3 (association error)</h2>
+<p><b>Set-up.</b></p>
+<ul>
+<li>The tile and photograph $k$ are lined up on the ground by a homography.</li>
+<li>An object at tile position $x$, at height $h$ above the fitted plane, appears in the aligned photograph at $x+\kappa b_k+\varepsilon$. Here:
+  <ul>
+  <li>$b_k$ is the camera-to-camera vector in tile pixels;</li>
+  <li>$\kappa=h/(A_{\rm alt}-h)$;</li>
+  <li>$\varepsilon\sim N(0,\Sigma_k)$, with $\Sigma_k$ having standard deviation $\sigma_a$ along $b_k$ (unequal heights) and $\sigma_p$ across it.</li>
+  </ul></li>
+<li>Write $\|v\|_{\Sigma}=\sqrt{v^\top\Sigma^{-1}v}$.</li>
+<li><b>Matching rule.</b> A box is assigned to the object whose predicted position $x_j+\kappa b_k$ is nearest in $\|\cdot\|_\Sigma$, provided it lies inside the gate $\|\cdot\|_\Sigma<\tau$. False boxes in photograph $k$ are Poisson with density $\mu_k$ per unit area.</li>
+</ul>
+<div class="thm"><b>Theorem T3.</b> For object $i$ detected in photograph $k$, let $\delta_{ij}=\|x_i-x_j\|_{\Sigma_k}$. The probability that its entry in the capture history is wrong (missed by the gate, assigned to another object, or replaced by a false box) satisfies
+$$\epsilon_{ik}\;\le\;e^{-\tau^2/2}\;+\;\tfrac12\sum_{j\ne i}e^{-\delta_{ij}^2/8}\;+\;\mu_k\,\pi\tau^2\sigma_a\sigma_p .$$
+The right-hand side is minimised, over the first and last terms, by
+$$\tau_*^2=2\ln\frac{1}{2\pi\mu_k\sigma_a\sigma_p}.$$
+If an estimator of $\Lambda$ is a differentiable function $\Phi$ of the class means $(m_h)$, as in the proof of T2(b), then the association errors change $\mathbb E[\hat\Lambda]$ by at most $\|\nabla\Phi\|_\infty\sum_{i,k}\epsilon_{ik}$, to first order.</div>
+<div class="proof"><b>Proof.</b>
+<ol>
+<li><i>Gate.</i> $\|\varepsilon\|^2_{\Sigma}\sim\chi^2_2$, so $P(\|\varepsilon\|_\Sigma\ge\tau)=e^{-\tau^2/2}$ exactly.</li>
+<li><i>Confusion with $j$.</i> Whiten: $\eta=\Sigma^{-1/2}\varepsilon\sim N(0,I)$. The box of $i$ is nearer to $j$'s prediction exactly when $\eta$ lies in the half-plane beyond the bisector of the two whitened predictions, which is at distance $\delta_{ij}/2$ from the origin. So the probability is $\bar\Phi(\delta_{ij}/2)\le\frac12e^{-\delta_{ij}^2/8}$ (Chernoff bound for the Gaussian tail). A union bound over $j$ gives the middle term.</li>
+<li><i>False box.</i> The gate has area $\pi\tau^2\sigma_a\sigma_p$, so the number of false boxes in it is Poisson with mean $\mu_k\pi\tau^2\sigma_a\sigma_p$. The probability of at least one is at most this mean.</li>
+<li>A union bound over the three events gives the bound on $\epsilon_{ik}$.</li>
+<li>Setting $\frac{d}{d\tau}\bigl(e^{-\tau^2/2}+\mu_k\pi\tau^2\sigma_a\sigma_p\bigr)=0$ gives $e^{-\tau^2/2}=2\pi\mu_k\sigma_a\sigma_p$, which is $\tau_*$.</li>
+<li>Each wrong entry moves one object between at most two history classes, so $|\mathbb E\hat m_h-m_h|\le\sum_{i,k}\epsilon_{ik}$. A first-order Taylor expansion of $\Phi$ then gives the last claim. <span class="qed">$\square$</span></li>
+</ol></div>
+
+<h2>4. The numbers on our field</h2>
+<p class="small">Scripts <code>10_T3_numbers.py</code> and <code>09_fit_model.py</code>.</p>
+<ul>
+<li><b>Measured spread.</b> From 828 matched boxes: $\sigma_a=14.9$ px along the camera line and $\sigma_p=5.5$ px across it. These come from a gated match, so they are slightly underestimated.</li>
+<li><b>False-box density.</b> 3.8 false boxes per other photograph, so $\mu=7.0\times10^{-6}$ per px².</li>
+<li><b>Optimal gate.</b> $\tau_*=3.35\sigma$, an ellipse of about $100\times37$ px.</li>
+<li><b>Bound.</b> The bound on $\epsilon_{ik}$ has median 0.024, and is below 0.10 for 95% of object&ndash;photograph pairs. Confusion between neighbouring flowers is negligible (median $7\times10^{-13}$), because flowers are far apart. The error is dominated by false boxes inside the gate: exactly the case that T2(b)/(c) and the score model handle.</li>
+</ul>
+
+<table><tr><th>Unseen tiles (158 marked flowers)</th><th>count</th></tr>
+<tr><td>YOLO2, one photograph, thresholded</td><td>158 (27 misses and 27 false boxes cancel)</td></tr>
+<tr><td>All photographs, duplicates removed (Xu 2018 / Schulte 2026 style)</td><td>537</td></tr>
+<tr><td>Our model, no labels</td><td>128</td></tr>
+<tr><td>Our model, anchored by labels on 1/4 of tiles (counted on the other 3/4)</td><td>154</td></tr></table>
+<p class="small">Per tile, the anchored model is not yet more accurate than YOLO2 (mean absolute error 1.04 vs 0.75 flowers). Theorem T3's optimal gate is wider along the camera line than the gate used so far (about ±32 px), which points to the next improvement.</p>
+
+<p class="small"><b>References.</b>
+Blanchard, G., Lee, G., Scott, C. (2010) Semi-supervised novelty detection. <i>JMLR</i> 11:2973&ndash;3009. &middot;
+Kingman, J.F.C. (1993) <i>Poisson Processes</i>. Oxford. &middot;
+Link, W.A. (2003) Nonidentifiability of population size from capture-recapture data with heterogeneous detection probabilities. <i>Biometrics</i> 59(4):1123&ndash;1130. &middot;
+Petersma, F.T. et al. (2024) Accommodating false positives within acoustic spatial capture&ndash;recapture&hellip; <i>JABES</i> 29(3), doi 10.1007/s13253-023-00563-0. &middot;
+Royle, J.A., Link, W.A. (2006) Generalized site occupancy models allowing for false positive and false negative errors. <i>Ecology</i> 87(4):835&ndash;841. &middot;
+Wang, Y., Ye, J., Borchers, D.L. (2024) Towards automated animal density estimation with acoustic spatial capture-recapture. <i>Biometrics</i> 80(3).</p>
+</body></html>

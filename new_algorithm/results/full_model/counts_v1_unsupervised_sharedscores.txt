@@ -1,0 +1,33 @@
+FULL MODEL (no hand marks used in the fit)  -  09_fit_model.py, 14 Dec 2026
+truth = hand-marked flowers of the tile's own photo. A = YOLO2 one photo at cut-offs, B = all photos, duplicates
+removed (Xu/Schulte style), C = ours with 95% bootstrap interval (tiles resampled).
+
+== NEW 25 Aug:  180 candidates, 10 photos-tiles; fitted real p = logistic(2.44 -0.79*baseline), false p = logistic(-2.18 -0.02*baseline)
+   all     truth   37 | A one photo   42 | B all photos dedup  115 | C ours   36.9  (95% 17-56)
+   white   truth   22 | A one photo   24 | B all photos dedup   59 | C ours   20.5  (95% 11-30)
+   pink    truth   15 | A one photo   18 | B all photos dedup   56 | C ours   16.3  (95% 5-31)
+   check vs marks: mean P(real) on marked candidates 0.79, on unmarked 0.05; sum P(real) 36.8, unseen added 0.0
+
+== NEW 22 Aug:  156 candidates, 13 photos-tiles; fitted real p = logistic(1.83 -0.95*baseline), false p = logistic(-3.13 +0.14*baseline)
+   all     truth   48 | A one photo   48 | B all photos dedup  113 | C ours   29.3  (95% 16-51)
+   white   truth   30 | A one photo   31 | B all photos dedup   58 | C ours   13.9  (95% 4-32)
+   pink    truth   18 | A one photo   17 | B all photos dedup   55 | C ours   15.4  (95% 6-27)
+   check vs marks: mean P(real) on marked candidates 0.46, on unmarked 0.06; sum P(real) 28.1, unseen added 1.2
+
+== NEW 19 Aug:  398 candidates, 17 photos-tiles; fitted real p = logistic(1.81 -1.33*baseline), false p = logistic(-3.81 +0.32*baseline)
+   all     truth   73 | A one photo   68 | B all photos dedup  309 | C ours   62.3  (95% 32-98)
+   white   truth   52 | A one photo   48 | B all photos dedup  179 | C ours   42.8  (95% 25-61)
+   pink    truth   21 | A one photo   20 | B all photos dedup  130 | C ours   19.5  (95% 0-39)
+   check vs marks: mean P(real) on marked candidates 0.61, on unmarked 0.05; sum P(real) 61.3, unseen added 1.0
+
+== ALL NEW (unseen):  734 candidates, 40 photos-tiles; fitted real p = logistic(1.86 -0.75*baseline), false p = logistic(-2.75 +0.09*baseline)
+   all     truth  158 | A one photo  158 | B all photos dedup  537 | C ours  103.1  (95% 66-155)
+   white   truth  104 | A one photo  103 | B all photos dedup  296 | C ours   61.3  (95% 41-96)
+   pink    truth   54 | A one photo   55 | B all photos dedup  241 | C ours   41.8  (95% 12-72)
+   check vs marks: mean P(real) on marked candidates 0.51, on unmarked 0.04; sum P(real) 101.7, unseen added 1.4
+
+== OLD (training tiles):  611 candidates, 31 photos-tiles; fitted real p = logistic(1.87 -0.65*baseline), false p = logistic(-2.77 +0.13*baseline)
+   all     truth  149 | A one photo  141 | B all photos dedup  454 | C ours  106.6  (95% 80-153)
+   white   truth   96 | A one photo   92 | B all photos dedup  270 | C ours   74.3  (95% 58-103)
+   pink    truth   53 | A one photo   49 | B all photos dedup  184 | C ours   32.3  (95% 18-58)
+   check vs marks: mean P(real) on marked candidates 0.61, on unmarked 0.03; sum P(real) 106.0, unseen added 0.6

@@ -1,0 +1,7 @@
+(a) K=2, no scores: world 1 Lambda 150 p (0.6, 0.5) M (20, 20)  vs  world 2 Lambda 180 p (0.548, 0.456) M (11.4, 12.8)
+    world 1 means: m12 45.00
+    world 2 means: m12 45.00
+    m_e1, m_e2 equal by construction -> identical data law, counts 150 vs 180 cannot be told apart
+(b) K=3 with false boxes (Lambda 150, p (0.7, 0.5, 0.4), false (30, 40, 40)): per-run estimate median 150.6, mean of p-hat [0.7   0.501 0.401];
+    naive 'every candidate' count: mean 246.7  (false boxes inflate it)
+(c) K=2 with scores (Lambda 150, p (0.6, 0.5), false (40, 40)): estimate median 149.4, mean 152.4

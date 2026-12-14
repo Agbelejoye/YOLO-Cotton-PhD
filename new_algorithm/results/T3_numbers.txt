@@ -1,0 +1,15 @@
+Theorem T3 quantities on our data (10_T3_numbers.py)
+matched boxes used: 828
+sigma_a (along the camera line, robust) = 14.9 px   sigma_p (across) = 5.5 px   (median along 5.9, across 0.5)
+false boxes per other photo: 3.78 at conf>=0.05, 2.52 above cut-off  ->  mu = 6.99e-06 / 4.67e-06 per px^2
+
+-- all boxes (conf >= 0.05): best gate tau* = 3.35 sigma  (ellipse 100 x 37 px)
+   P(outside gate) 0.004 + P(false box in gate) 0.020 + P(confused with a neighbour): median 6.57e-13, 90% 5.55e-03, max 4.06e-01
+   bound on matching error per (flower, photo): median 0.024, 90% 0.029;  share of pairs with bound < 0.10: 95%
+
+-- boxes above cut-off: best gate tau* = 3.47 sigma  (ellipse 104 x 38 px)
+   P(outside gate) 0.002 + P(false box in gate) 0.014 + P(confused with a neighbour): median 6.57e-13, 90% 5.55e-03, max 4.06e-01
+   bound on matching error per (flower, photo): median 0.017, 90% 0.022;  share of pairs with bound < 0.10: 96%
+
+Reading: neighbour confusion is negligible (flowers are far apart). The error is set by the false boxes
+in the gate and by boxes landing outside it -> the scores (f1/f0) and a tighter sigma_a are what matter.

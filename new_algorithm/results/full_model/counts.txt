@@ -1,0 +1,36 @@
+FULL MODEL v2  -  09_fit_model.py, 14 Dec 2026. Truth = hand marks of the tile's own photo (NOT used in run I).
+A = YOLO2 one photo at cut-offs, B = all photos with duplicates removed (Xu/Schulte style), C = ours.
+
+=== UNSEEN tiles: 40 tiles, 734 candidates
+I  UNSUPERVISED  real p = logistic(1.65 -0.75*baseline), false p = logistic(-2.96 +0.14*baseline)
+   day           truth      A      B   C ours
+   new_8.25.25      37     42    115     44.6
+   new_8.22.25      48     48    113     33.4
+   new_8.19.25      73     68    309     50.2
+   all             158    158    537    128.2
+   mean P(real): marked candidates 0.60, unmarked 0.05
+II ANCHORED (labels on 1/4 of tiles, counted on the other 3/4; averaged over folds)
+   day           truth      A   C ours   | white: truth     A  C ours
+   new_8.19.25      73     68     62.1   |           52    48    43.1
+   new_8.22.25      48     48     43.5   |           30    31    25.5
+   new_8.25.25      37     42     48.7   |           22    24    25.7
+   all             158    158    154.2   |          104   103    94.2
+   per-tile mean absolute error: ours 1.04, A (YOLO2 one photo) 0.75
+
+=== OLD (training) tiles: 31 tiles, 611 candidates
+I  UNSUPERVISED  real p = logistic(1.85 -0.67*baseline), false p = logistic(-2.86 +0.15*baseline)
+   day           truth      A      B   C ours
+   8.25.25          66     61    181     55.8
+   8.22.25          83     80    273     58.1
+   all             149    141    454    113.9
+   mean P(real): marked candidates 0.65, unmarked 0.03
+II ANCHORED (labels on 1/4 of tiles, counted on the other 3/4; averaged over folds)
+   day           truth      A   C ours   | white: truth     A  C ours
+   8.22.25          83     80     69.6   |           56    55    53.1
+   8.25.25          66     61     62.9   |           40    37    38.2
+   all             149    141    132.4   |           96    92    91.2
+   per-tile mean absolute error: ours 0.87, A (YOLO2 one photo) 0.32
+
+Reading: B (all photos, duplicates removed) counts 3x too many: every extra photo adds its own false boxes.
+Ours removes that, and the anchor (a few hand-checked candidates) is what makes real vs false identifiable (T2c).
+Not yet better than YOLO2 per tile: next = better matching across photos, false-box rate per photo, R5 labels.

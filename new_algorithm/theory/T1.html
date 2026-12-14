@@ -1,0 +1,68 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Theorem T1</title>
+<script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']]},svg:{fontCache:'global'}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+@page{size:A4;margin:22mm 20mm}
+body{font-family:"Times New Roman",Times,serif;font-size:12pt;line-height:1.45;max-width:170mm;margin:auto;color:#111}
+h1{font-size:17pt;text-align:center;margin-bottom:2pt} .sub{text-align:center;color:#444;margin-bottom:18pt}
+h2{font-size:13pt;margin-top:16pt;border-bottom:1px solid #999}
+.thm{break-inside:avoid;border-left:3px solid #333;padding:4pt 10pt;margin:10pt 0;background:#f6f6f6}
+.proof{margin:8pt 0 8pt 0} .qed{float:right}
+table{border-collapse:collapse;margin:8pt auto;font-size:11pt} td,th{border:1px solid #888;padding:3pt 8pt;text-align:center}
+.small{font-size:10pt;color:#333}
+</style></head><body>
+<h1>A single image cannot identify the number of objects</h1>
+<div class="sub">Theorem T1 &mdash; multi-view capture&ndash;recapture for detector counts<br>Ahmed Agbelejoye &middot; draft, 14 December 2026</div>
+
+<h2>1. Motivation</h2>
+<p>A detector such as YOLO reports, for one photograph, the number of boxes whose score exceeds a cut-off. Two kinds of error enter that number: real objects that are not detected (hidden, faint, shaded) and false boxes. This note shows that, from a single photograph, the true number of objects is not identifiable: two different fields, one with many hard-to-detect objects and one with fewer easy-to-detect objects, produce data with exactly the same probability law. The result holds even if the detector's score distributions and false-box rate are known exactly. It motivates the use of several overlapping photographs.</p>
+
+<h2>2. Set-up</h2>
+<ul>
+<li><b>Field.</b> A bounded region $A\subset\mathbb{R}^2$ of the ground.</li>
+<li><b>Objects.</b> Locations $X=\{x_1,\dots,x_N\}$ form a Poisson point process on $A$ with intensity $\lambda(x)\ge 0$, so $N=N(A)\sim\mathrm{Poisson}(\Lambda)$ with $\Lambda=\int_A\lambda(x)\,dx$.</li>
+<li><b>Detection.</b> In one photograph covering $A$, each object at $x$ is detected independently with probability $p(x)\in(0,1]$.</li>
+<li><b>False boxes.</b> An independent Poisson process on $A$ with intensity $\mu(x)\ge0$.</li>
+<li><b>Marks.</b> Every box carries a mark $s\in S$ (score, class) with density $f_1$ if it is a real object and $f_0$ if it is false, independently of everything else.</li>
+<li><b>Data.</b> $D=\{(y_j,s_j)\}$, the locations and marks of all boxes in the photograph.</li>
+</ul>
+
+<h2>3. Theorem</h2>
+<div class="thm"><b>Theorem T1.</b> (a) $D$ is a Poisson process on $A\times S$ with intensity
+$$\rho(x,s)=\lambda(x)\,p(x)\,f_1(s)+\mu(x)\,f_0(s).$$
+Hence the law of $D$ depends on $(\lambda,p)$ only through the product $\lambda p$.<br>
+(b) Let $c>1$ and suppose $(\lambda,p)$ and $(c\lambda,\,p/c)$ are both admissible. They induce the same law of $D$. Consequently no estimator $T(D)$ is unbiased for $\Lambda$ (or for $N$) under both, and no estimator based on any number of independent single-view plots is consistent for $\Lambda$ &mdash; even when $\mu$, $f_0$ and $f_1$ are known.</div>
+
+<div class="proof"><b>Proof.</b>
+(i) <i>Thinning.</i> Retaining each point of a Poisson process of intensity $\lambda$ independently with probability $p(x)$ yields a Poisson process of intensity $\lambda(x)p(x)$ (colouring theorem; Kingman, 1993, ch. 5).<br>
+(ii) <i>Marking.</i> Attaching to each retained point an independent mark with density $f_1$ yields a Poisson process on $A\times S$ with intensity $\lambda(x)p(x)f_1(s)$ (marking theorem, ibid.). Likewise the false boxes form a Poisson process with intensity $\mu(x)f_0(s)$.<br>
+(iii) <i>Superposition.</i> The two processes are independent, so their union $D$ is Poisson with intensity equal to the sum, $\rho$. Since the law of a Poisson process is determined by its intensity measure, (a) follows.<br>
+(iv) Because $(c\lambda)(p/c)=\lambda p$, the two parameter values give the same $\rho$, hence the same law of $D$. If $T$ were unbiased under both, then $\Lambda=\mathbb{E}_1[T]=\mathbb{E}_2[T]=c\Lambda$, a contradiction since $c>1$ and $\Lambda>0$. With $m$ independent plots each photographed once, the joint law of all data is again identical under both values, so $T_m$ cannot converge in probability to both $\Lambda$ and $c\Lambda$. <span class="qed">$\square$</span></div>
+
+<h2>4. Fixed number of objects</h2>
+<div class="thm"><b>Proposition 1.</b> Let $N\ge1$ be fixed and unknown, $p\in(0,1]$ unknown, and $Y\sim\mathrm{Binomial}(N,p)$ the number of real objects detected. There is no function $g$ with $\mathbb{E}_{N,p}[g(Y)]=N$ for all $N\ge1$ and all $p\in(0,1]$.</div>
+<div class="proof"><b>Proof.</b> $\mathbb{E}_{N,p}[g(Y)]=\sum_{y=0}^N g(y)\binom{N}{y}p^y(1-p)^{N-y}$ is a polynomial in $p$, hence continuous on $[0,1]$. If it equals $N$ on $(0,1]$, letting $p\to0$ gives $g(0)=N$. This cannot hold for $N=1$ and $N=2$ simultaneously. <span class="qed">$\square$</span></div>
+
+<h2>5. Consequence for a thresholded detector count</h2>
+<div class="thm"><b>Corollary.</b> Let $C_\tau$ be the number of boxes with score above $\tau$, $p_i(\tau)$ the probability that object $i$ yields such a box, and $M_\tau=\int_A\mu_\tau$ the expected number of false boxes above $\tau$. Then
+$$\mathbb{E}[C_\tau]-N=-\sum_{i=1}^{N}\bigl(1-p_i(\tau)\bigr)+M_\tau .$$</div>
+<p>The first term (misses) is negative, the second (false boxes) positive. They may cancel by chance &mdash; on our 50 test tiles the YOLO detector had 27 misses and 27 false boxes, so its total was exactly right &mdash; but by Theorem T1 neither term can be estimated from one photograph, so such a cancellation can neither be checked nor relied on.</p>
+
+<h2>6. Contrast: two photographs identify the count</h2>
+<div class="thm"><b>Proposition 2.</b> Let $K=2$ independent photographs with common detection probability $p\in(0,1]$, known association of boxes to objects and no false boxes. Among objects detected at least once, the proportion detected in both is
+$$r=\frac{p^2}{1-(1-p)^2}=\frac{p}{2-p},$$
+which is strictly increasing in $p$. Hence $p=2r/(1+r)$ is identified, and $\hat N=n_{\ge1}/\bigl(1-(1-\hat p)^2\bigr)$.</div>
+<div class="proof"><b>Proof.</b> Each object is detected in both, one, or none of the photographs with probabilities $p^2$, $2p(1-p)$, $(1-p)^2$. Conditioning on detection at least once gives $r$; $\frac{d}{dp}\frac{p}{2-p}=\frac{2}{(2-p)^2}>0$. <span class="qed">$\square$</span></div>
+<p>This is the Lincoln&ndash;Petersen principle; the general estimator used in our work is Huggins' conditional likelihood with view-dependent $p_k$, followed by the Horvitz&ndash;Thompson sum $\hat N=\sum_{i\ \mathrm{seen}}1/\bigl(1-\prod_k(1-\hat p_{ik})\bigr)$.</p>
+
+<h2>7. Numerical check</h2>
+<p class="small">Script <code>new_algorithm/code/07_simulate.py</code>. Worlds A ($\lambda=6,\ p=0.8$) and B ($\lambda=8,\ p=0.6$), false boxes Poisson(0.5) per tile, 2000 tiles each.</p>
+<table><tr><th></th><th>one photo: mean count</th><th>three photos: estimated objects per tile</th><th>true</th></tr>
+<tr><td>World A</td><td>5.32</td><td>5.98</td><td>5.98</td></tr>
+<tr><td>World B</td><td>5.32</td><td>8.08</td><td>8.06</td></tr></table>
+<p class="small">One-photo counts of A and B: Kolmogorov&ndash;Smirnov $p=0.61$ (indistinguishable, as Theorem T1 states). With three photographs the worlds are separated.</p>
+
+<h2>Remarks</h2>
+<p class="small">Theorem T1 is the image-detector analogue of the well-known confounding of abundance and detection in single counts (Royle, 2004). Its role here is to state precisely why no change to the detector's loss, threshold or NMS can repair the count from one image. The main results of the project are the identifiability of the count with several views in the presence of false boxes (T2) and a bound on cross-view association error (T3).</p>
+<p class="small"><b>References.</b> Kingman, J.F.C. (1993) <i>Poisson Processes</i>. Oxford University Press. &middot; Royle, J.A. (2004) N-mixture models for estimating population size from spatially replicated counts. <i>Biometrics</i> 60(1):108&ndash;115. &middot; Huggins, R.M. (1989) On the statistical analysis of capture experiments. <i>Biometrika</i> 76(1):133&ndash;140.</p>
+</body></html>
