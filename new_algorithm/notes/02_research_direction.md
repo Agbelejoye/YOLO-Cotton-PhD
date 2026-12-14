@@ -164,8 +164,8 @@ Together, T2 + T3 + T4 are the core paper, and T1 and T5 frame it. The DM-Count 
 |---|---|---|---|
 | R1 | Literature check for novelty: Google Scholar searches "capture-recapture" + "object detection" + "UAV/drone"; "multi-view counting" + "detection probability"; "spatial capture-recapture" + "imagery" | me (you confirm) | nothing |
 | R2 | **DONE 13 Dec: GO.** (`code/02_overlap_check.py` -> `results/overlap_check.txt`, `overlap_per_tile.csv`). Every one of the 89 marked tiles is also seen in 4-21 other photos of the same flight (median 9 surely, 12 probably). Every flight day has median 4-49 other photos per spot. Was: **Check overlap on the USDA drive (go/no-go).** For one flight day: how many photos cover the same spot, plus the EXIF (GPS, altitude, gimbal angles, time) | me | **you attach the Seagate drive** (read-only, nothing deleted or changed) |
-| R3 | Register neighbouring photos to the ground (GPS + OpenCV feature matching); measure σ_r | me | R2 |
-| R4 | Run YOLO2 on all overlapping photos around our 90 marked tiles | me (Colab or Mac) | R2 |
+| R3 | **DONE 13 Dec**: 77/89 tiles have ≥2 views, ground error 2–3 px (`results/register_summary.txt`). Was: Register neighbouring photos to the ground (GPS + OpenCV feature matching); measure σ_r | me | R2 |
+| R4 | **DONE 14 Dec**: flowers matched along the camera-to-camera parallax line (shift k·b, k≈0.05); found in 85–93% of own tiles but only ~38% of other photos, falling with camera baseline (`results/yolo2_views/summary.txt`). Was: Run YOLO2 on all overlapping photos around our 90 marked tiles | me (Colab or Mac) | R2 |
 | R5 | Mark ~20 ground patches in every photo that covers them (YOLO2 pre-marks, you correct) | **you**, about 2–3 hours | R4 |
 | R6 | Simulation study + derive T1–T3 | me with you; check with Prof. Kim | none |
 | R7 | Fit the model, compare methods 1–3 | me | R5 |

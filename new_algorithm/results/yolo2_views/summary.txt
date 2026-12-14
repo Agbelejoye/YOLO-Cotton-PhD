@@ -1,0 +1,29 @@
+YOLO2 on marked tiles + their registered views  (04_yolo2_views.py, 05_match_flowers.py; 14 Dec 2026)
+Matching along the camera-to-camera (parallax) line: flower at p in tile appears at p + k*b in view; k = h/(A-h).
+k* per view fitted from boxes (conf>=0.25) when >=2 marks line up (35% of views), else tile-set median:
+  8.22.25 0.048, 8.25.25 0.055, new_8.19.25 0.000, new_8.22.25 0.046, new_8.25.25 0.058   (k 0.055 ~ flowers 0.5 m above the fitted ground plane)
+Cut-offs white 0.4, pink 0.6. OLD sets = YOLO2 training tiles (SELF in-sample); NEW sets never used in training.
+
+== OLD 8.25+8.22 (training tiles): 149 marked flowers
+  found in its own tile (SELF) at cut-off:        92.6%
+  found in OTHER photos at cut-off:               38.4%  of 1172 flower-photo pairs
+     by camera baseline: <1000px 57%, 1000-2000 45%, 2000-3000 31%, >3000 35%
+  photos per flower (incl. SELF): median 8, flowers in >=2 photos: 138
+  missed in own tile: 11, of these found in >=1 other photo: 5
+  never found in any photo: 6
+  per-flower capture rate (flowers in >=3 photos) 10/25/50/75/90%: [0.1  0.2  0.4  0.67 0.86]
+  unmatched boxes at cut-off per photo: own tile 0.11, other photos 2.23
+
+== NEW 8.25+8.22+8.19 (unseen): 158 marked flowers
+  found in its own tile (SELF) at cut-off:        84.8%
+  found in OTHER photos at cut-off:               37.7%  of 811 flower-photo pairs
+     by camera baseline: <1000px 61%, 1000-2000 42%, 2000-3000 32%, >3000 31%
+  photos per flower (incl. SELF): median 5, flowers in >=2 photos: 129
+  missed in own tile: 24, of these found in >=1 other photo: 13
+  never found in any photo: 11
+  per-flower capture rate (flowers in >=3 photos) 10/25/50/75/90%: [0.17 0.22 0.4  0.67 0.92]
+  unmatched boxes at cut-off per photo: own tile 0.73, other photos 2.91
+
+Reading: capture probability is far from 1 and falls with the camera baseline (view angle) -> heterogeneous p_k,
+the case the capture-recapture model (notes/02) is built for. False boxes are 4-20x more common in the other photos than in the own tile -> clutter mu_k depends on view.
+Eye checks: results/yolo2_views_check.jpg (25 Aug), yolo2_views_check_819.jpg (19 Aug); not in git.
