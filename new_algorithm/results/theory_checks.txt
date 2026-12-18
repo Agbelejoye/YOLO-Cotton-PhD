@@ -1,0 +1,7 @@
+Cor 3.4: Lambda = 150.000000 (true 150)
+130 0.6 3.35 7e-06 error 0.0105 bound 0.0103 OK
+30 0.6 3.35 7e-06 error 0.1298 bound 0.1673 OK
+30 0.3 2 7e-06 error 0.1056 bound 0.2027 OK
+20 0.9 2 7e-06 error 0.1264 bound 0.1570 OK
+130 0.2 3.35 0.0002 error 0.3533 bound 0.4630 OK
+40 0.5 1.5 0.0001 error 0.1807 bound 0.2090 OK

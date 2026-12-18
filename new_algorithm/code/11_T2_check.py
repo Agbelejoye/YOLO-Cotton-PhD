@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #===================================================
-# 11_T2_check.py  -  numerical check of theorem T2 (new_algorithm/theory/T2_T3_identifiability_and_matching.pdf)
+# 11_T2_check.py  -  numerical check of theorem T2 (new_algorithm/theory/theory.pdf, Theorems 3.3 and 3.7)
 #   RUN:  /usr/bin/python3 new_algorithm/code/11_T2_check.py
 #   (a) K = 2, no scores: two different worlds with the same Poisson means -> same data, different counts
 #   (b) K = 3 with false boxes: p_k = m_h' / (m_h + m_h'), Lambda = m_h / pi(h) from histories with >= 2 detections

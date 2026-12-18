@@ -1,3 +1,5 @@
+> **Superseded 18 Dec 2026 by `../theory/theory.pdf`** (formal statements and proofs). Correction: below it says neither misses nor false boxes can be estimated from one photo. Only the number of misses is shown to be impossible; false boxes may be estimable if the scores separate them.
+
 # Theorem T1: one photo cannot identify the count
 
 Written 14 Dec 2026. The numerical check is `code/07_simulate.py`, with output in `results/simulation_T1.txt`.

@@ -1,0 +1,345 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,enumitem}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\title{Identifiability of object counts from one and from several detector-processed photographs}
+\author{Ahmed Agbelejoye}
+\date{Draft, 18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An object detector applied to a photograph misses some objects and reports some false ones. We study when the expected number of objects can be recovered from its output. We prove that it is not identifiable from one photograph, even if the false-detection process and the score distributions are known. With two photographs it is still not identifiable from detection histories alone, but it becomes identifiable if detection scores are used and satisfy a separation condition. With three or more photographs it is identifiable from detection histories alone. Finally, we bound the probability that a detection history is recorded wrongly when detections are matched between photographs by position.
+\end{abstract}
+
+\section{Preliminaries}
+
+Throughout, $A\subset\mathbb{R}^2$ is a bounded Borel set (the ground region), $\mathbb{P}_\theta$ and $\mathbb{E}_\theta$ denote probability and expectation under the parameter $\theta$, $\mathbf{1}\{\cdot\}$ is an indicator, and $|B|$ is the area of a set $B\subset\mathbb{R}^2$. All functions are assumed measurable.
+
+\begin{definition}[Poisson process]\label{def:poisson}
+Let $(E,\mathcal{E})$ be a measurable space and $\nu$ a finite measure on it with $\nu(E)>0$. A \emph{Poisson process} on $E$ with intensity measure $\nu$ is the random collection $\{Z_1,\dots,Z_N\}$, where $N\sim\mathrm{Poisson}(\nu(E))$ and, given $N=n$, the points $Z_1,\dots,Z_n$ are independent with distribution $\nu/\nu(E)$. If $\nu(E)=0$, the process is empty.
+\end{definition}
+
+For a finite point process $\Phi$ on $E$ and $u:E\to[0,\infty)$, the \emph{Laplace functional} is $L_\Phi(u)=\mathbb{E}\exp\bigl(-\sum_{z\in\Phi}u(z)\bigr)$. It determines the distribution of $\Phi$ \cite{lastpenrose}.
+
+\begin{lemma}\label{lem:laplace}
+A Poisson process $\Phi$ with finite intensity measure $\nu$ satisfies
+\begin{equation}\label{eq:laplace}
+L_\Phi(u)=\exp\Bigl(-\int_E\bigl(1-e^{-u(z)}\bigr)\,\nu(dz)\Bigr)\qquad\text{for all }u\ge 0 .
+\end{equation}
+Consequently, a finite point process satisfying \eqref{eq:laplace} is a Poisson process with intensity measure $\nu$.
+\end{lemma}
+\begin{proof}
+If $\nu(E)=0$ both sides equal $1$. Otherwise, conditioning on $N$ and using independence of the points,
+\begin{equation*}
+L_\Phi(u)=\sum_{n\ge0}e^{-\nu(E)}\frac{\nu(E)^n}{n!}\Bigl(\frac{1}{\nu(E)}\int_E e^{-u}\,d\nu\Bigr)^{n}
+=\exp\Bigl(-\nu(E)+\int_E e^{-u}\,d\nu\Bigr),
+\end{equation*}
+which is \eqref{eq:laplace}. The second statement holds because $L_\Phi$ determines the distribution of $\Phi$.
+\end{proof}
+
+\begin{lemma}[Labelling, superposition, restriction]\label{lem:poisson}
+Let $\Phi$ be a Poisson process on $E$ with finite intensity measure $\nu$.
+\begin{enumerate}
+\item[(i)] Attach to each point $z\in\Phi$, independently of everything else, a random label in a measurable space $F$ with distribution $Q(z,\cdot)$, where $Q$ is a probability kernel. The labelled points form a Poisson process on $E\times F$ with intensity measure $\nu(dz)\,Q(z,d\ell)$.
+\item[(ii)] If $\Phi'$ is a Poisson process on $E$ with finite intensity measure $\nu'$, independent of $\Phi$, then $\Phi\cup\Phi'$ (counted with multiplicity) is a Poisson process with intensity measure $\nu+\nu'$.
+\item[(iii)] If $B_1,\dots,B_r\in\mathcal{E}$ are disjoint, the restrictions $\Phi\cap B_1,\dots,\Phi\cap B_r$ are independent Poisson processes with intensity measures $\nu(\cdot\cap B_j)$. In particular, the numbers of points in $B_1,\dots,B_r$ are independent $\mathrm{Poisson}(\nu(B_j))$ variables.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Let $u\ge0$ on $E\times F$ and set $e^{-\bar u(z)}=\int_F e^{-u(z,\ell)}Q(z,d\ell)$, so that $\bar u\ge0$. Conditioning on $\Phi$ and using independence of the labels, the Laplace functional of the labelled process at $u$ equals $L_\Phi(\bar u)$. By \eqref{eq:laplace},
+\begin{equation*}
+L_\Phi(\bar u)=\exp\Bigl(-\int_E\int_F\bigl(1-e^{-u(z,\ell)}\bigr)\,Q(z,d\ell)\,\nu(dz)\Bigr),
+\end{equation*}
+and Lemma \ref{lem:laplace} gives the claim.
+
+(ii) By independence, $L_{\Phi\cup\Phi'}(u)=L_\Phi(u)L_{\Phi'}(u)=\exp\bigl(-\int(1-e^{-u})\,d(\nu+\nu')\bigr)$. Apply Lemma \ref{lem:laplace}.
+
+(iii) For $u_1,\dots,u_r\ge0$ put $u=\sum_j u_j\mathbf{1}_{B_j}$. Since the $B_j$ are disjoint, \eqref{eq:laplace} gives
+\begin{equation*}
+\mathbb{E}\prod_{j=1}^{r}\exp\Bigl(-\sum_{z\in\Phi\cap B_j}u_j(z)\Bigr)=\prod_{j=1}^{r}\exp\Bigl(-\int_{B_j}(1-e^{-u_j})\,d\nu\Bigr).
+\end{equation*}
+The joint Laplace functional is the product of the marginal ones, which proves independence, and each factor is of the form \eqref{eq:laplace}.
+\end{proof}
+
+\begin{definition}[Identifiability]\label{def:ident}
+Let $\{\mathbb{P}_\theta:\theta\in\Theta\}$ be the family of possible distributions of the data. A function $\psi$ of $\theta$ is \emph{identifiable} on $\Theta$ if, for all $\theta,\theta'\in\Theta$, $\mathbb{P}_\theta=\mathbb{P}_{\theta'}$ implies $\psi(\theta)=\psi(\theta')$.
+\end{definition}
+
+\section{One photograph}
+
+\begin{assumption}[One-photograph model]\label{ass:one}
+\begin{enumerate}
+\item[(i)] The objects form a Poisson process on $A$ with intensity function $\lambda\ge0$ and $0<\Lambda:=\int_A\lambda(x)\,dx<\infty$.
+\item[(ii)] An object at $x$ is detected with probability $p(x)\in(0,1]$, independently of everything else. A detected object produces one box, located at $x$.
+\item[(iii)] False boxes form a Poisson process on $A$ with intensity function $\mu\ge0$, $\int_A\mu(x)\,dx<\infty$, independent of the objects and of their detection.
+\item[(iv)] Each box carries a score in a measurable space $(S,\mathcal{S})$, independently of everything else. The score has density $f_1$ if the box comes from an object and $f_0$ if it is false, with respect to a common $\sigma$-finite measure $ds$.
+\end{enumerate}
+\end{assumption}
+
+The parameter is $\theta=(\lambda,p,\mu,f_0,f_1)$, and $\Theta$ is the set of all $\theta$ satisfying Assumption \ref{ass:one}. The data are $D$, the collection of pairs (location, score) of all boxes; which boxes are false is not observed. The target is $\Lambda(\theta)=\mathbb{E}_\theta N$, where $N$ is the number of objects.
+
+\begin{theorem}[Non-identifiability from one photograph]\label{thm:one}
+Let Assumption \ref{ass:one} hold.
+\begin{enumerate}
+\item[(a)] $D$ is a Poisson process on $A\times S$ with intensity function
+\begin{equation}\label{eq:rho}
+\rho_\theta(x,s)=\lambda(x)\,p(x)\,f_1(s)+\mu(x)\,f_0(s).
+\end{equation}
+\item[(b)] For $\theta=(\lambda,p,\mu,f_0,f_1)\in\Theta$ and $c>1$ let $\theta_c=(c\lambda,\,p/c,\,\mu,f_0,f_1)$. Then $\theta_c\in\Theta$, $\mathbb{P}_{\theta_c}=\mathbb{P}_\theta$ and $\Lambda(\theta_c)=c\,\Lambda(\theta)$.
+\end{enumerate}
+Hence $\Lambda$ is not identifiable on $\Theta$. This remains true if $\mu$, $f_0$ and $f_1$ are known.
+\end{theorem}
+\begin{proof}
+(a) Give each object the label $\ast$ (a symbol not in $S$) if it is not detected, and its score if it is detected. An object at $x$ has label $\ast$ with probability $1-p(x)$, and a label in $ds$ with probability $p(x)f_1(s)\,ds$. By Lemma \ref{lem:poisson}(i) the labelled objects form a Poisson process on $A\times(S\cup\{\ast\})$. By Lemma \ref{lem:poisson}(iii) its restriction to $A\times S$, which is the set of boxes produced by objects, is a Poisson process with intensity $\lambda(x)p(x)f_1(s)$. By Lemma \ref{lem:poisson}(i) the false boxes with their scores form a Poisson process on $A\times S$ with intensity $\mu(x)f_0(s)$. The two processes are independent, so by Lemma \ref{lem:poisson}(ii) their union $D$ is a Poisson process with intensity \eqref{eq:rho}.
+
+(b) Since $c>1$, we have $0<p(x)/c\le1$ and $0<c\Lambda<\infty$, so $\theta_c\in\Theta$. Since $(c\lambda)(p/c)=\lambda p$, equation \eqref{eq:rho} gives $\rho_{\theta_c}=\rho_\theta$. By (a), and because the distribution of a Poisson process is determined by its intensity measure, $\mathbb{P}_{\theta_c}=\mathbb{P}_\theta$. Finally $\Lambda(\theta_c)=\int_A c\lambda(x)\,dx=c\Lambda(\theta)\neq\Lambda(\theta)$.
+
+Thus $\theta$ and $\theta_c$ give the same distribution of the data but different values of $\Lambda$, so $\Lambda$ is not identifiable in the sense of Definition \ref{def:ident}. The parameters $\theta$ and $\theta_c$ share the same $\mu,f_0,f_1$, which gives the last statement.
+\end{proof}
+
+\begin{corollary}\label{cor:noest}
+Under Assumption \ref{ass:one}:
+\begin{enumerate}
+\item[(i)] there is no statistic $T=T(D)$ with $\mathbb{E}_\theta T=\Lambda(\theta)$ for all $\theta\in\Theta$;
+\item[(ii)] if $D_1,D_2,\dots$ are independent copies of $D$, there is no sequence $T_n=T_n(D_1,\dots,D_n)$ with $T_n\to\Lambda(\theta)$ in $\mathbb{P}_\theta$-probability for all $\theta\in\Theta$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+Fix $\theta\in\Theta$ and $c>1$, and let $\theta_c$ be as in Theorem \ref{thm:one}(b).
+
+(i) Since $\mathbb{P}_{\theta_c}=\mathbb{P}_\theta$, we have $\mathbb{E}_{\theta_c}T=\mathbb{E}_\theta T$. Unbiasedness at both parameters would give $c\Lambda(\theta)=\Lambda(\theta)$, which is impossible because $c>1$ and $\Lambda(\theta)>0$.
+
+(ii) The vector $(D_1,\dots,D_n)$ has the same distribution under $\theta$ and $\theta_c$. Let $\varepsilon=(c-1)\Lambda(\theta)/2>0$. The events $\{|T_n-\Lambda(\theta)|<\varepsilon\}$ and $\{|T_n-c\Lambda(\theta)|<\varepsilon\}$ are disjoint, so their $\mathbb{P}_\theta$-probabilities sum to at most $1$. Consistency at $\theta$ and at $\theta_c$ would make both probabilities tend to $1$, a contradiction.
+\end{proof}
+
+The next result shows that the conclusion does not depend on treating the number of objects as random.
+
+\begin{proposition}[Fixed number of objects]\label{prop:fixed}
+Let $Y\sim\mathrm{Binomial}(N,p)$ with $N\in\{1,2,\dots\}$ and $p\in(0,1]$ both unknown. There is no function $g:\{0,1,2,\dots\}\to\mathbb{R}$ such that $\mathbb{E}_{N,p}\,g(Y)=N$ for all $N$ and $p$.
+\end{proposition}
+\begin{proof}
+Suppose such a $g$ exists. For fixed $N$,
+\begin{equation*}
+\mathbb{E}_{N,p}\,g(Y)=\sum_{y=0}^{N}g(y)\binom{N}{y}p^{y}(1-p)^{N-y}
+\end{equation*}
+is a polynomial in $p$, hence continuous on $[0,1]$, and its value at $p=0$ is $g(0)$. It equals $N$ for every $p\in(0,1]$, so letting $p\downarrow0$ gives $g(0)=N$. Taking $N=1$ and $N=2$ gives $1=g(0)=2$, a contradiction.
+\end{proof}
+
+\begin{proposition}[Bias of a thresholded count]\label{prop:bias}
+Let $N$ objects be given. Let $C_\tau$ be the number of boxes with score above $\tau$, let $p_i(\tau)$ be the probability that object $i$ produces such a box, and let $M_\tau$ be the expected number of false boxes with score above $\tau$. Then
+\begin{equation}\label{eq:bias}
+\mathbb{E}\,C_\tau-N=M_\tau-\sum_{i=1}^{N}\bigl(1-p_i(\tau)\bigr).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $I_i$ indicate that object $i$ produces a box with score above $\tau$, and let $F_\tau$ be the number of false boxes with score above $\tau$. Then $C_\tau=\sum_{i=1}^N I_i+F_\tau$. Taking expectations, $\mathbb{E}\,C_\tau=\sum_{i=1}^N p_i(\tau)+M_\tau$. Subtract $N=\sum_{i=1}^N1$.
+\end{proof}
+
+\begin{remark}
+The two terms in \eqref{eq:bias} have opposite signs, so a count can be correct in total while both kinds of error are present. By Theorem \ref{thm:one} the number of missed objects cannot be determined from one photograph.
+\end{remark}
+
+\section{Several photographs}
+
+Let $K\ge2$ photographs show the region $A$. A \emph{history} is a vector $h=(h_1,\dots,h_K)\in\{0,1\}^K$, where $h_k=1$ means "detected in photograph $k$". Write $|h|=\sum_kh_k$, let $e_k$ be the $k$-th unit vector, and let $\mathbf{0}$ be the zero vector. A \emph{candidate} is a group of boxes attributed to one object.
+
+\begin{assumption}[Several-photograph model]\label{ass:many}
+\begin{enumerate}
+\item[(i)] The number of objects is $N\sim\mathrm{Poisson}(\Lambda)$ with $0<\Lambda<\infty$.
+\item[(ii)] Each object is detected in photograph $k$ with probability $p_k\in(0,1)$, independently between photographs and between objects.
+\item[(iii)] The number of false boxes in photograph $k$ is $\mathrm{Poisson}(M_k)$ with $0\le M_k<\infty$, independently between photographs and of the objects and their detection.
+\item[(iv)] The boxes of one object form one candidate, and every false box forms a candidate of its own.
+\end{enumerate}
+\end{assumption}
+
+By (ii) an object has history $h$ with probability
+\begin{equation}\label{eq:pi}
+\pi(h)=\prod_{k=1}^{K}p_k^{h_k}(1-p_k)^{1-h_k}.
+\end{equation}
+The parameter is $\theta=(\Lambda,p_1,\dots,p_K,M_1,\dots,M_K)$. The data are the counts $(n_h)_{h\neq\mathbf{0}}$, where $n_h$ is the number of candidates with history $h$. Objects with history $\mathbf{0}$ are not observed.
+
+\begin{proposition}\label{prop:counts}
+Under Assumption \ref{ass:many} the counts $(n_h)_{h\ne\mathbf{0}}$ are independent, and $n_h\sim\mathrm{Poisson}(m_h)$ with
+\begin{equation}\label{eq:mh}
+m_h=\Lambda\,\pi(h)\ \text{ if }|h|\ge2,\qquad m_{e_k}=\Lambda\,\pi(e_k)+M_k .
+\end{equation}
+Hence the distribution of the data is determined by $(m_h)_{h\neq\mathbf{0}}$, and each $m_h$ is identifiable.
+\end{proposition}
+\begin{proof}
+Label each object with its history. By Lemma \ref{lem:poisson}(i) and (iii), the numbers of objects with each history are independent $\mathrm{Poisson}(\Lambda\pi(h))$ variables. By Assumption \ref{ass:many}(iii)--(iv), the false boxes of photograph $k$ add an independent $\mathrm{Poisson}(M_k)$ variable to the count for $e_k$ and to no other count. Sums of independent Poisson variables are Poisson, which gives \eqref{eq:mh}; independence is preserved because each false-box variable enters one count only. Finally $m_h=\mathbb{E}_\theta n_h$ is a function of the distribution of the data.
+\end{proof}
+
+\begin{theorem}[Identifiability from histories]\label{thm:many}
+Let Assumption \ref{ass:many} hold.
+\begin{enumerate}
+\item[(a)] If $K=2$, then $\Lambda$ is not identifiable. More precisely, for every $\theta$ with $M_1,M_2>0$ and every $c>1$ sufficiently close to $1$ there is a parameter $\theta'$ with $\mathbb{P}_{\theta'}=\mathbb{P}_\theta$ and $\Lambda'=c\Lambda$.
+\item[(b)] If $K\ge3$, then $\theta$ is identifiable. Moreover $\Lambda,p_1,\dots,p_K$ are determined by the means $m_h$ with $|h|\ge2$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(a) For $c>1$ define
+\begin{equation*}
+\Lambda'=c\Lambda,\qquad p_k'=\frac{p_k}{\sqrt c},\qquad M_k'=m_{e_k}-\Lambda'p_k'(1-p_j')\qquad(k=1,2;\ j\neq k).
+\end{equation*}
+Then $p_k'\in(0,1)$. As $c\downarrow1$, $M_k'\to m_{e_k}-\Lambda p_k(1-p_j)=M_k>0$, so $M_k'>0$ for all $c$ sufficiently close to $1$. For such $c$ the parameter $\theta'$ satisfies Assumption \ref{ass:many}. Its means are $m'_{(1,1)}=\Lambda'p_1'p_2'=\Lambda p_1p_2=m_{(1,1)}$ and $m'_{e_k}=\Lambda'p_k'(1-p_j')+M_k'=m_{e_k}$. By Proposition \ref{prop:counts}, $\mathbb{P}_{\theta'}=\mathbb{P}_\theta$, while $\Lambda'=c\Lambda\ne\Lambda$.
+
+(b) By Proposition \ref{prop:counts} the means $m_h$ are identifiable, so it suffices to express $\theta$ as a function of them. Fix $k$. Since $K\ge3$, there are distinct $i,j$, both different from $k$. Let $h=e_i+e_j$ and $h'=e_i+e_j+e_k$. Then $|h|=2$ and $|h'|=3$, so \eqref{eq:mh} gives $m_h=\Lambda\pi(h)>0$ and $m_{h'}=\Lambda\pi(h')>0$. The products $\pi(h)$ and $\pi(h')$ in \eqref{eq:pi} differ only in the factor for photograph $k$. Therefore
+\begin{equation}\label{eq:pk}
+\frac{m_{h'}}{m_h}=\frac{p_k}{1-p_k},\qquad\text{that is}\qquad p_k=\frac{m_{h'}}{m_h+m_{h'}} .
+\end{equation}
+This determines $p_1,\dots,p_K$, hence $\pi$, from means with $|h|\ge2$. Then $\Lambda=m_h/\pi(h)$ for any $h$ with $|h|\ge2$, and finally $M_k=m_{e_k}-\Lambda\pi(e_k)$.
+\end{proof}
+
+\begin{corollary}[Explicit formula and consistency for $K=3$]\label{cor:formula}
+Let Assumption \ref{ass:many} hold with $K=3$ and write $m_{110}$ for $m_{(1,1,0)}$, and so on. Then
+\begin{equation}\label{eq:lambda}
+\Lambda=\frac{(m_{111}+m_{110})(m_{111}+m_{101})(m_{111}+m_{011})}{m_{111}^{2}} .
+\end{equation}
+If $n$ independent copies of the data are observed and $\hat\Lambda_n$ is obtained by replacing each $m_h$ in \eqref{eq:lambda} by the sample mean of $n_h$, then $\hat\Lambda_n\to\Lambda$ almost surely.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:pk}, $p_1=m_{111}/(m_{111}+m_{011})$, $p_2=m_{111}/(m_{111}+m_{101})$ and $p_3=m_{111}/(m_{111}+m_{110})$. Substituting these in $\Lambda=m_{111}/(p_1p_2p_3)$ gives \eqref{eq:lambda}. By the strong law of large numbers the sample means converge almost surely to the $m_h$. Since $m_{111}>0$, the right-hand side of \eqref{eq:lambda} is continuous at the true means, and the claim follows from the continuous mapping theorem.
+\end{proof}
+
+We now show that scores can replace the third photograph.
+
+\begin{assumption}[Scores]\label{ass:scores}
+Each box carries a score, independently of everything else, with density $f_1$ if it comes from an object and $f_0$ if it is false, with respect to a common $\sigma$-finite measure $ds$. The densities do not depend on the photograph. Moreover
+\begin{equation}\label{eq:sep}
+\operatorname*{ess\,inf}_{s:\,f_1(s)>0}\ \frac{f_0(s)}{f_1(s)}=0,
+\end{equation}
+where the essential infimum is with respect to $ds$.
+\end{assumption}
+
+\begin{remark}
+Condition \eqref{eq:sep} says that there are scores at which false boxes are arbitrarily rare relative to true ones. It is equivalent to saying that $f_0$ cannot be written as $f_0=(1-\gamma)q+\gamma f_1$ with $0<\gamma\le1$ and $q$ a probability density. In the terminology of \cite[Definition 4]{blanchard}, $f_0$ is a proper novelty distribution with respect to $f_1$.
+\end{remark}
+
+\begin{theorem}[Two photographs with scores]\label{thm:scores}
+Let Assumptions \ref{ass:many} and \ref{ass:scores} hold with $K=2$, and let the data be the candidates with their histories and scores. Then $\Lambda,p_1,p_2,M_1,M_2$ and $f_1$ are identifiable. If $M_1+M_2>0$, then $f_0$ is identifiable as well.
+\end{theorem}
+\begin{proof}
+\emph{Step 1: $f_1$ and $m_{(1,1)}$.} By Assumption \ref{ass:many}(iv) every candidate with history $(1,1)$ is an object. Its score in photograph $1$ has density $f_1$. Since $m_{(1,1)}=\Lambda p_1p_2>0$, such candidates occur with positive probability, so $f_1$ is identifiable. By Proposition \ref{prop:counts}, $m_{(1,1)}$ is identifiable.
+
+\emph{Step 2: the score intensity of single detections.} Let $j\neq k$ and $R_k=\Lambda p_k(1-p_j)>0$. By Lemma \ref{lem:poisson}, the scores of the candidates with history $e_k$ form a Poisson process on $S$ with intensity
+\begin{equation}\label{eq:gk}
+g_k(s)=R_kf_1(s)+M_kf_0(s).
+\end{equation}
+The expected number of these scores in a set $B$ is $\int_Bg_k(s)\,ds$, so $g_k$ is identifiable (up to $ds$-null sets).
+
+\emph{Step 3: $R_k$ and $M_k$.} Divide \eqref{eq:gk} by $f_1$ on $\{f_1>0\}$ and use \eqref{eq:sep}:
+\begin{equation*}
+\operatorname*{ess\,inf}_{s:\,f_1(s)>0}\frac{g_k(s)}{f_1(s)}=R_k+M_k\operatorname*{ess\,inf}_{s:\,f_1(s)>0}\frac{f_0(s)}{f_1(s)}=R_k .
+\end{equation*}
+The left-hand side depends only on $g_k$ and $f_1$, which are identifiable. Hence $R_k$ is identifiable, and so is $M_k=\int_Sg_k(s)\,ds-R_k$.
+
+\emph{Step 4: $p_1$, $p_2$, $\Lambda$ and $f_0$.} For $j\ne k$,
+\begin{equation*}
+\frac{m_{(1,1)}}{m_{(1,1)}+R_k}=\frac{\Lambda p_kp_j}{\Lambda p_kp_j+\Lambda p_k(1-p_j)}=p_j .
+\end{equation*}
+So $p_1$ and $p_2$ are identifiable, and then $\Lambda=m_{(1,1)}/(p_1p_2)$. If $M_k>0$ for some $k$, then $f_0=(g_k-R_kf_1)/M_k$ by \eqref{eq:gk}.
+\end{proof}
+
+\section{Errors in matching boxes between photographs}
+
+Assumption \ref{ass:many}(iv) requires the boxes of one object to be grouped correctly. We bound the probability of a wrong entry in a history when boxes are matched by position. Consider one photograph, already aligned with a reference frame. Let $\Sigma$ be a positive definite $2\times2$ matrix and write $\|v\|_\Sigma=(v^\top\Sigma^{-1}v)^{1/2}$.
+
+\begin{assumption}[Positions]\label{ass:pos}
+\begin{enumerate}
+\item[(i)] The objects have fixed, distinct reference positions $x_1,\dots,x_N\in\mathbb{R}^2$, and the displacement $d\in\mathbb{R}^2$ between the reference frame and the photograph is known.
+\item[(ii)] Object $i$ is detected with probability $p_i\in[0,1]$. Let $X_i$ be the indicator of detection. If $X_i=1$, its box is at $x_i+d+\varepsilon_i$, where $\varepsilon_i\sim N(0,\Sigma)$.
+\item[(iii)] False boxes form a Poisson process on $\mathbb{R}^2$ whose intensity function is bounded by a constant $\mu<\infty$.
+\item[(iv)] The variables $X_1,\dots,X_N,\varepsilon_1,\dots,\varepsilon_N$ and the false-box process are independent.
+\end{enumerate}
+\end{assumption}
+
+In our application $d=\kappa b$, where $b$ is the vector between the two camera centres and $\kappa$ depends on the height of the flowers. The matrix $\Sigma$ has standard deviation $\sigma_a$ along $b$ and $\sigma_p$ across $b$, so $\sqrt{\det\Sigma}=\sigma_a\sigma_p$.
+
+\begin{definition}[Matching rule]\label{def:rule}
+Let $\tau>0$. A box at $y$ is assigned to object $i$ if $\|y-x_i-d\|_\Sigma<\tau$ and $\|y-x_i-d\|_\Sigma<\|y-x_j-d\|_\Sigma$ for all $j\neq i$. The recorded entry is $\hat X_i=1$ if at least one box is assigned to object $i$, and $\hat X_i=0$ otherwise.
+\end{definition}
+
+\begin{lemma}\label{lem:tail}
+Let $\bar\Phi(t)=\mathbb{P}(Z\ge t)$ for $Z\sim N(0,1)$. Then $\bar\Phi(t)\le\tfrac12e^{-t^2/2}$ for all $t\ge0$.
+\end{lemma}
+\begin{proof}
+Let $g(t)=\tfrac12e^{-t^2/2}-\bar\Phi(t)$. Then $g(0)=0$, $g(t)\to0$ as $t\to\infty$, and $g'(t)=e^{-t^2/2}\bigl(\tfrac1{\sqrt{2\pi}}-\tfrac t2\bigr)$. So $g$ increases on $[0,\sqrt{2/\pi}]$ and decreases afterwards. Hence $g\ge0$ on $[0,\infty)$.
+\end{proof}
+
+\begin{theorem}[Matching error]\label{thm:match}
+Let Assumption \ref{ass:pos} hold, use the rule of Definition \ref{def:rule}, and let $\delta_{ij}=\|x_i-x_j\|_\Sigma$. Then for every $i$,
+\begin{equation}\label{eq:match}
+\mathbb{P}(\hat X_i\neq X_i)\ \le\ p_i\,e^{-\tau^2/2}+(1-p_i)\,\mu\pi\tau^2\sqrt{\det\Sigma}+\frac12\sum_{j\neq i}e^{-\delta_{ij}^2/8} .
+\end{equation}
+\end{theorem}
+\begin{proof}
+For $j\ne i$ let $E_{ij}$ be the event $\|\varepsilon_i\|_\Sigma\ge\|\varepsilon_i-(x_j-x_i)\|_\Sigma$. When object $i$ is detected, this is the event that its box is at least as close to the predicted position of $j$ as to that of $i$.
+
+\emph{Step 1: $\mathbb{P}(E_{ij})\le\frac12e^{-\delta_{ij}^2/8}$.} Put $\eta=\Sigma^{-1/2}\varepsilon_i\sim N(0,I)$ and $v=\Sigma^{-1/2}(x_j-x_i)$, so that $|v|=\delta_{ij}>0$. Then
+\begin{equation*}
+E_{ij}=\bigl\{|\eta|^2\ge|\eta-v|^2\bigr\}=\Bigl\{\frac{\eta^\top v}{|v|}\ge\frac{|v|}{2}\Bigr\}.
+\end{equation*}
+Since $\eta^\top v/|v|\sim N(0,1)$, $\mathbb{P}(E_{ij})=\bar\Phi(\delta_{ij}/2)$. Apply Lemma \ref{lem:tail}.
+
+\emph{Step 2: object $i$ is detected.} If $X_i=1$ and $\hat X_i=0$, then the box of object $i$ was not assigned to $i$. By Definition \ref{def:rule}, $\|\varepsilon_i\|_\Sigma\ge\tau$ or $E_{ij}$ occurs for some $j\ne i$. Since $\|\varepsilon_i\|_\Sigma^2=|\eta|^2$ has the $\chi^2_2$ distribution, $\mathbb{P}(\|\varepsilon_i\|_\Sigma\ge\tau)=e^{-\tau^2/2}$. As $X_i$ is independent of $\varepsilon_i$, the union bound and Step 1 give
+\begin{equation*}
+\mathbb{P}(X_i=1,\hat X_i=0)\le p_i\Bigl(e^{-\tau^2/2}+\tfrac12\sum_{j\ne i}e^{-\delta_{ij}^2/8}\Bigr).
+\end{equation*}
+
+\emph{Step 3: object $i$ is not detected.} If $X_i=0$ and $\hat X_i=1$, then some box not produced by $i$ was assigned to $i$. Either it is a false box in the ellipse $G_i=\{y:\|y-x_i-d\|_\Sigma<\tau\}$, or it is the box of some $j\ne i$ and is closer to the predicted position of $i$ than to that of $j$, so that $E_{ji}$ occurs. The ellipse has area $|G_i|=\pi\tau^2\sqrt{\det\Sigma}$, so the number of false boxes in $G_i$ is Poisson with mean at most $\mu|G_i|$, and the probability that it is positive is at most $1-e^{-\mu|G_i|}\le\mu|G_i|$. By Step 1 and symmetry of $\delta_{ij}$, $\mathbb{P}(E_{ji})\le\frac12e^{-\delta_{ij}^2/8}$. As $X_i$ is independent of $\varepsilon_j$ ($j\neq i$) and of the false boxes,
+\begin{equation*}
+\mathbb{P}(X_i=0,\hat X_i=1)\le(1-p_i)\Bigl(\mu\pi\tau^2\sqrt{\det\Sigma}+\tfrac12\sum_{j\ne i}e^{-\delta_{ij}^2/8}\Bigr).
+\end{equation*}
+
+Adding the two bounds gives \eqref{eq:match}.
+\end{proof}
+
+\begin{corollary}[Choice of the gate]\label{cor:gate}
+Let $0<p_i<1$, $\mu>0$ and $r=2\pi\mu\sqrt{\det\Sigma}\,(1-p_i)/p_i$. If $r<1$, the right-hand side of \eqref{eq:match} is minimised over $\tau>0$ at the unique point given by
+\begin{equation}\label{eq:gate}
+\tau_*^2=2\ln\frac{1}{r}=2\ln\frac{p_i}{2\pi\mu\,(1-p_i)\sqrt{\det\Sigma}} .
+\end{equation}
+\end{corollary}
+\begin{proof}
+With $s=\tau^2$, the part of \eqref{eq:match} that depends on $\tau$ is $\varphi(s)=p_ie^{-s/2}+\beta s$, where $\beta=(1-p_i)\mu\pi\sqrt{\det\Sigma}$. It is strictly convex, and $\varphi'(s)=-\frac{p_i}{2}e^{-s/2}+\beta=0$ exactly when $e^{-s/2}=2\beta/p_i=r$. This has a solution $s>0$ because $r<1$.
+\end{proof}
+
+\begin{corollary}[Effect on the count]\label{cor:effect}
+Let photographs $k=1,\dots,K$ each satisfy Assumption \ref{ass:pos}, and let $\epsilon_{ik}$ be the bound \eqref{eq:match} for object $i$ in photograph $k$. Let $n_h$ and $\hat n_h$ be the numbers of objects whose true and recorded histories equal $h$. Then, for given positions,
+\begin{equation}\label{eq:l1}
+\mathbb{E}\sum_{h}|\hat n_h-n_h|\ \le\ 2\sum_{i=1}^{N}\sum_{k=1}^{K}\epsilon_{ik}.
+\end{equation}
+Let $m_h=\mathbb{E}\,n_h$ and $\hat m_h=\mathbb{E}\,\hat n_h$, and let $\Psi$ be a continuously differentiable function on a convex open set $U$ containing $(m_h)$ and $(\hat m_h)$, with $|\partial\Psi/\partial m_h|\le L$ on $U$ for all $h$. Then $|\Psi(\hat m)-\Psi(m)|\le2L\sum_{i,k}\epsilon_{ik}$.
+\end{corollary}
+\begin{proof}
+An object whose recorded history is correct contributes $0$ to $\sum_h|\hat n_h-n_h|$. An object whose recorded history is wrong is removed from one class and added to another, so it contributes at most $2$. Hence $\sum_h|\hat n_h-n_h|\le2\sum_i\mathbf{1}\{\hat H_i\ne H_i\}\le2\sum_{i,k}\mathbf{1}\{\hat X_{ik}\neq X_{ik}\}$. Taking expectations and using Theorem \ref{thm:match} gives \eqref{eq:l1}. By the mean value theorem on the segment from $m$ to $\hat m$, $|\Psi(\hat m)-\Psi(m)|\le L\sum_h|\hat m_h-m_h|\le L\,\mathbb{E}\sum_h|\hat n_h-n_h|$, and \eqref{eq:l1} completes the proof.
+\end{proof}
+
+\begin{remark}
+Corollary \ref{cor:effect} concerns the histories recorded for the objects. Boxes that are assigned to no object may form additional candidates, and their effect is not covered by the bound.
+\end{remark}
+
+\section{Scope of the assumptions}
+
+The theorems are statements about the models above. Three assumptions are not satisfied exactly by the cotton data, and they mark what remains to be proved.
+
+\begin{enumerate}
+\item[(1)] \emph{False boxes occur once.} Assumption \ref{ass:many}(iv) excludes a false box that reappears at the same place in another photograph. On the 40 unseen tiles, 116 of the 576 candidates without a hand mark were found in two or more photographs. Some may be flowers hidden in the reference photograph or grouping errors, but others are probably recurring false boxes. Theorem \ref{thm:many}(b) therefore cannot yet be applied to these data as it stands.
+\item[(2)] \emph{Equal detection probabilities.} Assumption \ref{ass:many}(ii) gives all objects the same $p_k$. If detection probabilities vary between objects without restriction, the population size is in general not identifiable, even without false detections \cite{link}.
+\item[(3)] \emph{Known reference positions.} Assumption \ref{ass:pos}(i) takes the positions and the displacement as known. In practice both are estimated.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{blanchard} G. Blanchard, G. Lee and C. Scott. Semi-supervised novelty detection. \emph{Journal of Machine Learning Research} 11:2973--3009, 2010.
+\bibitem{lastpenrose} G. Last and M. Penrose. \emph{Lectures on the Poisson Process}. Cambridge University Press, 2017.
+\bibitem{link} W. A. Link. Nonidentifiability of population size from capture-recapture data with heterogeneous detection probabilities. \emph{Biometrics} 59(4):1123--1130, 2003.
+\end{thebibliography}
+\end{document}
